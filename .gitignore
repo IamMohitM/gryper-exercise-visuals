@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.env*
+.cache/
+
+# Editable Blender files and loops: on the releases page, or made with visuals.py
+/sources/
+/library/loops/
+*.blend[0-9]*
+
+# Your own output
+/out/
+/dist/
+/player/dist/

@@ -1,0 +1,4724 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "credit": "Exercise visuals by Gryper (https://gryper.fit), CC BY 4.0",
+  "fps": 24,
+  "brand": "neutral",
+  "exercises": {
+    "ev0001": {
+      "name": "Barbell Bench Press",
+      "equipment": "Barbell, Flat Bench",
+      "muscles": {
+        "primary": [
+          "Chest"
+        ],
+        "supporting": [
+          "Front deltoids",
+          "triceps"
+        ]
+      },
+      "tempo": {
+        "label": "Slow eccentric · ~1.9 s down, ~1.0 s press (3.33 s)",
+        "fps": 24,
+        "frames": 80,
+        "turnFrame": 47,
+        "phases": [
+          {
+            "name": "Lower",
+            "start": 1,
+            "end": 47
+          },
+          {
+            "name": "Press",
+            "start": 47,
+            "end": 80
+          }
+        ]
+      },
+      "grip": {
+        "type": "Overhand, thumbs wrapped",
+        "width": "About 1.5× shoulder width",
+        "text": "Forearms vertical at the bottom; bar in the heel of the palm."
+      },
+      "stance": {
+        "width": "Feet planted wide",
+        "text": "Feet flat under or slightly behind the knees; glutes and upper back on the bench."
+      },
+      "setup": [
+        "Use a spotter or set safety arms before unracking.",
+        "Lie with the eyes under the bar.",
+        "Pull the shoulder blades back and down; keep a slight arch.",
+        "Plant the feet and unrack with straight arms over the shoulders."
+      ],
+      "execution": [
+        "Lower the bar to the lower chest with elbows about 45°.",
+        "Touch lightly without bouncing.",
+        "Press up and slightly back to finish over the shoulders."
+      ],
+      "breathing": [
+        "Breathe in and brace at the top.",
+        "Hold it on the way down; breathe out after the hardest part of the press."
+      ],
+      "cues": [
+        "Slight arch, 1.5x grip, ~45° elbows",
+        "Touch lower chest, press up & back"
+      ],
+      "commonMistakes": [
+        "Elbows flared to 90°.",
+        "Bouncing the bar off the chest.",
+        "Hips lifting off the bench.",
+        "Shoulder blades losing their set."
+      ],
+      "learn": [
+        {
+          "title": "Setup",
+          "cue": "Shoulder blades back, slight arch, feet planted.",
+          "start": 1,
+          "end": 1,
+          "view": "side"
+        },
+        {
+          "title": "Grip",
+          "cue": "At the bottom, wrists sit over elbows with forearms vertical.",
+          "start": 47,
+          "end": 53,
+          "view": "front"
+        },
+        {
+          "title": "Lower",
+          "cue": "Elbows about 45°, bar to the lower chest.",
+          "start": 1,
+          "end": 47,
+          "view": "diag"
+        },
+        {
+          "title": "Press",
+          "cue": "Press up and slightly back over the shoulders.",
+          "start": 47,
+          "end": 80,
+          "view": "side"
+        },
+        {
+          "title": "Full rep",
+          "cue": "Watch the whole movement at normal speed.",
+          "start": 1,
+          "end": 80,
+          "view": "diag"
+        }
+      ],
+      "slug": "barbell-bench-press",
+      "status": "reviewed",
+      "category": "barbell",
+      "frames": 80,
+      "focus": {
+        "frame": 47,
+        "label": "Lower"
+      },
+      "athletes": {
+        "male": {
+          "camera": {
+            "target": [
+              0.0,
+              -0.05,
+              0.6
+            ],
+            "position": [
+              2.95,
+              -3.45,
+              2.2
+            ],
+            "ortho": 2.42
+          },
+          "sourceBlendSha256": "ef13354644f0d68427c5b2c0d178c7f417a8b12be02277456086c3506c65e120",
+          "model": {
+            "file": "models/ev0001-male.glb",
+            "bytes": 512316,
+            "sha256": "774f33e4b45655d81071263cd256800c7333677ab56a532620a9682a1cceee77"
+          },
+          "posters": {
+            "dark": "posters/ev0001-male-dark.webp",
+            "light": "posters/ev0001-male-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0001-male-dark.mp4",
+            "darkMuscles": "loops/ev0001-male-dark-muscles.mp4",
+            "light": "loops/ev0001-male-light.mp4",
+            "lightMuscles": "loops/ev0001-male-light-muscles.mp4"
+          }
+        },
+        "female": {
+          "camera": {
+            "target": [
+              0.0,
+              -0.05,
+              0.6
+            ],
+            "position": [
+              2.95,
+              -3.45,
+              2.2
+            ],
+            "ortho": 2.26
+          },
+          "sourceBlendSha256": "eb77641a8aba52344312c9ecf769b33605c723326c9078dbc3ae9b5210213939",
+          "model": {
+            "file": "models/ev0001-female.glb",
+            "bytes": 1104616,
+            "sha256": "48c5f596f2b04c9c955fb42995b0fb5b6dcf61abde446195890064c3b9bb961f"
+          },
+          "posters": {
+            "dark": "posters/ev0001-female-dark.webp",
+            "light": "posters/ev0001-female-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0001-female-dark.mp4",
+            "darkMuscles": "loops/ev0001-female-dark-muscles.mp4",
+            "light": "loops/ev0001-female-light.mp4",
+            "lightMuscles": "loops/ev0001-female-light-muscles.mp4"
+          }
+        }
+      }
+    },
+    "ev0003": {
+      "name": "Barbell Deadlift",
+      "equipment": "Barbell",
+      "muscles": {
+        "primary": [
+          "Glutes",
+          "hamstrings",
+          "lower back"
+        ],
+        "supporting": [
+          "Quadriceps",
+          "adductors",
+          "trapezius",
+          "forearms"
+        ],
+        "detail": "Quadriceps drive the floor away early; lats keep the bar close; the lower back mainly holds the trunk steady."
+      },
+      "tempo": {
+        "label": "Slow eccentric · ~1.1 s pull, ~1.8 s lower (3.33 s)",
+        "fps": 24,
+        "frames": 80,
+        "turnFrame": 27,
+        "phases": [
+          {
+            "name": "Pull",
+            "start": 1,
+            "end": 27
+          },
+          {
+            "name": "Lower",
+            "start": 27,
+            "end": 80
+          }
+        ]
+      },
+      "grip": {
+        "type": "Double overhand",
+        "width": "Just outside the shins",
+        "text": "Arms long and straight. Take the slack out of the bar before it leaves the floor."
+      },
+      "stance": {
+        "width": "Hip width",
+        "text": "Bar over mid-foot, shins close to the bar, toes slightly out."
+      },
+      "setup": [
+        "Stand with the bar over mid-foot.",
+        "Hinge down and grip just outside the shins.",
+        "Lift the chest, flatten the back and take the slack out of the bar."
+      ],
+      "execution": [
+        "Push the floor away, keeping the bar close to your legs.",
+        "Hips and shoulders rise together until the bar passes the knees.",
+        "Drive the hips forward to stand tall. Do not lean back.",
+        "To lower, hinge back first, then bend the knees more as the bar clears them."
+      ],
+      "breathing": [
+        "Big breath and brace before the bar leaves the floor.",
+        "Hold the brace until the bar is back down, or breathe out and re-brace at the top."
+      ],
+      "cues": [
+        "Flat back, bar over midfoot",
+        "Drive floor away, hinge back"
+      ],
+      "commonMistakes": [
+        "Rounding the lower back off the floor.",
+        "Bar drifting away from the legs.",
+        "Squatting the bar up with hips too low.",
+        "Leaning back or shrugging at lockout."
+      ],
+      "learn": [
+        {
+          "title": "Setup",
+          "cue": "Bar over mid-foot, flat back, arms straight.",
+          "start": 1,
+          "end": 1,
+          "view": "diag"
+        },
+        {
+          "title": "Grip",
+          "cue": "Hands just outside the shins, double overhand.",
+          "start": 1,
+          "end": 1,
+          "view": "front",
+          "focus": "grip"
+        },
+        {
+          "title": "Pull",
+          "cue": "Push the floor away, bar close to the legs.",
+          "start": 1,
+          "end": 20,
+          "view": "diag"
+        },
+        {
+          "title": "Lockout",
+          "cue": "Stand tall with hips through, no lean back.",
+          "start": 20,
+          "end": 27,
+          "view": "side"
+        },
+        {
+          "title": "Lower",
+          "cue": "Hips back first, knees bend after the bar passes them.",
+          "start": 27,
+          "end": 80,
+          "view": "diag"
+        },
+        {
+          "title": "Full rep",
+          "cue": "Watch the whole movement at normal speed.",
+          "start": 1,
+          "end": 80,
+          "view": "diag"
+        }
+      ],
+      "slug": "barbell-deadlift",
+      "status": "reviewed",
+      "category": "barbell",
+      "frames": 80,
+      "focus": {
+        "frame": 27,
+        "label": "Lockout"
+      },
+      "muscleView": "rear-diag",
+      "athletes": {
+        "male": {
+          "camera": {
+            "target": [
+              0.0,
+              0.05,
+              0.82
+            ],
+            "position": [
+              2.85,
+              -4.15,
+              1.5
+            ],
+            "ortho": 2.45
+          },
+          "sourceBlendSha256": "69c196bb4b93b774affede521a86234c4b338d8149cd8e6877b3edabaa6e6983",
+          "model": {
+            "file": "models/ev0003-male.glb",
+            "bytes": 561324,
+            "sha256": "9677d2f0bfa5b6f3abb8f9ddc96c834d0c9d161d25ab8f6496b8e15d4af881a1"
+          },
+          "posters": {
+            "dark": "posters/ev0003-male-dark.webp",
+            "light": "posters/ev0003-male-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0003-male-dark.mp4",
+            "darkMuscles": "loops/ev0003-male-dark-muscles.mp4",
+            "light": "loops/ev0003-male-light.mp4",
+            "lightMuscles": "loops/ev0003-male-light-muscles.mp4"
+          }
+        },
+        "female": {
+          "camera": {
+            "target": [
+              0.0,
+              0.05,
+              0.76
+            ],
+            "position": [
+              2.85,
+              -4.15,
+              1.44
+            ],
+            "ortho": 2.26
+          },
+          "sourceBlendSha256": "c1cb1370d7acd28af538f8107fc8806099b6592b9954c424e147c2f9b2740d34",
+          "model": {
+            "file": "models/ev0003-female.glb",
+            "bytes": 959864,
+            "sha256": "c49112c56a29a978dcab7013ca810050026c2e671c2fcc346b247f70d26d29b0"
+          },
+          "posters": {
+            "dark": "posters/ev0003-female-dark.webp",
+            "light": "posters/ev0003-female-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0003-female-dark.mp4",
+            "darkMuscles": "loops/ev0003-female-dark-muscles.mp4",
+            "light": "loops/ev0003-female-light.mp4",
+            "lightMuscles": "loops/ev0003-female-light-muscles.mp4"
+          }
+        }
+      }
+    },
+    "ev0010": {
+      "name": "Barbell Overhead Press",
+      "equipment": "Barbell",
+      "muscles": {
+        "primary": [
+          "Front deltoids",
+          "triceps"
+        ],
+        "supporting": [
+          "Upper trapezius",
+          "serratus"
+        ],
+        "detail": "Side deltoids, lower traps and abs also assist."
+      },
+      "tempo": {
+        "label": "Slow eccentric · ~1.0 s press, ~2.0 s lower (3.33 s)",
+        "fps": 24,
+        "frames": 80,
+        "turnFrame": 24,
+        "phases": [
+          {
+            "name": "Press",
+            "start": 1,
+            "end": 24
+          },
+          {
+            "name": "Lower",
+            "start": 24,
+            "end": 80
+          }
+        ]
+      },
+      "grip": {
+        "type": "Overhand",
+        "width": "Just outside the shoulders",
+        "text": "Bar low in the palm, wrists straight, elbows slightly ahead of the bar."
+      },
+      "stance": {
+        "width": "Hip width",
+        "text": "Feet flat, knees straight but not locked hard, glutes squeezed."
+      },
+      "setup": [
+        "Start with the bar on the front of the shoulders.",
+        "Squeeze glutes and brace so your ribs stay down.",
+        "Tuck the chin slightly to clear the bar path."
+      ],
+      "execution": [
+        "Press up, moving the head back just enough for the bar to pass.",
+        "Once the bar clears the forehead, bring the head through.",
+        "Finish with the bar slightly back over the head, above mid-foot, arms by the ears.",
+        "Lower under control back to the shoulders."
+      ],
+      "breathing": [
+        "Breathe in and brace at the shoulders.",
+        "Breathe out as you pass the sticking point or at lockout."
+      ],
+      "cues": [
+        "Elbows ahead, press straight",
+        "Lock out over crown, lower slow"
+      ],
+      "commonMistakes": [
+        "Leaning back to press, arching the lower back.",
+        "Pressing the bar forward around the face.",
+        "Flared elbows at the start.",
+        "Stopping short of a full lockout."
+      ],
+      "learn": [
+        {
+          "title": "Grip",
+          "cue": "Hands just outside the shoulders, wrists over elbows.",
+          "start": 1,
+          "end": 1,
+          "view": "front",
+          "focus": "grip"
+        },
+        {
+          "title": "Bar path",
+          "cue": "Head back a little, press straight up.",
+          "start": 1,
+          "end": 14,
+          "view": "diag"
+        },
+        {
+          "title": "Lockout",
+          "cue": "Head through, bar over mid-foot, arms by the ears.",
+          "start": 14,
+          "end": 24,
+          "view": "side"
+        },
+        {
+          "title": "Lower",
+          "cue": "Bring the bar back to the shoulders under control.",
+          "start": 24,
+          "end": 80,
+          "view": "side"
+        },
+        {
+          "title": "Full rep",
+          "cue": "Watch the whole movement at normal speed.",
+          "start": 1,
+          "end": 80,
+          "view": "diag"
+        }
+      ],
+      "slug": "barbell-overhead-press",
+      "status": "reviewed",
+      "category": "barbell",
+      "frames": 80,
+      "focus": {
+        "frame": 24,
+        "label": "Lockout"
+      },
+      "athletes": {
+        "male": {
+          "camera": {
+            "target": [
+              0.0,
+              -0.02,
+              1.15
+            ],
+            "position": [
+              2.75,
+              -4.45,
+              1.65
+            ],
+            "ortho": 2.62
+          },
+          "sourceBlendSha256": "18155f0cfd3a27e881a918091303d7a76653b86835af27fa4a075c606810e205",
+          "model": {
+            "file": "models/ev0010-male.glb",
+            "bytes": 722188,
+            "sha256": "8333e36a8fb0b1dd56f6c8125a1ab55df576bddffed47f6c40c9b1d03e0682e9"
+          },
+          "posters": {
+            "dark": "posters/ev0010-male-dark.webp",
+            "light": "posters/ev0010-male-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0010-male-dark.mp4",
+            "darkMuscles": "loops/ev0010-male-dark-muscles.mp4",
+            "light": "loops/ev0010-male-light.mp4",
+            "lightMuscles": "loops/ev0010-male-light-muscles.mp4"
+          }
+        },
+        "female": {
+          "camera": {
+            "target": [
+              0.0,
+              -0.02,
+              1.05
+            ],
+            "position": [
+              2.75,
+              -4.45,
+              1.65
+            ],
+            "ortho": 2.42
+          },
+          "sourceBlendSha256": "2d838b8b3f9ed70fc62b4500daac9c2f1b5c9db3de98334d5a20e635788ceec4",
+          "model": {
+            "file": "models/ev0010-female.glb",
+            "bytes": 1658596,
+            "sha256": "7e662caa3953f597fe3109d16e3fcc58d66c0ee77cea55c2f0bbad18903d5a86"
+          },
+          "posters": {
+            "dark": "posters/ev0010-female-dark.webp",
+            "light": "posters/ev0010-female-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0010-female-dark.mp4",
+            "darkMuscles": "loops/ev0010-female-dark-muscles.mp4",
+            "light": "loops/ev0010-female-light.mp4",
+            "lightMuscles": "loops/ev0010-female-light-muscles.mp4"
+          }
+        }
+      }
+    },
+    "ev0015": {
+      "name": "Barbell Row",
+      "equipment": "Barbell",
+      "muscles": {
+        "primary": [
+          "Lats",
+          "trapezius"
+        ],
+        "supporting": [
+          "Rear deltoids",
+          "biceps",
+          "lower back",
+          "forearms"
+        ],
+        "detail": "Middle traps and rhomboids squeeze the shoulder blades together."
+      },
+      "tempo": {
+        "label": "Slow eccentric · ~1.0 s pull, ~2.0 s lower (3.33 s)",
+        "fps": 24,
+        "frames": 80,
+        "turnFrame": 24,
+        "phases": [
+          {
+            "name": "Pull",
+            "start": 1,
+            "end": 24
+          },
+          {
+            "name": "Lower",
+            "start": 24,
+            "end": 80
+          }
+        ]
+      },
+      "grip": {
+        "type": "Overhand",
+        "width": "Slightly wider than shoulder width",
+        "text": "Wrists straight, hands as hooks."
+      },
+      "stance": {
+        "width": "Hip width",
+        "text": "Soft knees, torso hinged forward and held still."
+      },
+      "setup": [
+        "Deadlift the bar up, then hinge forward with soft knees.",
+        "Flat back, bar hanging under the shoulders.",
+        "Brace the trunk so the hinge angle stays fixed."
+      ],
+      "execution": [
+        "Drive the elbows back and pull the bar to the lower ribs.",
+        "Squeeze the shoulder blades together at the top.",
+        "Lower slowly to a long, relaxed reach.",
+        "Keep the torso angle the same throughout."
+      ],
+      "breathing": [
+        "Breathe in and brace before the pull.",
+        "Stay braced; breathe out near the top or as you lower."
+      ],
+      "cues": [
+        "Steady hinge, pull to ribs",
+        "Drive elbows back, lower slow"
+      ],
+      "commonMistakes": [
+        "Torso rising to swing the bar up.",
+        "Rounding the lower or upper back.",
+        "Pulling with the hands instead of the elbows.",
+        "Dropping the bar fast on the way down."
+      ],
+      "learn": [
+        {
+          "title": "Setup",
+          "cue": "Hinged torso, flat back, bar under the shoulders.",
+          "start": 1,
+          "end": 1,
+          "view": "side"
+        },
+        {
+          "title": "Grip",
+          "cue": "Overhand, slightly wider than the shoulders.",
+          "start": 1,
+          "end": 1,
+          "view": "front",
+          "focus": "grip"
+        },
+        {
+          "title": "Pull",
+          "cue": "Elbows drive back, bar to the lower ribs.",
+          "start": 1,
+          "end": 24,
+          "view": "diag"
+        },
+        {
+          "title": "Lower",
+          "cue": "Lower under control; torso stays still.",
+          "start": 24,
+          "end": 80,
+          "view": "diag"
+        },
+        {
+          "title": "Full rep",
+          "cue": "Watch the whole movement at normal speed.",
+          "start": 1,
+          "end": 80,
+          "view": "diag"
+        }
+      ],
+      "slug": "barbell-row",
+      "status": "reviewed",
+      "category": "barbell",
+      "frames": 80,
+      "focus": {
+        "frame": 24,
+        "label": "Pull"
+      },
+      "muscleView": "rear-diag",
+      "athletes": {
+        "male": {
+          "camera": {
+            "target": [
+              0.0,
+              0.02,
+              0.8
+            ],
+            "position": [
+              2.85,
+              -4.05,
+              1.48
+            ],
+            "ortho": 2.4
+          },
+          "sourceBlendSha256": "9fe9ed0e8d574f2042078c1c7f79f77ece627d9c154d97ccddce36d085532908",
+          "model": {
+            "file": "models/ev0015-male.glb",
+            "bytes": 678092,
+            "sha256": "b8d9e57296636d929b81b976be3034f2322d414e8f5e74ec17fe74eec6e91fb3"
+          },
+          "posters": {
+            "dark": "posters/ev0015-male-dark.webp",
+            "light": "posters/ev0015-male-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0015-male-dark.mp4",
+            "darkMuscles": "loops/ev0015-male-dark-muscles.mp4",
+            "light": "loops/ev0015-male-light.mp4",
+            "lightMuscles": "loops/ev0015-male-light-muscles.mp4"
+          }
+        },
+        "female": {
+          "camera": {
+            "target": [
+              0.0,
+              0.02,
+              0.72
+            ],
+            "position": [
+              2.85,
+              -4.05,
+              1.4
+            ],
+            "ortho": 2.22
+          },
+          "sourceBlendSha256": "ce6bfd16b7cf34327ed0efb40f1ba734c05fa4f537488365145e07e2a649e2b1",
+          "model": {
+            "file": "models/ev0015-female.glb",
+            "bytes": 1122936,
+            "sha256": "29c26d2eef6926f939e644d16f8309beff3d74440701cf62b7278a453c39bfca"
+          },
+          "posters": {
+            "dark": "posters/ev0015-female-dark.webp",
+            "light": "posters/ev0015-female-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0015-female-dark.mp4",
+            "darkMuscles": "loops/ev0015-female-dark-muscles.mp4",
+            "light": "loops/ev0015-female-light.mp4",
+            "lightMuscles": "loops/ev0015-female-light-muscles.mp4"
+          }
+        }
+      }
+    },
+    "ev0019": {
+      "name": "Barbell Squat",
+      "equipment": "Barbell, Squat Rack",
+      "muscles": {
+        "primary": [
+          "Quadriceps",
+          "glutes",
+          "adductors"
+        ],
+        "supporting": [
+          "Lower back",
+          "abs"
+        ]
+      },
+      "tempo": {
+        "label": "Slow eccentric · ~1.9 s down, ~1.0 s drive (3.33 s)",
+        "fps": 24,
+        "frames": 80,
+        "turnFrame": 47,
+        "phases": [
+          {
+            "name": "Descent",
+            "start": 1,
+            "end": 47
+          },
+          {
+            "name": "Drive",
+            "start": 47,
+            "end": 80
+          }
+        ]
+      },
+      "grip": {
+        "type": "Overhand",
+        "width": "Outside the shoulders, at a comfortable width",
+        "text": "Bar rests on the upper traps, below the bony bump of the neck. Squeeze it and pull the elbows down."
+      },
+      "stance": {
+        "width": "About shoulder width",
+        "text": "Toes turned out slightly. Whole foot planted, weight over mid-foot."
+      },
+      "setup": [
+        "Grip the bar evenly and set it on your upper traps.",
+        "Breathe in and brace before lifting it off the hooks.",
+        "Take two short steps back and set your feet."
+      ],
+      "execution": [
+        "Bend hips and knees together and sit down between your heels.",
+        "Let the knees travel forward over the toes.",
+        "Squat as deep as you can control with heels down; ideally the hip crease passes the knee.",
+        "Drive through the whole foot; hips and chest rise together."
+      ],
+      "breathing": [
+        "Breathe in and brace before each descent.",
+        "Hold the brace through the bottom. Breathe out near the top."
+      ],
+      "cues": [
+        "Bar on traps, over mid-foot",
+        "Sit deep with control, knees over toes"
+      ],
+      "commonMistakes": [
+        "Knees caving in as you stand.",
+        "Heels lifting or weight drifting onto the toes.",
+        "Hips rising faster than the chest.",
+        "Cutting depth short of what you can control."
+      ],
+      "learn": [
+        {
+          "title": "Grip",
+          "cue": "Bar on the upper traps, hands just outside the shoulders, elbows pulled down.",
+          "start": 1,
+          "end": 1,
+          "view": "rear",
+          "focus": "grip"
+        },
+        {
+          "title": "Stance",
+          "cue": "Feet about shoulder width, toes turned slightly out.",
+          "start": 1,
+          "end": 1,
+          "view": "front",
+          "focus": "feet"
+        },
+        {
+          "title": "Descent",
+          "cue": "Brace, then bend hips and knees together.",
+          "start": 1,
+          "end": 40,
+          "view": "diag"
+        },
+        {
+          "title": "Depth",
+          "cue": "The hip crease passes the knee. Heels stay down.",
+          "start": 40,
+          "end": 47,
+          "view": "side"
+        },
+        {
+          "title": "Drive",
+          "cue": "Push through the whole foot. Keep the bar over mid-foot.",
+          "start": 47,
+          "end": 80,
+          "view": "side"
+        },
+        {
+          "title": "Full rep",
+          "cue": "Watch the whole movement at normal speed.",
+          "start": 1,
+          "end": 80,
+          "view": "diag"
+        }
+      ],
+      "slug": "barbell-squat",
+      "status": "reviewed",
+      "category": "barbell",
+      "frames": 80,
+      "focus": {
+        "frame": 47,
+        "label": "Depth"
+      },
+      "athletes": {
+        "male": {
+          "camera": {
+            "target": [
+              0.0,
+              0.05,
+              0.86
+            ],
+            "position": [
+              2.85,
+              -4.15,
+              1.5499999999999998
+            ],
+            "ortho": 2.48
+          },
+          "sourceBlendSha256": "8cd275a953c644b3c46b0e5501078ec3cf21ea6908d08a4d1de6849acc8a215b",
+          "model": {
+            "file": "models/ev0019-male.glb",
+            "bytes": 611024,
+            "sha256": "55afb350e161d33ab161258373e93b23734081ef2e61b016dc39ecfee653603f"
+          },
+          "posters": {
+            "dark": "posters/ev0019-male-dark.webp",
+            "light": "posters/ev0019-male-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0019-male-dark.mp4",
+            "darkMuscles": "loops/ev0019-male-dark-muscles.mp4",
+            "light": "loops/ev0019-male-light.mp4",
+            "lightMuscles": "loops/ev0019-male-light-muscles.mp4"
+          }
+        },
+        "female": {
+          "camera": {
+            "target": [
+              0.0,
+              0.05,
+              0.78
+            ],
+            "position": [
+              2.85,
+              -4.15,
+              1.47
+            ],
+            "ortho": 2.28
+          },
+          "sourceBlendSha256": "e6b4c9d2d2b0613dcfc2fde0b746487195f2e001192ae6316f29396f7a18d5b3",
+          "model": {
+            "file": "models/ev0019-female.glb",
+            "bytes": 978012,
+            "sha256": "43a99c32aa3f986a3c7f5eb0c354a75888a49aad338b870bf43ca40619c23812"
+          },
+          "posters": {
+            "dark": "posters/ev0019-female-dark.webp",
+            "light": "posters/ev0019-female-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0019-female-dark.mp4",
+            "darkMuscles": "loops/ev0019-female-dark-muscles.mp4",
+            "light": "loops/ev0019-female-light.mp4",
+            "lightMuscles": "loops/ev0019-female-light-muscles.mp4"
+          }
+        }
+      }
+    },
+    "ev0042": {
+      "name": "Bodyweight Squat",
+      "equipment": "None",
+      "muscles": {
+        "primary": [
+          "Quadriceps",
+          "glutes"
+        ],
+        "supporting": [
+          "Adductors",
+          "calves"
+        ],
+        "detail": "Abs and lower back steady the trunk."
+      },
+      "tempo": {
+        "label": "Slow eccentric · ~1.9 s down, ~1.0 s stand (3.33 s)",
+        "fps": 24,
+        "frames": 80,
+        "turnFrame": 47,
+        "phases": [
+          {
+            "name": "Descent",
+            "start": 1,
+            "end": 47
+          },
+          {
+            "name": "Stand",
+            "start": 47,
+            "end": 80
+          }
+        ]
+      },
+      "grip": {
+        "type": "None",
+        "width": "Arms forward for balance",
+        "text": "Reach the arms forward as you sit down."
+      },
+      "stance": {
+        "width": "About shoulder width",
+        "text": "Toes turned out slightly; whole foot on the floor."
+      },
+      "setup": [
+        "Stand tall with feet about shoulder width.",
+        "Brace lightly and look forward."
+      ],
+      "execution": [
+        "Bend hips and knees together and sit down between the heels.",
+        "Knees follow the line of the toes.",
+        "Go below parallel if mobility allows, heels down.",
+        "Drive through the whole foot to stand."
+      ],
+      "breathing": [
+        "Breathe in on the way down.",
+        "Breathe out as you stand."
+      ],
+      "cues": [
+        "Lower slowly as deep as you control",
+        "Drive up, knees over toes"
+      ],
+      "commonMistakes": [
+        "Heels lifting.",
+        "Knees caving in.",
+        "Rounding the back at the bottom.",
+        "Rushing the descent."
+      ],
+      "learn": [
+        {
+          "title": "Stance",
+          "cue": "Feet about shoulder width, toes slightly out.",
+          "start": 1,
+          "end": 1,
+          "view": "front",
+          "focus": "feet"
+        },
+        {
+          "title": "Descent",
+          "cue": "Sit down between the heels, arms forward.",
+          "start": 1,
+          "end": 47,
+          "view": "diag"
+        },
+        {
+          "title": "Depth",
+          "cue": "If comfortable, hip crease below the knees, heels down.",
+          "start": 40,
+          "end": 47,
+          "view": "side"
+        },
+        {
+          "title": "Stand",
+          "cue": "Drive up through the whole foot.",
+          "start": 47,
+          "end": 80,
+          "view": "side"
+        },
+        {
+          "title": "Full rep",
+          "cue": "Watch the whole movement at normal speed.",
+          "start": 1,
+          "end": 80,
+          "view": "diag"
+        }
+      ],
+      "slug": "bodyweight-squat",
+      "status": "reviewed",
+      "category": "bodyweight",
+      "frames": 80,
+      "focus": {
+        "frame": 47,
+        "label": "Depth"
+      },
+      "athletes": {
+        "male": {
+          "camera": {
+            "target": [
+              0.0,
+              0.07,
+              0.8
+            ],
+            "position": [
+              2.75,
+              -3.95,
+              1.55
+            ],
+            "ortho": 2.24
+          },
+          "sourceBlendSha256": "682d1aa70c3b2ce15cd6e483ae85526c391091526c7a1b6f5197e91cef214ab5",
+          "model": {
+            "file": "models/ev0042-male.glb",
+            "bytes": 716520,
+            "sha256": "5666446849c80eab21a1a8982e8ccc1fb6d5e54473b5194784873659ceed15f4"
+          },
+          "posters": {
+            "dark": "posters/ev0042-male-dark.webp",
+            "light": "posters/ev0042-male-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0042-male-dark.mp4",
+            "darkMuscles": "loops/ev0042-male-dark-muscles.mp4",
+            "light": "loops/ev0042-male-light.mp4",
+            "lightMuscles": "loops/ev0042-male-light-muscles.mp4"
+          }
+        },
+        "female": {
+          "camera": {
+            "target": [
+              0.0,
+              0.07,
+              0.72
+            ],
+            "position": [
+              2.75,
+              -3.95,
+              1.47
+            ],
+            "ortho": 2.06
+          },
+          "sourceBlendSha256": "3f7f81f7781c0aa2b8d915372a0cb0e5dbd74cb01963b93d24f930fb0988a1e8",
+          "model": {
+            "file": "models/ev0042-female.glb",
+            "bytes": 1210144,
+            "sha256": "aeefb6bdf2394b737bc9a64302ad2104764bf4afb5c439dc92a925900b2b81c3"
+          },
+          "posters": {
+            "dark": "posters/ev0042-female-dark.webp",
+            "light": "posters/ev0042-female-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0042-female-dark.mp4",
+            "darkMuscles": "loops/ev0042-female-dark-muscles.mp4",
+            "light": "loops/ev0042-female-light.mp4",
+            "lightMuscles": "loops/ev0042-female-light-muscles.mp4"
+          }
+        }
+      }
+    },
+    "ev0063": {
+      "name": "Plank",
+      "equipment": "None",
+      "muscles": {
+        "primary": [
+          "Abs"
+        ],
+        "supporting": [
+          "Obliques",
+          "front deltoids",
+          "glutes",
+          "quadriceps"
+        ]
+      },
+      "tempo": {
+        "label": "Demonstration hold · 30-60 s target",
+        "fps": 24,
+        "frames": 48,
+        "turnFrame": null,
+        "phases": [
+          {
+            "name": "Hold",
+            "start": 1,
+            "end": 48
+          }
+        ]
+      },
+      "grip": {
+        "type": "Forearms",
+        "width": "Elbows under the shoulders",
+        "text": "Forearms parallel or hands lightly clasped."
+      },
+      "stance": {
+        "width": "Feet hip width",
+        "text": "Up on the toes, legs straight."
+      },
+      "setup": [
+        "Set the elbows directly under the shoulders.",
+        "Step the feet back so the body is straight from head to heels."
+      ],
+      "execution": [
+        "Squeeze glutes and quads.",
+        "Pull the ribs down and brace the abs.",
+        "Hold the straight line without sagging or piking."
+      ],
+      "breathing": [
+        "Breathe slowly and steadily; do not hold your breath."
+      ],
+      "cues": [
+        "Brace core in a straight line",
+        "Stack elbows under shoulders"
+      ],
+      "commonMistakes": [
+        "Hips sagging toward the floor.",
+        "Hips piked up high.",
+        "Elbows ahead of the shoulders.",
+        "Holding the breath."
+      ],
+      "learn": [
+        {
+          "title": "Setup",
+          "cue": "Elbows directly under the shoulders.",
+          "start": 1,
+          "end": 1,
+          "view": "side"
+        },
+        {
+          "title": "Line",
+          "cue": "Straight line from head to heels.",
+          "start": 1,
+          "end": 1,
+          "view": "side"
+        },
+        {
+          "title": "Hold",
+          "cue": "Brace and breathe steadily.",
+          "start": 1,
+          "end": 48,
+          "view": "diag"
+        }
+      ],
+      "slug": "plank",
+      "status": "reviewed",
+      "category": "bodyweight",
+      "frames": 48,
+      "focus": {
+        "frame": 24,
+        "label": "Hold"
+      },
+      "athletes": {
+        "male": {
+          "camera": {
+            "target": [
+              0.0,
+              0.05,
+              0.22
+            ],
+            "position": [
+              3.55,
+              -1.75,
+              0.54
+            ],
+            "ortho": 2.24
+          },
+          "sourceBlendSha256": "50fdc95e9afa94688400c5eede480d39aab2a8fe3c59f5c712a838ac83771130",
+          "model": {
+            "file": "models/ev0063-male.glb",
+            "bytes": 642924,
+            "sha256": "0571072ed09aaca46b2a394b8ce144470c0b803dc6d70fbe801301d24addd8e1"
+          },
+          "posters": {
+            "dark": "posters/ev0063-male-dark.webp",
+            "light": "posters/ev0063-male-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0063-male-dark.mp4",
+            "darkMuscles": "loops/ev0063-male-dark-muscles.mp4",
+            "light": "loops/ev0063-male-light.mp4",
+            "lightMuscles": "loops/ev0063-male-light-muscles.mp4"
+          }
+        },
+        "female": {
+          "camera": {
+            "target": [
+              0.0,
+              0.05,
+              0.22
+            ],
+            "position": [
+              3.55,
+              -1.75,
+              0.54
+            ],
+            "ortho": 2.08
+          },
+          "sourceBlendSha256": "d645ec4466048e19df934fb5bcf812eb2f3ba80d3046253b27b694802ac5e23c",
+          "model": {
+            "file": "models/ev0063-female.glb",
+            "bytes": 992088,
+            "sha256": "ebcc47eb31fcb61dddf89edb6cd00469360e599ad40a2a9fda8471f1b7ea98f3"
+          },
+          "posters": {
+            "dark": "posters/ev0063-female-dark.webp",
+            "light": "posters/ev0063-female-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0063-female-dark.mp4",
+            "darkMuscles": "loops/ev0063-female-dark-muscles.mp4",
+            "light": "loops/ev0063-female-light.mp4",
+            "lightMuscles": "loops/ev0063-female-light-muscles.mp4"
+          }
+        }
+      }
+    },
+    "ev0064": {
+      "name": "Pull-Up",
+      "equipment": "Pull-Up Bar",
+      "muscles": {
+        "primary": [
+          "Lats"
+        ],
+        "supporting": [
+          "Biceps",
+          "forearms",
+          "trapezius",
+          "rear deltoids"
+        ],
+        "detail": "Brachialis, lower traps, rhomboids and abs also help."
+      },
+      "tempo": {
+        "label": "Slow eccentric · ~1.0 s pull, ~2.0 s lower (3.33 s)",
+        "fps": 24,
+        "frames": 80,
+        "turnFrame": 24,
+        "phases": [
+          {
+            "name": "Pull",
+            "start": 1,
+            "end": 24
+          },
+          {
+            "name": "Lower",
+            "start": 24,
+            "end": 80
+          }
+        ]
+      },
+      "grip": {
+        "type": "Overhand (pronated)",
+        "width": "Shoulder width",
+        "text": "Full grip around the bar, thumbs wrapped."
+      },
+      "stance": {
+        "width": "Legs together",
+        "text": "Legs straight with toes pointing down; body still, no swing."
+      },
+      "setup": [
+        "Hang with arms fully straight.",
+        "Let the shoulder blades move naturally as you start to pull.",
+        "Squeeze glutes and keep the legs still."
+      ],
+      "execution": [
+        "Pull the elbows down toward the ribs.",
+        "Lead with the chest and bring the chin over the bar.",
+        "Lower slowly all the way to a straight-arm hang."
+      ],
+      "breathing": [
+        "Breathe in at the bottom.",
+        "Breathe out as you pull, or at the top."
+      ],
+      "cues": [
+        "Full hang, elbows to ribs",
+        "Pull chin over bar, lower slow"
+      ],
+      "commonMistakes": [
+        "Swinging or kicking to get up.",
+        "Half reps that stop short of a straight-arm hang.",
+        "Reaching the chin up instead of pulling the chest up.",
+        "Dropping fast from the top."
+      ],
+      "learn": [
+        {
+          "title": "Grip",
+          "cue": "Overhand, shoulder width, thumbs wrapped.",
+          "start": 1,
+          "end": 1,
+          "view": "front",
+          "focus": "grip"
+        },
+        {
+          "title": "Hang",
+          "cue": "Arms straight, shoulders set, legs still.",
+          "start": 1,
+          "end": 1,
+          "view": "front"
+        },
+        {
+          "title": "Pull",
+          "cue": "Elbows to the ribs until the chin clears the bar.",
+          "start": 1,
+          "end": 24,
+          "view": "diag"
+        },
+        {
+          "title": "Lower",
+          "cue": "Lower slowly to a full hang.",
+          "start": 24,
+          "end": 80,
+          "view": "diag"
+        },
+        {
+          "title": "Full rep",
+          "cue": "Watch the whole movement at normal speed.",
+          "start": 1,
+          "end": 80,
+          "view": "diag"
+        }
+      ],
+      "slug": "pull-up",
+      "status": "reviewed",
+      "category": "bodyweight",
+      "frames": 80,
+      "focus": {
+        "frame": 24,
+        "label": "Pull"
+      },
+      "muscleView": "rear-diag",
+      "athletes": {
+        "male": {
+          "camera": {
+            "target": [
+              0.0,
+              0.06,
+              1.28
+            ],
+            "position": [
+              2.85,
+              -4.45,
+              1.72
+            ],
+            "ortho": 2.98
+          },
+          "sourceBlendSha256": "b59d0c42731c07e26fa7dfbfe7e65b40fb617c79033cb2206551e8f2e3eea18f",
+          "model": {
+            "file": "models/ev0064-male.glb",
+            "bytes": 573124,
+            "sha256": "3f1f024c241e1a099cbf05818467190a1b5bf80d7a5204b8f1ed7125ac2ff8f5"
+          },
+          "posters": {
+            "dark": "posters/ev0064-male-dark.webp",
+            "light": "posters/ev0064-male-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0064-male-dark.mp4",
+            "darkMuscles": "loops/ev0064-male-dark-muscles.mp4",
+            "light": "loops/ev0064-male-light.mp4",
+            "lightMuscles": "loops/ev0064-male-light-muscles.mp4"
+          }
+        },
+        "female": {
+          "camera": {
+            "target": [
+              0.0,
+              0.06,
+              1.2
+            ],
+            "position": [
+              2.85,
+              -4.45,
+              1.64
+            ],
+            "ortho": 2.78
+          },
+          "sourceBlendSha256": "7efb9803a634bd01d12a5c4ea25d00c47cd52bf3954fc8a282d14d7a82cfb3f2",
+          "model": {
+            "file": "models/ev0064-female.glb",
+            "bytes": 1524080,
+            "sha256": "452806f30820519227ff63d7aa40fb19b24b2a55186828866dc23c1ce0e856dd"
+          },
+          "posters": {
+            "dark": "posters/ev0064-female-dark.webp",
+            "light": "posters/ev0064-female-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0064-female-dark.mp4",
+            "darkMuscles": "loops/ev0064-female-dark-muscles.mp4",
+            "light": "loops/ev0064-female-light.mp4",
+            "lightMuscles": "loops/ev0064-female-light-muscles.mp4"
+          }
+        }
+      }
+    },
+    "ev0065": {
+      "name": "Push-Up",
+      "equipment": "None",
+      "muscles": {
+        "primary": [
+          "Chest"
+        ],
+        "supporting": [
+          "Triceps",
+          "front deltoids",
+          "serratus",
+          "abs"
+        ]
+      },
+      "tempo": {
+        "label": "Slow eccentric · ~1.9 s down, ~1.0 s press (3.33 s)",
+        "fps": 24,
+        "frames": 80,
+        "turnFrame": 47,
+        "phases": [
+          {
+            "name": "Lower",
+            "start": 1,
+            "end": 47
+          },
+          {
+            "name": "Press",
+            "start": 47,
+            "end": 80
+          }
+        ]
+      },
+      "grip": {
+        "type": "Hands flat",
+        "width": "Slightly wider than the shoulders",
+        "text": "Fingers forward, hands under or just outside the shoulders."
+      },
+      "stance": {
+        "width": "Feet together or hip width",
+        "text": "Up on the toes, legs straight."
+      },
+      "setup": [
+        "Start in a high plank with arms straight.",
+        "Squeeze glutes and brace so the body is one straight line.",
+        "Look at the floor just ahead of the hands."
+      ],
+      "execution": [
+        "Lower the chest with the elbows about 45° from the body.",
+        "Keep hips in line with shoulders the whole way.",
+        "Lower until the chest nearly touches the floor.",
+        "Press the floor away back to straight arms."
+      ],
+      "breathing": [
+        "Breathe in on the way down.",
+        "Breathe out as you press up."
+      ],
+      "cues": [
+        "Rigid plank, elbows ~45° back",
+        "Lower slow, press to lockout"
+      ],
+      "commonMistakes": [
+        "Hips sagging or piking up.",
+        "Elbows flared straight out to the sides.",
+        "Shallow reps.",
+        "Head dropping toward the floor."
+      ],
+      "learn": [
+        {
+          "title": "Setup",
+          "cue": "High plank, hands under the shoulders, body straight.",
+          "start": 1,
+          "end": 1,
+          "view": "side"
+        },
+        {
+          "title": "Hands",
+          "cue": "Hands slightly wider than the shoulders, fingers forward.",
+          "start": 1,
+          "end": 1,
+          "view": "front",
+          "focus": "grip"
+        },
+        {
+          "title": "Lower",
+          "cue": "Elbows about 45°, chest toward the floor.",
+          "start": 1,
+          "end": 47,
+          "view": "diag"
+        },
+        {
+          "title": "Press",
+          "cue": "Press the floor away, body stays rigid.",
+          "start": 47,
+          "end": 80,
+          "view": "side"
+        },
+        {
+          "title": "Full rep",
+          "cue": "Watch the whole movement at normal speed.",
+          "start": 1,
+          "end": 80,
+          "view": "diag"
+        }
+      ],
+      "slug": "push-up",
+      "status": "reviewed",
+      "category": "bodyweight",
+      "frames": 80,
+      "focus": {
+        "frame": 47,
+        "label": "Lower"
+      },
+      "athletes": {
+        "male": {
+          "camera": {
+            "target": [
+              0.0,
+              0.05,
+              0.26
+            ],
+            "position": [
+              3.35,
+              -2.35,
+              0.88
+            ],
+            "ortho": 2.28
+          },
+          "sourceBlendSha256": "c43d792a7c9873f8e0d6f275ced9bf41e52ec37ad3c95c89af42d41915da34c0",
+          "model": {
+            "file": "models/ev0065-male.glb",
+            "bytes": 674120,
+            "sha256": "1e85ed39a3c46ec67be7a2de741cb56dae2f0cf0f375554a0c57d19c522e45fe"
+          },
+          "posters": {
+            "dark": "posters/ev0065-male-dark.webp",
+            "light": "posters/ev0065-male-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0065-male-dark.mp4",
+            "darkMuscles": "loops/ev0065-male-dark-muscles.mp4",
+            "light": "loops/ev0065-male-light.mp4",
+            "lightMuscles": "loops/ev0065-male-light-muscles.mp4"
+          }
+        },
+        "female": {
+          "camera": {
+            "target": [
+              0.0,
+              0.05,
+              0.26
+            ],
+            "position": [
+              3.35,
+              -2.35,
+              0.88
+            ],
+            "ortho": 2.1
+          },
+          "sourceBlendSha256": "836c11b5b2a1c40890dc641415922e194c247ed2ac7f08f7534ab7256904770e",
+          "model": {
+            "file": "models/ev0065-female.glb",
+            "bytes": 1105188,
+            "sha256": "a8a7f660495d86afb4666684f61e7c34616f69f515dbb77959d7c2f120e4a470"
+          },
+          "posters": {
+            "dark": "posters/ev0065-female-dark.webp",
+            "light": "posters/ev0065-female-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0065-female-dark.mp4",
+            "darkMuscles": "loops/ev0065-female-dark-muscles.mp4",
+            "light": "loops/ev0065-female-light.mp4",
+            "lightMuscles": "loops/ev0065-female-light-muscles.mp4"
+          }
+        }
+      }
+    },
+    "ev0079": {
+      "name": "Cable Crunch",
+      "equipment": "Cable Machine, Rope",
+      "muscles": {
+        "primary": [
+          "Abs"
+        ],
+        "supporting": [
+          "Obliques"
+        ]
+      },
+      "tempo": {
+        "label": "Controlled eccentric · ~1.0 s crunch, ~2.0 s return (3.33 s)",
+        "fps": 24,
+        "frames": 80,
+        "turnFrame": 27,
+        "phases": [
+          {
+            "name": "Crunch",
+            "start": 1,
+            "end": 27
+          },
+          {
+            "name": "Return",
+            "start": 27,
+            "end": 80
+          }
+        ]
+      },
+      "grip": {
+        "type": "Neutral, rope",
+        "width": "Beside your forehead",
+        "text": "Hold the rope ends beside your forehead with your palms facing in and your elbows bent."
+      },
+      "stance": {
+        "width": "Kneeling, hip width",
+        "text": "Knees on the mat facing the cable, hips set slightly behind your knees."
+      },
+      "setup": [
+        "Set the pulley high and attach a rope.",
+        "Kneel facing the cable and bring the rope ends down beside your forehead.",
+        "Set your hips back and lean forward with a flat back until you feel a light stretch through your abs."
+      ],
+      "execution": [
+        "Curl your ribs towards your hips, rounding your back one part at a time.",
+        "Bring your elbows down to your knees. Your hips and arms stay fixed.",
+        "Squeeze your abs at the bottom for a moment.",
+        "Uncurl slowly until your back is flat again, keeping tension on the cable."
+      ],
+      "breathing": [
+        "Breathe out as you crunch down.",
+        "Breathe in as you uncurl."
+      ],
+      "cues": [
+        "Hips set back and still, hands beside your forehead",
+        "Round your back, bring your elbows to your knees"
+      ],
+      "commonMistakes": [
+        "Sitting back onto your heels to move the weight.",
+        "Pulling the rope down with your arms.",
+        "Keeping a flat back and only folding at the hips."
+      ],
+      "learn": [
+        {
+          "title": "Setup",
+          "cue": "Hips back, torso leaning forward, back flat, rope beside your forehead.",
+          "start": 1,
+          "end": 1,
+          "view": "side"
+        },
+        {
+          "title": "Grip",
+          "cue": "Hands fixed beside your forehead, palms facing in.",
+          "start": 1,
+          "end": 1,
+          "view": "diag",
+          "focus": "grip"
+        },
+        {
+          "title": "Crunch",
+          "cue": "Round your back and bring your elbows to your knees. Your hips stay still.",
+          "start": 1,
+          "end": 27,
+          "view": "side"
+        },
+        {
+          "title": "Return",
+          "cue": "Uncurl slowly until your back is flat again.",
+          "start": 27,
+          "end": 80,
+          "view": "side"
+        },
+        {
+          "title": "Full rep",
+          "cue": "Watch the whole movement at normal speed.",
+          "start": 1,
+          "end": 80,
+          "view": "diag"
+        }
+      ],
+      "slug": "cable-crunch",
+      "status": "reviewed",
+      "category": "cable",
+      "frames": 80,
+      "focus": {
+        "frame": 27,
+        "label": "Crunch"
+      },
+      "athletes": {
+        "male": {
+          "camera": {
+            "target": [
+              0.0,
+              -0.2,
+              0.94
+            ],
+            "position": [
+              4.55,
+              -2.35,
+              1.44
+            ],
+            "ortho": 2.45
+          },
+          "sourceBlendSha256": "0dd290cf667d69a0318f5f450e68c1ead85bbeb8a19a293daab2cae0b98a4593",
+          "model": {
+            "file": "models/ev0079-male.glb",
+            "bytes": 584908,
+            "sha256": "2230d614d87f9583acb55fcdb6cd37963461f119d3d5dd8b1abcabfe4fcb16df"
+          },
+          "posters": {
+            "dark": "posters/ev0079-male-dark.webp",
+            "light": "posters/ev0079-male-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0079-male-dark.mp4",
+            "darkMuscles": "loops/ev0079-male-dark-muscles.mp4",
+            "light": "loops/ev0079-male-light.mp4",
+            "lightMuscles": "loops/ev0079-male-light-muscles.mp4"
+          }
+        },
+        "female": {
+          "camera": {
+            "target": [
+              0.0,
+              -0.2,
+              0.88
+            ],
+            "position": [
+              4.55,
+              -2.35,
+              1.38
+            ],
+            "ortho": 2.28
+          },
+          "sourceBlendSha256": "02c58ae885b29b6e0a17fae2dc40cba6f8600ea95ebfc0f6ca18bdf1e7b460d4",
+          "model": {
+            "file": "models/ev0079-female.glb",
+            "bytes": 971292,
+            "sha256": "d2bc25d887787ae0b77e80121e5fa1189395744be88c826a7cf44081aa3f5652"
+          },
+          "posters": {
+            "dark": "posters/ev0079-female-dark.webp",
+            "light": "posters/ev0079-female-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0079-female-dark.mp4",
+            "darkMuscles": "loops/ev0079-female-dark-muscles.mp4",
+            "light": "loops/ev0079-female-light.mp4",
+            "lightMuscles": "loops/ev0079-female-light-muscles.mp4"
+          }
+        }
+      }
+    },
+    "ev0092": {
+      "name": "Cable Triceps Pushdown",
+      "equipment": "Cable Machine, Bar",
+      "muscles": {
+        "primary": [
+          "Triceps"
+        ],
+        "supporting": []
+      },
+      "tempo": {
+        "label": "Controlled eccentric · ~1.0 s push, ~2.0 s return (3.33 s)",
+        "fps": 24,
+        "frames": 80,
+        "turnFrame": 27,
+        "phases": [
+          {
+            "name": "Push",
+            "start": 1,
+            "end": 27
+          },
+          {
+            "name": "Return",
+            "start": 27,
+            "end": 80
+          }
+        ]
+      },
+      "grip": {
+        "type": "Overhand",
+        "width": "Inside shoulder width",
+        "text": "Palms face down on the bar with straight wrists."
+      },
+      "stance": {
+        "width": "Hip width",
+        "text": "Stand close to the cable with soft knees and a slight lean forward."
+      },
+      "setup": [
+        "Set the pulley high and attach a short bar.",
+        "Take an overhand grip and bring your elbows down beside your ribs.",
+        "Stand tall with a slight forward lean and soft knees."
+      ],
+      "execution": [
+        "Push the bar down by straightening your elbows.",
+        "Keep your upper arms still beside your body.",
+        "Squeeze your triceps when your arms are straight.",
+        "Let the bar rise slowly until your forearms are just above level."
+      ],
+      "breathing": [
+        "Breathe out as you push down.",
+        "Breathe in as the bar returns."
+      ],
+      "cues": [
+        "Elbows pinned to your sides, chest tall",
+        "Push down to straight arms, return slowly"
+      ],
+      "commonMistakes": [
+        "Letting the elbows drift forward and back.",
+        "Leaning your body weight onto the bar.",
+        "Bending the wrists to finish the rep."
+      ],
+      "learn": [
+        {
+          "title": "Setup",
+          "cue": "Stand close, chest tall, elbows beside your ribs.",
+          "start": 1,
+          "end": 1,
+          "view": "side"
+        },
+        {
+          "title": "Grip",
+          "cue": "Overhand grip with straight wrists.",
+          "start": 1,
+          "end": 1,
+          "view": "front",
+          "focus": "grip"
+        },
+        {
+          "title": "Push",
+          "cue": "Straighten your elbows and keep your upper arms still.",
+          "start": 1,
+          "end": 27,
+          "view": "side"
+        },
+        {
+          "title": "Return",
+          "cue": "Let the bar rise slowly without moving your elbows.",
+          "start": 27,
+          "end": 80,
+          "view": "diag"
+        },
+        {
+          "title": "Full rep",
+          "cue": "Watch the whole movement at normal speed.",
+          "start": 1,
+          "end": 80,
+          "view": "diag"
+        }
+      ],
+      "slug": "cable-triceps-pushdown",
+      "status": "reviewed",
+      "category": "cable",
+      "frames": 80,
+      "focus": {
+        "frame": 27,
+        "label": "Push"
+      },
+      "athletes": {
+        "male": {
+          "camera": {
+            "target": [
+              0.0,
+              -0.22,
+              1.04
+            ],
+            "position": [
+              3.8,
+              -3.5,
+              1.46
+            ],
+            "ortho": 2.52
+          },
+          "sourceBlendSha256": "67488e6ce798489a43bc25be415a1884c85b8c7822225b779ff2a2fec44f977c",
+          "model": {
+            "file": "models/ev0092-male.glb",
+            "bytes": 546944,
+            "sha256": "70166697c9b99a0d4bdc2d1ae45914814fdb1575d7afcdf7c6568ca1acabb4e5"
+          },
+          "posters": {
+            "dark": "posters/ev0092-male-dark.webp",
+            "light": "posters/ev0092-male-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0092-male-dark.mp4",
+            "darkMuscles": "loops/ev0092-male-dark-muscles.mp4",
+            "light": "loops/ev0092-male-light.mp4",
+            "lightMuscles": "loops/ev0092-male-light-muscles.mp4"
+          }
+        },
+        "female": {
+          "camera": {
+            "target": [
+              0.0,
+              -0.22,
+              0.97
+            ],
+            "position": [
+              3.8,
+              -3.5,
+              1.39
+            ],
+            "ortho": 2.36
+          },
+          "sourceBlendSha256": "8a149620059b8dc62d0bbfde74046174f73a8967b8d722020c1b2cec4b7b1715",
+          "model": {
+            "file": "models/ev0092-female.glb",
+            "bytes": 911428,
+            "sha256": "2e37ed9cd9294e992b94f824b9fed4ee9432a9415352c275d523c9ef55e00365"
+          },
+          "posters": {
+            "dark": "posters/ev0092-female-dark.webp",
+            "light": "posters/ev0092-female-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0092-female-dark.mp4",
+            "darkMuscles": "loops/ev0092-female-dark-muscles.mp4",
+            "light": "loops/ev0092-female-light.mp4",
+            "lightMuscles": "loops/ev0092-female-light-muscles.mp4"
+          }
+        }
+      }
+    },
+    "ev0099": {
+      "name": "Lat Pulldown",
+      "equipment": "Cable Lat Pulldown Machine",
+      "muscles": {
+        "primary": [
+          "Lats"
+        ],
+        "supporting": [
+          "Biceps",
+          "rear deltoids",
+          "rhomboids"
+        ]
+      },
+      "tempo": {
+        "label": "Controlled eccentric · ~1.0 s pull, ~2.0 s return (3.33 s)",
+        "fps": 24,
+        "frames": 80,
+        "turnFrame": 27,
+        "phases": [
+          {
+            "name": "Pull",
+            "start": 1,
+            "end": 27
+          },
+          {
+            "name": "Return",
+            "start": 27,
+            "end": 80
+          }
+        ]
+      },
+      "grip": {
+        "type": "Overhand, thumbs over",
+        "width": "Wider than shoulders",
+        "text": "Overhand grip wider than your shoulders with your thumbs over the bar beside your fingers. Wrap your thumbs around it if the bar feels like slipping."
+      },
+      "stance": {
+        "width": "Hip width, seated",
+        "text": "Thighs locked snugly under the pads with feet flat on the floor."
+      },
+      "setup": [
+        "Adjust the thigh pad snugly over your legs with both feet flat on the floor.",
+        "Take a wide overhand grip with your thumbs over the bar beside your fingers.",
+        "Sit tall and let your arms reach fully overhead."
+      ],
+      "execution": [
+        "Lead with your elbows, driving them down and slightly behind you.",
+        "Lean back slightly and pull the bar to your upper chest.",
+        "Squeeze your shoulder blades down and back for a moment.",
+        "Return the bar slowly until your arms are straight overhead."
+      ],
+      "breathing": [
+        "Breathe out as you pull the bar down.",
+        "Breathe in as you return the bar overhead."
+      ],
+      "cues": [
+        "Thumbs over the bar, full stretch overhead",
+        "Drive elbows down, bring the bar to your upper chest"
+      ],
+      "commonMistakes": [
+        "Swinging the torso far backward to yank the weight down.",
+        "Pulling behind the neck instead of to the upper chest.",
+        "Letting the shoulders shrug up toward the ears at the bottom."
+      ],
+      "learn": [
+        {
+          "title": "Setup",
+          "cue": "Thighs secured under the pads, arms long overhead.",
+          "start": 1,
+          "end": 1,
+          "view": "side"
+        },
+        {
+          "title": "Grip",
+          "cue": "Wide overhand grip, thumbs over the bar beside your fingers.",
+          "start": 1,
+          "end": 1,
+          "view": "rear",
+          "focus": "grip"
+        },
+        {
+          "title": "Pull",
+          "cue": "Drive your elbows down and bring the bar to your upper chest.",
+          "start": 1,
+          "end": 27,
+          "view": "rear"
+        },
+        {
+          "title": "Return",
+          "cue": "Let the bar rise slowly until your arms are straight overhead.",
+          "start": 27,
+          "end": 80,
+          "view": "side"
+        },
+        {
+          "title": "Full rep",
+          "cue": "Watch the whole movement at normal speed.",
+          "start": 1,
+          "end": 80,
+          "view": "diag"
+        }
+      ],
+      "slug": "lat-pulldown",
+      "status": "reviewed",
+      "category": "cable",
+      "frames": 80,
+      "focus": {
+        "frame": 27,
+        "label": "Pull"
+      },
+      "muscleView": "rear-diag",
+      "athletes": {
+        "male": {
+          "camera": {
+            "target": [
+              0.0,
+              -0.22,
+              1.12
+            ],
+            "position": [
+              3.73,
+              -3.58,
+              1.6700000000000002
+            ],
+            "ortho": 2.82
+          },
+          "sourceBlendSha256": "96faf92c9be92d74c32aea77efbcdcc87b6311680c8ee8806360338cda481082",
+          "model": {
+            "file": "models/ev0099-male.glb",
+            "bytes": 578960,
+            "sha256": "43e22b506b7762e8d0f40caad1ab58aecdd23158e67d562b955a719547ef2626"
+          },
+          "posters": {
+            "dark": "posters/ev0099-male-dark.webp",
+            "light": "posters/ev0099-male-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0099-male-dark.mp4",
+            "darkMuscles": "loops/ev0099-male-dark-muscles.mp4",
+            "light": "loops/ev0099-male-light.mp4",
+            "lightMuscles": "loops/ev0099-male-light-muscles.mp4"
+          }
+        },
+        "female": {
+          "camera": {
+            "target": [
+              0.0,
+              -0.22,
+              1.06
+            ],
+            "position": [
+              3.73,
+              -3.58,
+              1.61
+            ],
+            "ortho": 2.65
+          },
+          "sourceBlendSha256": "78c98f4e6881b928df9b2227052eff526ac70a8fbb86b8a16a7bb412000f3eba",
+          "model": {
+            "file": "models/ev0099-female.glb",
+            "bytes": 1514264,
+            "sha256": "6da7b52c633e5d2f9f8b126911b7e6947585ec7b0565ad3b4a3c98b4a1e736c2"
+          },
+          "posters": {
+            "dark": "posters/ev0099-female-dark.webp",
+            "light": "posters/ev0099-female-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0099-female-dark.mp4",
+            "darkMuscles": "loops/ev0099-female-dark-muscles.mp4",
+            "light": "loops/ev0099-female-light.mp4",
+            "lightMuscles": "loops/ev0099-female-light-muscles.mp4"
+          }
+        }
+      }
+    },
+    "ev0102": {
+      "name": "Seated Cable Row",
+      "equipment": "Low-Pulley Cable Row, V-Handle",
+      "muscles": {
+        "primary": [
+          "Rhomboids",
+          "lats"
+        ],
+        "supporting": [
+          "Biceps",
+          "rear deltoids"
+        ]
+      },
+      "tempo": {
+        "label": "Controlled eccentric · ~1.0 s pull, ~2.0 s return (3.33 s)",
+        "fps": 24,
+        "frames": 80,
+        "turnFrame": 27,
+        "phases": [
+          {
+            "name": "Pull",
+            "start": 1,
+            "end": 27
+          },
+          {
+            "name": "Return",
+            "start": 27,
+            "end": 80
+          }
+        ]
+      },
+      "grip": {
+        "type": "Neutral",
+        "width": "Close V-handle",
+        "text": "Palms face each other on the V-handle with straight wrists."
+      },
+      "stance": {
+        "width": "Hip width on footplates",
+        "text": "Feet planted on the angled footplates with a soft bend in the knees."
+      },
+      "setup": [
+        "Plant both feet firmly on the footplates with a soft knee bend.",
+        "Grip the neutral V-handle and sit tall with your chest lifted.",
+        "Let your arms extend forward with controlled shoulder reach."
+      ],
+      "execution": [
+        "Pull the handle toward your lower ribs by driving your elbows straight back.",
+        "Keep your torso steady and squeeze your shoulder blades together at the finish.",
+        "Pause briefly at your lower ribs without leaning excessively back.",
+        "Extend your arms forward slowly to return under full tension."
+      ],
+      "breathing": [
+        "Breathe out as you row the handle to your ribs.",
+        "Breathe in as you extend forward under control."
+      ],
+      "cues": [
+        "Tall torso, soft knees, neutral V-handle",
+        "Pull elbows behind ribs and squeeze shoulder blades"
+      ],
+      "commonMistakes": [
+        "Rocking the lower back forward and backward to create momentum.",
+        "Shrugging the shoulders up toward the ears during the pull.",
+        "Rounding the upper back on the return."
+      ],
+      "learn": [
+        {
+          "title": "Setup",
+          "cue": "Plant your feet on the plates. Sit tall with knees slightly bent and arms extended.",
+          "start": 1,
+          "end": 1,
+          "view": "side"
+        },
+        {
+          "title": "Grip",
+          "cue": "Neutral V-handle grip with wrists aligned to the cable.",
+          "start": 1,
+          "end": 1,
+          "view": "diag",
+          "focus": "grip"
+        },
+        {
+          "title": "Pull",
+          "cue": "Drive elbows back beside your ribs and squeeze the shoulder blades.",
+          "start": 1,
+          "end": 27,
+          "view": "rear"
+        },
+        {
+          "title": "Return",
+          "cue": "Extend forward slowly without rounding the lower back.",
+          "start": 27,
+          "end": 80,
+          "view": "side"
+        },
+        {
+          "title": "Full rep",
+          "cue": "Watch the whole movement at normal speed.",
+          "start": 1,
+          "end": 80,
+          "view": "diag"
+        }
+      ],
+      "slug": "seated-cable-row",
+      "status": "reviewed",
+      "category": "cable",
+      "frames": 80,
+      "focus": {
+        "frame": 27,
+        "label": "Pull"
+      },
+      "muscleView": "rear-diag",
+      "athletes": {
+        "male": {
+          "camera": {
+            "target": [
+              0.0,
+              -0.45,
+              0.84
+            ],
+            "position": [
+              2.95,
+              -4.1,
+              1.46
+            ],
+            "ortho": 2.66
+          },
+          "sourceBlendSha256": "244f2e0379096b32d4a9344d08eab82d76e523c04a3dbaf549cda44f4c5cf0ca",
+          "model": {
+            "file": "models/ev0102-male.glb",
+            "bytes": 556580,
+            "sha256": "39a9e3d6655050516f70834a03e2d4c503c31760056bd980c1b44d052a21cef4"
+          },
+          "posters": {
+            "dark": "posters/ev0102-male-dark.webp",
+            "light": "posters/ev0102-male-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0102-male-dark.mp4",
+            "darkMuscles": "loops/ev0102-male-dark-muscles.mp4",
+            "light": "loops/ev0102-male-light.mp4",
+            "lightMuscles": "loops/ev0102-male-light-muscles.mp4"
+          }
+        },
+        "female": {
+          "camera": {
+            "target": [
+              0.0,
+              -0.45,
+              0.78
+            ],
+            "position": [
+              2.95,
+              -4.1,
+              1.4
+            ],
+            "ortho": 2.48
+          },
+          "sourceBlendSha256": "a223fcc108b8931512053bc69594934fde97821284d77a956423355edb32a2aa",
+          "model": {
+            "file": "models/ev0102-female.glb",
+            "bytes": 1013980,
+            "sha256": "549841bcb466a482d1c6f57676df8e110f1a94f099916d3f210f9402906aab68"
+          },
+          "posters": {
+            "dark": "posters/ev0102-female-dark.webp",
+            "light": "posters/ev0102-female-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0102-female-dark.mp4",
+            "darkMuscles": "loops/ev0102-female-dark-muscles.mp4",
+            "light": "loops/ev0102-female-light.mp4",
+            "lightMuscles": "loops/ev0102-female-light-muscles.mp4"
+          }
+        }
+      }
+    },
+    "ev0110": {
+      "name": "Bulgarian Split Squat",
+      "equipment": "Dumbbells, Bench",
+      "muscles": {
+        "primary": [
+          "Glutes",
+          "quadriceps"
+        ],
+        "supporting": [
+          "Hamstrings",
+          "adductors"
+        ],
+        "detail": "Abs, forearms and calves help with balance and grip."
+      },
+      "tempo": {
+        "label": "Slow eccentric · ~1.9 s down, ~1.0 s drive (3.33 s)",
+        "fps": 24,
+        "frames": 80,
+        "turnFrame": 47,
+        "phases": [
+          {
+            "name": "Lower",
+            "start": 1,
+            "end": 47
+          },
+          {
+            "name": "Drive",
+            "start": 47,
+            "end": 80
+          }
+        ]
+      },
+      "grip": {
+        "type": "Dumbbells",
+        "width": "At your sides",
+        "text": "Hold a dumbbell in each hand at your sides, palms facing in."
+      },
+      "stance": {
+        "width": "Long split stance",
+        "text": "Rear foot laces-down on the bench; front foot far enough forward that the heel stays down at the bottom."
+      },
+      "setup": [
+        "Hold a dumbbell in each hand.",
+        "Plant your front foot, then rest the top of your back foot on the bench.",
+        "Stand tall with hips square."
+      ],
+      "execution": [
+        "Bend the front hip and knee together as the back knee drops.",
+        "Let the back knee drop toward the floor.",
+        "Keep the front heel down and the knee tracking over the toes.",
+        "Drive through the front mid-foot to stand."
+      ],
+      "breathing": [
+        "Breathe in on the way down.",
+        "Breathe out as you drive up."
+      ],
+      "cues": [
+        "Lower back knee slowly down",
+        "Drive through front mid-foot"
+      ],
+      "commonMistakes": [
+        "Front foot too close to the bench.",
+        "Front heel lifting.",
+        "Front knee caving in.",
+        "Pushing off the back leg."
+      ],
+      "learn": [
+        {
+          "title": "Stance",
+          "cue": "Rear foot on the bench, long split stance.",
+          "start": 1,
+          "end": 1,
+          "view": "side",
+          "focus": "feet"
+        },
+        {
+          "title": "Lower",
+          "cue": "Back knee drops toward the floor.",
+          "start": 1,
+          "end": 47,
+          "view": "side"
+        },
+        {
+          "title": "Knee",
+          "cue": "Front knee tracks over the toes, heel down.",
+          "start": 40,
+          "end": 52,
+          "view": "front"
+        },
+        {
+          "title": "Drive",
+          "cue": "Drive through the front mid-foot.",
+          "start": 47,
+          "end": 80,
+          "view": "diag"
+        },
+        {
+          "title": "Full rep",
+          "cue": "Watch the whole movement at normal speed.",
+          "start": 1,
+          "end": 80,
+          "view": "diag"
+        }
+      ],
+      "slug": "bulgarian-split-squat",
+      "status": "reviewed",
+      "category": "dumbbell",
+      "frames": 80,
+      "focus": {
+        "frame": 47,
+        "label": "Lower"
+      },
+      "athletes": {
+        "male": {
+          "camera": {
+            "target": [
+              0.0,
+              0.14,
+              0.8
+            ],
+            "position": [
+              3.05,
+              -3.65,
+              1.55
+            ],
+            "ortho": 2.38
+          },
+          "sourceBlendSha256": "9be2d5a0db893104901997a3f205cee6c058200fc1c9c66a9329f8f047f05ea1",
+          "model": {
+            "file": "models/ev0110-male.glb",
+            "bytes": 713476,
+            "sha256": "bbe6fcf4561e5cddd8f69f8c472dce81cb570c60293edb4903e4b9752b6b7e4b"
+          },
+          "posters": {
+            "dark": "posters/ev0110-male-dark.webp",
+            "light": "posters/ev0110-male-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0110-male-dark.mp4",
+            "darkMuscles": "loops/ev0110-male-dark-muscles.mp4",
+            "light": "loops/ev0110-male-light.mp4",
+            "lightMuscles": "loops/ev0110-male-light-muscles.mp4"
+          }
+        },
+        "female": {
+          "camera": {
+            "target": [
+              0.0,
+              0.14,
+              0.72
+            ],
+            "position": [
+              3.05,
+              -3.65,
+              1.47
+            ],
+            "ortho": 2.2
+          },
+          "sourceBlendSha256": "92ae8f0bd24d4b00af8372c1916e25baf3b57cfeaa0d685b470889c11236b474",
+          "model": {
+            "file": "models/ev0110-female.glb",
+            "bytes": 1052432,
+            "sha256": "2f175036d5589ad1052996da1e30d460cbc6cc507d070774ccc1c76585d2f70d"
+          },
+          "posters": {
+            "dark": "posters/ev0110-female-dark.webp",
+            "light": "posters/ev0110-female-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0110-female-dark.mp4",
+            "darkMuscles": "loops/ev0110-female-dark-muscles.mp4",
+            "light": "loops/ev0110-female-light.mp4",
+            "lightMuscles": "loops/ev0110-female-light-muscles.mp4"
+          }
+        }
+      }
+    },
+    "ev0113": {
+      "name": "Dumbbell Bench Press",
+      "equipment": "Dumbbells, Flat Bench",
+      "muscles": {
+        "primary": [
+          "Chest"
+        ],
+        "supporting": [
+          "Front deltoids",
+          "triceps"
+        ]
+      },
+      "tempo": {
+        "label": "Slow eccentric · ~1.9 s down, ~1.0 s press (3.33 s)",
+        "fps": 24,
+        "frames": 80,
+        "turnFrame": 50,
+        "phases": [
+          {
+            "name": "Lower",
+            "start": 1,
+            "end": 50
+          },
+          {
+            "name": "Press",
+            "start": 50,
+            "end": 80
+          }
+        ]
+      },
+      "grip": {
+        "type": "Angled in",
+        "width": "Shoulder width",
+        "text": "Turn your palms towards each other on a diagonal, about halfway to neutral, with wrists over elbows."
+      },
+      "stance": {
+        "width": "Shoulder width, planted",
+        "text": "Both feet flat and planted firmly on the floor."
+      },
+      "setup": [
+        "Lie back on a flat bench with head, upper back, and glutes in contact.",
+        "Plant both feet flat on the floor and create a slight natural upper-back arch.",
+        "Press the dumbbells over your chest and turn your palms in on a diagonal.",
+        "Bring the dumbbells up from your thighs and return them there under control. Use a spotter if you can't do both on your own."
+      ],
+      "execution": [
+        "Lower the dumbbells slowly to the outer edges of your chest.",
+        "Keep your elbows angled about 45 degrees from your torso, not flared straight out.",
+        "Pause briefly at chest level with forearms vertical.",
+        "Press the dumbbells up and slightly inward to finish over your chest."
+      ],
+      "breathing": [
+        "Breathe in smoothly as you lower the dumbbells.",
+        "Breathe out as you press back to the top."
+      ],
+      "cues": [
+        "Slight arch, palms angled in, ~45° elbows",
+        "Lower to chest sides, press up and slightly in"
+      ],
+      "commonMistakes": [
+        "Flaring elbows out to 90 degrees away from the torso.",
+        "Bouncing the dumbbells at the bottom or clanging them at the top.",
+        "Letting the wrists bend backward under load."
+      ],
+      "learn": [
+        {
+          "title": "Setup",
+          "cue": "Upper back and glutes on the bench, feet planted, slight arch.",
+          "start": 1,
+          "end": 1,
+          "view": "side"
+        },
+        {
+          "title": "Grip",
+          "cue": "Palms turned in on a diagonal, wrists over elbows.",
+          "start": 1,
+          "end": 1,
+          "view": "front",
+          "focus": "grip"
+        },
+        {
+          "title": "Lower",
+          "cue": "Lower slowly to the outer chest with elbows around 45 degrees.",
+          "start": 1,
+          "end": 50,
+          "view": "diag"
+        },
+        {
+          "title": "Press",
+          "cue": "Drive the dumbbells up and slightly inward to a controlled lockout.",
+          "start": 50,
+          "end": 80,
+          "view": "side"
+        },
+        {
+          "title": "Full rep",
+          "cue": "Watch the whole movement at normal speed.",
+          "start": 1,
+          "end": 80,
+          "view": "diag"
+        }
+      ],
+      "slug": "dumbbell-bench-press",
+      "status": "reviewed",
+      "category": "dumbbell",
+      "frames": 80,
+      "focus": {
+        "frame": 50,
+        "label": "Lower"
+      },
+      "athletes": {
+        "male": {
+          "camera": {
+            "target": [
+              0.0,
+              -0.05,
+              0.62
+            ],
+            "position": [
+              2.85,
+              -3.45,
+              2.15
+            ],
+            "ortho": 2.3
+          },
+          "sourceBlendSha256": "985c1aee649ba798cc99d3362833c30569c07f85dc19cb984a36c5826aa65f65",
+          "model": {
+            "file": "models/ev0113-male.glb",
+            "bytes": 564988,
+            "sha256": "438894548a0e8d2331a6a1286617f7724f890f430a2bae98de24a835af020e4d"
+          },
+          "posters": {
+            "dark": "posters/ev0113-male-dark.webp",
+            "light": "posters/ev0113-male-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0113-male-dark.mp4",
+            "darkMuscles": "loops/ev0113-male-dark-muscles.mp4",
+            "light": "loops/ev0113-male-light.mp4",
+            "lightMuscles": "loops/ev0113-male-light-muscles.mp4"
+          }
+        },
+        "female": {
+          "camera": {
+            "target": [
+              0.0,
+              -0.05,
+              0.62
+            ],
+            "position": [
+              2.85,
+              -3.45,
+              2.15
+            ],
+            "ortho": 2.15
+          },
+          "sourceBlendSha256": "2f1c6535ece430034792dffbdca76eec51ec447e217704de5f636766ebe9ccac",
+          "model": {
+            "file": "models/ev0113-female.glb",
+            "bytes": 1086664,
+            "sha256": "fa1fda03a45e8b482a50ac545daae6f31c5b6de8ab35f952b21c47a9969f3550"
+          },
+          "posters": {
+            "dark": "posters/ev0113-female-dark.webp",
+            "light": "posters/ev0113-female-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0113-female-dark.mp4",
+            "darkMuscles": "loops/ev0113-female-dark-muscles.mp4",
+            "light": "loops/ev0113-female-light.mp4",
+            "lightMuscles": "loops/ev0113-female-light-muscles.mp4"
+          }
+        }
+      }
+    },
+    "ev0115": {
+      "name": "Dumbbell Curl",
+      "equipment": "Dumbbells",
+      "muscles": {
+        "primary": [
+          "Biceps"
+        ],
+        "supporting": [
+          "Forearms"
+        ],
+        "detail": "Brachialis and brachioradialis assist the biceps."
+      },
+      "tempo": {
+        "label": "Slow eccentric · ~1.0 s curl, ~2.0 s negative (3.33 s)",
+        "fps": 24,
+        "frames": 80,
+        "turnFrame": 24,
+        "phases": [
+          {
+            "name": "Curl",
+            "start": 1,
+            "end": 24
+          },
+          {
+            "name": "Lower",
+            "start": 24,
+            "end": 80
+          }
+        ]
+      },
+      "grip": {
+        "type": "Underhand (supinated)",
+        "width": "Dumbbells at the sides",
+        "text": "Start palms forward and keep the underhand grip as you curl toward your shoulders."
+      },
+      "stance": {
+        "width": "Hip width",
+        "text": "Stand tall, knees soft."
+      },
+      "setup": [
+        "Hold the dumbbells at your sides, palms forward.",
+        "Keep the elbows close to the sides of your ribs."
+      ],
+      "execution": [
+        "Curl the weights up toward the shoulders.",
+        "Keep the elbows close to your sides.",
+        "Lower slowly until the arms are nearly straight."
+      ],
+      "breathing": [
+        "Breathe out as you curl.",
+        "Breathe in as you lower."
+      ],
+      "cues": [
+        "Elbows close, underhand grip",
+        "Curl crisp, lower slowly"
+      ],
+      "commonMistakes": [
+        "Elbows drifting forward or flaring out.",
+        "Swinging the torso.",
+        "Dropping the weights fast.",
+        "Half reps at the bottom."
+      ],
+      "learn": [
+        {
+          "title": "Grip",
+          "cue": "Palms forward, elbows close to the sides.",
+          "start": 1,
+          "end": 1,
+          "view": "front",
+          "focus": "grip"
+        },
+        {
+          "title": "Curl",
+          "cue": "Curl up with the elbows close to the sides.",
+          "start": 1,
+          "end": 24,
+          "view": "side"
+        },
+        {
+          "title": "Lower",
+          "cue": "Lower slowly until the arms are nearly straight.",
+          "start": 24,
+          "end": 80,
+          "view": "diag"
+        },
+        {
+          "title": "Full rep",
+          "cue": "Watch the whole movement at normal speed.",
+          "start": 1,
+          "end": 80,
+          "view": "diag"
+        }
+      ],
+      "slug": "dumbbell-curl",
+      "status": "reviewed",
+      "category": "dumbbell",
+      "frames": 80,
+      "focus": {
+        "frame": 24,
+        "label": "Curl"
+      },
+      "athletes": {
+        "male": {
+          "camera": {
+            "target": [
+              0.0,
+              -0.05,
+              0.93
+            ],
+            "position": [
+              2.35,
+              -4.6,
+              1.5
+            ],
+            "ortho": 2.12
+          },
+          "sourceBlendSha256": "31fdf23eeade4fc54d495eb6a4ee2f91b49633e292e3d23c68e120cc4b55fc98",
+          "model": {
+            "file": "models/ev0115-male.glb",
+            "bytes": 668876,
+            "sha256": "a04a86f5b922aa6fff3f0c79348a8676393b0d3d8934db2ad72d9b973aa75287"
+          },
+          "posters": {
+            "dark": "posters/ev0115-male-dark.webp",
+            "light": "posters/ev0115-male-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0115-male-dark.mp4",
+            "darkMuscles": "loops/ev0115-male-dark-muscles.mp4",
+            "light": "loops/ev0115-male-light.mp4",
+            "lightMuscles": "loops/ev0115-male-light-muscles.mp4"
+          }
+        },
+        "female": {
+          "camera": {
+            "target": [
+              0.0,
+              -0.05,
+              0.85
+            ],
+            "position": [
+              2.35,
+              -4.6,
+              1.42
+            ],
+            "ortho": 1.96
+          },
+          "sourceBlendSha256": "d574d3d4d44796c1899acef7cd1ed94211290c60844639ab88044e9692e07b9b",
+          "model": {
+            "file": "models/ev0115-female.glb",
+            "bytes": 1024816,
+            "sha256": "039e863eb625bcb1aac81e4a3cb20ef126ee237ed86b2f1e2c2e3b36c9c0ae69"
+          },
+          "posters": {
+            "dark": "posters/ev0115-female-dark.webp",
+            "light": "posters/ev0115-female-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0115-female-dark.mp4",
+            "darkMuscles": "loops/ev0115-female-dark-muscles.mp4",
+            "light": "loops/ev0115-female-light.mp4",
+            "lightMuscles": "loops/ev0115-female-light-muscles.mp4"
+          }
+        }
+      }
+    },
+    "ev0119": {
+      "name": "Dumbbell Lateral Raise",
+      "equipment": "Dumbbells",
+      "muscles": {
+        "primary": [
+          "Deltoids"
+        ],
+        "supporting": [
+          "Upper trapezius",
+          "serratus"
+        ],
+        "detail": "Mainly the side deltoids; front deltoids and supraspinatus assist."
+      },
+      "tempo": {
+        "label": "Slow eccentric · ~1.0 s raise, ~2.0 s lower (3.33 s)",
+        "fps": 24,
+        "frames": 80,
+        "turnFrame": 24,
+        "phases": [
+          {
+            "name": "Raise",
+            "start": 1,
+            "end": 24
+          },
+          {
+            "name": "Lower",
+            "start": 24,
+            "end": 80
+          }
+        ]
+      },
+      "grip": {
+        "type": "Neutral to slightly overhand",
+        "width": "Dumbbells at the sides",
+        "text": "Light grip; lead with the elbows, not the hands."
+      },
+      "stance": {
+        "width": "Hip width",
+        "text": "Stand tall with a braced torso and soft knees."
+      },
+      "setup": [
+        "Hold the dumbbells at your sides with soft elbows.",
+        "Keep your neck relaxed; the shoulder blades can turn upward as you raise.",
+        "Angle the arms slightly forward of the body (scapular plane)."
+      ],
+      "execution": [
+        "Raise the arms out to the sides, leading with the elbows.",
+        "Stop at about shoulder height.",
+        "Lower slowly to the start."
+      ],
+      "breathing": [
+        "Breathe out as you raise.",
+        "Breathe in as you lower."
+      ],
+      "cues": [
+        "Soft elbows, scapular plane",
+        "Raise to shoulder, lower slow"
+      ],
+      "commonMistakes": [
+        "Shrugging the shoulders up to the ears.",
+        "Swinging the weights with the body.",
+        "Raising well above shoulder height.",
+        "Locking the elbows straight."
+      ],
+      "learn": [
+        {
+          "title": "Setup",
+          "cue": "Soft elbows, neck relaxed.",
+          "start": 1,
+          "end": 1,
+          "view": "front"
+        },
+        {
+          "title": "Raise",
+          "cue": "Lead with the elbows to shoulder height.",
+          "start": 1,
+          "end": 24,
+          "view": "front"
+        },
+        {
+          "title": "Plane",
+          "cue": "Arms slightly in front of the body, not straight out to the side.",
+          "start": 20,
+          "end": 28,
+          "view": "side"
+        },
+        {
+          "title": "Lower",
+          "cue": "Lower slowly without shrugging.",
+          "start": 24,
+          "end": 80,
+          "view": "diag"
+        },
+        {
+          "title": "Full rep",
+          "cue": "Watch the whole movement at normal speed.",
+          "start": 1,
+          "end": 80,
+          "view": "diag"
+        }
+      ],
+      "slug": "dumbbell-lateral-raise",
+      "status": "reviewed",
+      "category": "dumbbell",
+      "frames": 80,
+      "focus": {
+        "frame": 24,
+        "label": "Raise"
+      },
+      "athletes": {
+        "male": {
+          "camera": {
+            "target": [
+              0.0,
+              -0.05,
+              0.96
+            ],
+            "position": [
+              2.25,
+              -4.85,
+              1.52
+            ],
+            "ortho": 2.38
+          },
+          "sourceBlendSha256": "b2c2678ba7e86f142096707b78c486eb116c0a5a95e9ac33ac27ae3592559f9c",
+          "model": {
+            "file": "models/ev0119-male.glb",
+            "bytes": 676272,
+            "sha256": "27f7f24cf01852e223cf06fd50e8409554e389374aab08d32e8b32aa7a78a287"
+          },
+          "posters": {
+            "dark": "posters/ev0119-male-dark.webp",
+            "light": "posters/ev0119-male-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0119-male-dark.mp4",
+            "darkMuscles": "loops/ev0119-male-dark-muscles.mp4",
+            "light": "loops/ev0119-male-light.mp4",
+            "lightMuscles": "loops/ev0119-male-light-muscles.mp4"
+          }
+        },
+        "female": {
+          "camera": {
+            "target": [
+              0.0,
+              -0.05,
+              0.87
+            ],
+            "position": [
+              2.25,
+              -4.85,
+              1.4300000000000002
+            ],
+            "ortho": 2.18
+          },
+          "sourceBlendSha256": "0327a2ac001d22f9aa0628f8a7e5de6d8f10fc7ab975f9a18b8cdf67036dc58b",
+          "model": {
+            "file": "models/ev0119-female.glb",
+            "bytes": 1154416,
+            "sha256": "0201e6ab7d668053e33c7b7bf29f4a4f380577b766b4b52aeb4ea02a4d07ee8f"
+          },
+          "posters": {
+            "dark": "posters/ev0119-female-dark.webp",
+            "light": "posters/ev0119-female-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0119-female-dark.mp4",
+            "darkMuscles": "loops/ev0119-female-dark-muscles.mp4",
+            "light": "loops/ev0119-female-light.mp4",
+            "lightMuscles": "loops/ev0119-female-light-muscles.mp4"
+          }
+        }
+      }
+    },
+    "ev0128": {
+      "name": "Dumbbell Shoulder Press",
+      "equipment": "Dumbbells, Upright Bench",
+      "muscles": {
+        "primary": [
+          "Shoulders"
+        ],
+        "supporting": [
+          "Triceps",
+          "upper trapezius",
+          "serratus"
+        ]
+      },
+      "tempo": {
+        "label": "Controlled eccentric · ~1.0 s press, ~2.0 s lower (3.33 s)",
+        "fps": 24,
+        "frames": 80,
+        "turnFrame": 27,
+        "phases": [
+          {
+            "name": "Press",
+            "start": 1,
+            "end": 27
+          },
+          {
+            "name": "Lower",
+            "start": 27,
+            "end": 80
+          }
+        ]
+      },
+      "grip": {
+        "type": "Overhand, angled in",
+        "width": "Just outside the shoulders",
+        "text": "Palms face forward and slightly towards each other, wrists stacked over the elbows."
+      },
+      "stance": {
+        "width": "Hip width, seated",
+        "text": "Feet flat on the floor, glutes and back against the pads."
+      },
+      "setup": [
+        "Set the bench almost upright and sit with your back against the pad.",
+        "Bring the dumbbells to ear height with your elbows slightly in front of your body.",
+        "Turn your palms a little towards each other and brace your midsection.",
+        "Bring the dumbbells up from your thighs and return them there under control. Use a spotter if you can't do both on your own."
+      ],
+      "execution": [
+        "Press the dumbbells up in a smooth path over your shoulders.",
+        "Finish with your arms almost straight and the dumbbells close but not touching.",
+        "Lower slowly until the dumbbells are level with your ears.",
+        "Keep your forearms vertical and your back on the pad throughout."
+      ],
+      "breathing": [
+        "Breathe out as you press.",
+        "Breathe in as you lower."
+      ],
+      "cues": [
+        "Back on the pad, palms angled in",
+        "Press up over the shoulders, lower to ear height"
+      ],
+      "commonMistakes": [
+        "Arching hard off the pad to finish the press.",
+        "Flaring the elbows straight out to the sides.",
+        "Cutting the lowering phase short."
+      ],
+      "learn": [
+        {
+          "title": "Setup",
+          "cue": "Sit tall with your back on the pad and feet flat.",
+          "start": 1,
+          "end": 1,
+          "view": "side"
+        },
+        {
+          "title": "Grip",
+          "cue": "Palms angled slightly in, wrists over elbows.",
+          "start": 1,
+          "end": 1,
+          "view": "front",
+          "focus": "grip"
+        },
+        {
+          "title": "Press",
+          "cue": "Drive the dumbbells up and over your shoulders.",
+          "start": 1,
+          "end": 27,
+          "view": "front"
+        },
+        {
+          "title": "Lower",
+          "cue": "Lower with control to ear height.",
+          "start": 27,
+          "end": 80,
+          "view": "side"
+        },
+        {
+          "title": "Full rep",
+          "cue": "Watch the whole movement at normal speed.",
+          "start": 1,
+          "end": 80,
+          "view": "diag"
+        }
+      ],
+      "slug": "dumbbell-shoulder-press",
+      "status": "reviewed",
+      "category": "dumbbell",
+      "frames": 80,
+      "focus": {
+        "frame": 27,
+        "label": "Press"
+      },
+      "athletes": {
+        "male": {
+          "camera": {
+            "target": [
+              0.0,
+              0.0,
+              0.96
+            ],
+            "position": [
+              2.95,
+              -3.95,
+              1.51
+            ],
+            "ortho": 2.3
+          },
+          "sourceBlendSha256": "5b923412e1238e899bca10cdc88ccfbdbb2c2a6ff03a7905c5c408fcb44bc8d4",
+          "model": {
+            "file": "models/ev0128-male.glb",
+            "bytes": 555648,
+            "sha256": "699c8d91015ab6821a68487956eebc246377239f7b3d8019c85474961fdd5791"
+          },
+          "posters": {
+            "dark": "posters/ev0128-male-dark.webp",
+            "light": "posters/ev0128-male-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0128-male-dark.mp4",
+            "darkMuscles": "loops/ev0128-male-dark-muscles.mp4",
+            "light": "loops/ev0128-male-light.mp4",
+            "lightMuscles": "loops/ev0128-male-light-muscles.mp4"
+          }
+        },
+        "female": {
+          "camera": {
+            "target": [
+              0.0,
+              0.0,
+              0.9
+            ],
+            "position": [
+              2.95,
+              -3.95,
+              1.4500000000000002
+            ],
+            "ortho": 2.12
+          },
+          "sourceBlendSha256": "7a152d520050658af001ae13fa030b416e3f719ab8e257205288b3b4c57dc28f",
+          "model": {
+            "file": "models/ev0128-female.glb",
+            "bytes": 1493344,
+            "sha256": "8489f4cf864ee8934b7ac224998b3f60bf3fe995cce8fe55e7b320b4e752ea76"
+          },
+          "posters": {
+            "dark": "posters/ev0128-female-dark.webp",
+            "light": "posters/ev0128-female-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0128-female-dark.mp4",
+            "darkMuscles": "loops/ev0128-female-dark-muscles.mp4",
+            "light": "loops/ev0128-female-light.mp4",
+            "lightMuscles": "loops/ev0128-female-light-muscles.mp4"
+          }
+        }
+      }
+    },
+    "ev0137": {
+      "name": "Goblet Squat",
+      "equipment": "Dumbbell",
+      "muscles": {
+        "primary": [
+          "Quadriceps",
+          "glutes"
+        ],
+        "supporting": [
+          "Adductors",
+          "abs"
+        ],
+        "detail": "Upper back and arms hold the dumbbell close to the chest."
+      },
+      "tempo": {
+        "label": "Slow eccentric · ~1.9 s down, ~1.0 s stand (3.33 s)",
+        "fps": 24,
+        "frames": 80,
+        "turnFrame": 47,
+        "phases": [
+          {
+            "name": "Descent",
+            "start": 1,
+            "end": 47
+          },
+          {
+            "name": "Stand",
+            "start": 47,
+            "end": 80
+          }
+        ]
+      },
+      "grip": {
+        "type": "Cupped around the top end",
+        "width": "Hands together",
+        "text": "Cup the top end of the dumbbell in both hands, palms turned in and slightly up, and let it hang straight down."
+      },
+      "stance": {
+        "width": "Just wider than the shoulders",
+        "text": "Toes turned out a little; whole foot on the floor."
+      },
+      "setup": [
+        "Hold one end of the dumbbell in both hands, close to your chest and just under your chin.",
+        "Point your elbows down.",
+        "Stand with your feet just wider than your shoulders and your toes turned out a little.",
+        "Brace your midsection and look ahead."
+      ],
+      "execution": [
+        "Bend your hips and knees together and sit down between your heels.",
+        "Keep the dumbbell close and your chest tall.",
+        "Go as deep as you can with your heels down and your back flat. Your elbows pass inside your knees.",
+        "Push through your whole foot to stand up."
+      ],
+      "breathing": [
+        "Breathe in on the way down.",
+        "Breathe out as you stand."
+      ],
+      "cues": [
+        "Dumbbell close, elbows down",
+        "Sit between your heels, chest tall"
+      ],
+      "commonMistakes": [
+        "Letting the dumbbell drift away from your chest.",
+        "Rounding your back at the bottom.",
+        "Heels lifting.",
+        "Knees caving in."
+      ],
+      "learn": [
+        {
+          "title": "Hold",
+          "cue": "Both hands under the top end, dumbbell close to your chest.",
+          "start": 1,
+          "end": 1,
+          "view": "front",
+          "focus": "grip"
+        },
+        {
+          "title": "Descent",
+          "cue": "Sit down between your heels with your chest tall.",
+          "start": 1,
+          "end": 47,
+          "view": "diag"
+        },
+        {
+          "title": "Depth",
+          "cue": "Hips just below your knees if you can, elbows inside your knees.",
+          "start": 40,
+          "end": 47,
+          "view": "side"
+        },
+        {
+          "title": "Stand",
+          "cue": "Push through your whole foot to stand up.",
+          "start": 47,
+          "end": 80,
+          "view": "side"
+        },
+        {
+          "title": "Full rep",
+          "cue": "Watch the whole movement at normal speed.",
+          "start": 1,
+          "end": 80,
+          "view": "diag"
+        }
+      ],
+      "slug": "goblet-squat",
+      "status": "reviewed",
+      "category": "dumbbell",
+      "frames": 80,
+      "focus": {
+        "frame": 47,
+        "label": "Depth"
+      },
+      "athletes": {
+        "male": {
+          "camera": {
+            "target": [
+              0.0,
+              0.0,
+              0.88
+            ],
+            "position": [
+              2.75,
+              -3.95,
+              1.5
+            ],
+            "ortho": 2.22
+          },
+          "sourceBlendSha256": "6a5cd2611f9a54b1d8cbdca80ffc70133b7cd28c84de93bd77ace39cad2f03b5",
+          "model": {
+            "file": "models/ev0137-male.glb",
+            "bytes": 571548,
+            "sha256": "93d64dc8f4fdd78649573698fb8276e38a87c5fa17a8e283313fee3eb0e31638"
+          },
+          "posters": {
+            "dark": "posters/ev0137-male-dark.webp",
+            "light": "posters/ev0137-male-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0137-male-dark.mp4",
+            "darkMuscles": "loops/ev0137-male-dark-muscles.mp4",
+            "light": "loops/ev0137-male-light.mp4",
+            "lightMuscles": "loops/ev0137-male-light-muscles.mp4"
+          }
+        },
+        "female": {
+          "camera": {
+            "target": [
+              0.0,
+              0.0,
+              0.8
+            ],
+            "position": [
+              2.75,
+              -3.95,
+              1.42
+            ],
+            "ortho": 2.04
+          },
+          "sourceBlendSha256": "8d91ba48bbc16d80d3b958a98855b4a4f80ba4632c98e5ad59632cda8c96216c",
+          "model": {
+            "file": "models/ev0137-female.glb",
+            "bytes": 945260,
+            "sha256": "6f6054d4a2d05924f435582550f5ac21facb997f93ade006d3c78cf6352cedb3"
+          },
+          "posters": {
+            "dark": "posters/ev0137-female-dark.webp",
+            "light": "posters/ev0137-female-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0137-female-dark.mp4",
+            "darkMuscles": "loops/ev0137-female-dark-muscles.mp4",
+            "light": "loops/ev0137-female-light.mp4",
+            "lightMuscles": "loops/ev0137-female-light-muscles.mp4"
+          }
+        }
+      }
+    },
+    "ev0138": {
+      "name": "Hammer Curl",
+      "equipment": "Dumbbells",
+      "muscles": {
+        "primary": [
+          "Biceps"
+        ],
+        "supporting": [
+          "Forearms"
+        ],
+        "detail": "Brachialis and brachioradialis work with the biceps in this neutral grip."
+      },
+      "tempo": {
+        "label": "Slow eccentric · ~1.0 s curl, ~2.0 s negative (3.33 s)",
+        "fps": 24,
+        "frames": 80,
+        "turnFrame": 24,
+        "phases": [
+          {
+            "name": "Curl",
+            "start": 1,
+            "end": 24
+          },
+          {
+            "name": "Lower",
+            "start": 24,
+            "end": 80
+          }
+        ]
+      },
+      "grip": {
+        "type": "Neutral (palms facing in)",
+        "width": "Dumbbells at the sides",
+        "text": "Palms facing each other, wrists straight."
+      },
+      "stance": {
+        "width": "Hip width",
+        "text": "Stand tall, knees soft."
+      },
+      "setup": [
+        "Hold the dumbbells at your sides, palms facing in.",
+        "Keep the elbows close to the sides of your ribs."
+      ],
+      "execution": [
+        "Curl the weights up, keeping the palms facing each other.",
+        "Keep the elbows near your sides.",
+        "Lower slowly until the arms are nearly straight."
+      ],
+      "breathing": [
+        "Breathe out as you curl.",
+        "Breathe in as you lower."
+      ],
+      "cues": [
+        "Neutral palms-in grip, elbows pinned",
+        "Curl crisp, lower slowly"
+      ],
+      "commonMistakes": [
+        "Elbows drifting forward.",
+        "Swinging the torso.",
+        "Rotating the palms up.",
+        "Cutting the lowering short."
+      ],
+      "learn": [
+        {
+          "title": "Grip",
+          "cue": "Neutral grip, palms facing your thighs.",
+          "start": 1,
+          "end": 1,
+          "view": "front",
+          "focus": "grip"
+        },
+        {
+          "title": "Curl",
+          "cue": "Elbows stay close; palms keep facing each other.",
+          "start": 1,
+          "end": 24,
+          "view": "side"
+        },
+        {
+          "title": "Lower",
+          "cue": "Lower slowly until the arms are nearly straight.",
+          "start": 24,
+          "end": 80,
+          "view": "diag"
+        },
+        {
+          "title": "Full rep",
+          "cue": "Watch the whole movement at normal speed.",
+          "start": 1,
+          "end": 80,
+          "view": "diag"
+        }
+      ],
+      "slug": "hammer-curl",
+      "status": "reviewed",
+      "category": "dumbbell",
+      "frames": 80,
+      "focus": {
+        "frame": 24,
+        "label": "Curl"
+      },
+      "athletes": {
+        "male": {
+          "camera": {
+            "target": [
+              0.0,
+              -0.05,
+              0.93
+            ],
+            "position": [
+              2.35,
+              -4.6,
+              1.5
+            ],
+            "ortho": 2.12
+          },
+          "sourceBlendSha256": "e9e9c72165d380688781a2aa0f0eb0b3f13f8300863d82e10b79e870f827207f",
+          "model": {
+            "file": "models/ev0138-male.glb",
+            "bytes": 668628,
+            "sha256": "b669923a07d5b00bd157a08e2527601039e7b42aef4eb1dab36b4339ba0f2eaa"
+          },
+          "posters": {
+            "dark": "posters/ev0138-male-dark.webp",
+            "light": "posters/ev0138-male-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0138-male-dark.mp4",
+            "darkMuscles": "loops/ev0138-male-dark-muscles.mp4",
+            "light": "loops/ev0138-male-light.mp4",
+            "lightMuscles": "loops/ev0138-male-light-muscles.mp4"
+          }
+        },
+        "female": {
+          "camera": {
+            "target": [
+              0.0,
+              -0.05,
+              0.85
+            ],
+            "position": [
+              2.35,
+              -4.6,
+              1.42
+            ],
+            "ortho": 1.96
+          },
+          "sourceBlendSha256": "afda3722392d2f5911e99bffa65abebcdd418265326ddd5cf53550b88b7b1b19",
+          "model": {
+            "file": "models/ev0138-female.glb",
+            "bytes": 1024872,
+            "sha256": "c987856728fdc81092a6256eee92c282bb58f2af44e59e4e96f64344d7e8cf3d"
+          },
+          "posters": {
+            "dark": "posters/ev0138-female-dark.webp",
+            "light": "posters/ev0138-female-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0138-female-dark.mp4",
+            "darkMuscles": "loops/ev0138-female-dark-muscles.mp4",
+            "light": "loops/ev0138-female-light.mp4",
+            "lightMuscles": "loops/ev0138-female-light-muscles.mp4"
+          }
+        }
+      }
+    },
+    "ev0169": {
+      "name": "Leg Extension",
+      "equipment": "Leg Extension Machine",
+      "muscles": {
+        "primary": [
+          "Quadriceps"
+        ],
+        "supporting": []
+      },
+      "tempo": {
+        "label": "Controlled eccentric · ~1.0 s extend, ~2.0 s lower (3.33 s)",
+        "fps": 24,
+        "frames": 80,
+        "turnFrame": 27,
+        "phases": [
+          {
+            "name": "Extend",
+            "start": 1,
+            "end": 27
+          },
+          {
+            "name": "Lower",
+            "start": 27,
+            "end": 80
+          }
+        ]
+      },
+      "grip": {
+        "type": "Side handles",
+        "width": "Beside the seat",
+        "text": "Hold the side handles to keep your hips on the seat."
+      },
+      "stance": {
+        "width": "Hip width, seated",
+        "text": "Knees in line with the machine's pivot, roller just above your ankles."
+      },
+      "setup": [
+        "Sit back against the pad with your knees in line with the machine's pivot.",
+        "Set the roller on your shins just above your ankles.",
+        "Hold the side handles and keep your hips on the seat."
+      ],
+      "execution": [
+        "Straighten your knees smoothly until your legs are almost straight.",
+        "Squeeze your quads for a moment at the top.",
+        "Lower slowly until your knees are bent to about 90 degrees.",
+        "Keep your thighs and back on the pads throughout."
+      ],
+      "breathing": [
+        "Breathe out as you extend.",
+        "Breathe in as you lower."
+      ],
+      "cues": [
+        "Knees in line with the pivot, hips down",
+        "Extend and squeeze, lower slowly"
+      ],
+      "commonMistakes": [
+        "Swinging the weight up with momentum.",
+        "Lifting your hips off the seat.",
+        "Letting the weight drop on the way down."
+      ],
+      "learn": [
+        {
+          "title": "Setup",
+          "cue": "Back on the pad, knees in line with the pivot.",
+          "start": 1,
+          "end": 1,
+          "view": "side"
+        },
+        {
+          "title": "Roller",
+          "cue": "Roller on your shins just above your ankles.",
+          "start": 1,
+          "end": 1,
+          "view": "side",
+          "focus": "feet"
+        },
+        {
+          "title": "Extend",
+          "cue": "Straighten your knees smoothly and squeeze your quads.",
+          "start": 1,
+          "end": 27,
+          "view": "side"
+        },
+        {
+          "title": "Lower",
+          "cue": "Lower slowly to about 90 degrees.",
+          "start": 27,
+          "end": 80,
+          "view": "diag"
+        },
+        {
+          "title": "Full rep",
+          "cue": "Watch the whole movement at normal speed.",
+          "start": 1,
+          "end": 80,
+          "view": "diag"
+        }
+      ],
+      "slug": "leg-extension",
+      "status": "reviewed",
+      "category": "machine",
+      "frames": 80,
+      "focus": {
+        "frame": 27,
+        "label": "Extend"
+      },
+      "athletes": {
+        "male": {
+          "camera": {
+            "target": [
+              -0.08,
+              -0.18,
+              0.78
+            ],
+            "position": [
+              3.2,
+              -3.5,
+              1.63
+            ],
+            "ortho": 2.34
+          },
+          "sourceBlendSha256": "f1b99ec73a7cfb08ccd6bd7063fa730eb291d710577b2d1b236dc7808e548504",
+          "model": {
+            "file": "models/ev0169-male.glb",
+            "bytes": 548020,
+            "sha256": "a2104a1c7f0375f86202bcb6e5782bfd7349ca4c9d845c3c45229858d9985ad7"
+          },
+          "posters": {
+            "dark": "posters/ev0169-male-dark.webp",
+            "light": "posters/ev0169-male-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0169-male-dark.mp4",
+            "darkMuscles": "loops/ev0169-male-dark-muscles.mp4",
+            "light": "loops/ev0169-male-light.mp4",
+            "lightMuscles": "loops/ev0169-male-light-muscles.mp4"
+          }
+        },
+        "female": {
+          "camera": {
+            "target": [
+              -0.08,
+              -0.18,
+              0.72
+            ],
+            "position": [
+              3.2,
+              -3.5,
+              1.5699999999999998
+            ],
+            "ortho": 2.18
+          },
+          "sourceBlendSha256": "93f0af19fbd93e0a28fb2e3ada1654a576519868e5418db5c480da4be332edf5",
+          "model": {
+            "file": "models/ev0169-female.glb",
+            "bytes": 914576,
+            "sha256": "f84f3a46720a6c7303bee521423bf2eca4d8c7d66fa631606c757da36b1fc46e"
+          },
+          "posters": {
+            "dark": "posters/ev0169-female-dark.webp",
+            "light": "posters/ev0169-female-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0169-female-dark.mp4",
+            "darkMuscles": "loops/ev0169-female-dark-muscles.mp4",
+            "light": "loops/ev0169-female-light.mp4",
+            "lightMuscles": "loops/ev0169-female-light-muscles.mp4"
+          }
+        }
+      }
+    },
+    "ev0170": {
+      "name": "Leg Press",
+      "equipment": "Leg Press Machine",
+      "muscles": {
+        "primary": [
+          "Quadriceps",
+          "glutes"
+        ],
+        "supporting": [
+          "Adductors",
+          "calves"
+        ]
+      },
+      "tempo": {
+        "label": "Slow eccentric · ~2.0 s down, ~1.0 s drive (3.33 s)",
+        "fps": 24,
+        "frames": 80,
+        "turnFrame": 48,
+        "phases": [
+          {
+            "name": "Lower",
+            "start": 1,
+            "end": 48
+          },
+          {
+            "name": "Drive",
+            "start": 48,
+            "end": 80
+          }
+        ]
+      },
+      "grip": {
+        "type": "Handles",
+        "width": "Side handles",
+        "text": "Hold the handles to keep the hips planted."
+      },
+      "stance": {
+        "width": "Hip to shoulder width",
+        "text": "Whole foot flat on the platform, mid-height."
+      },
+      "setup": [
+        "Sit with your back supported and hips down on the seat.",
+        "Place the feet hip to shoulder width on the platform.",
+        "Press the sled up and release the safety catches."
+      ],
+      "execution": [
+        "Lower the sled slowly by bending the knees toward the chest.",
+        "Go as deep as you can before your pelvis starts to roll off the pad.",
+        "Drive through the whole foot.",
+        "Stop just short of locking the knees.",
+        "After the last rep, engage both catches before moving your feet."
+      ],
+      "breathing": [
+        "Breathe in on the way down.",
+        "Breathe out as you press."
+      ],
+      "cues": [
+        "Control down deep, glutes planted",
+        "Grip handles, soft knee lockout"
+      ],
+      "commonMistakes": [
+        "Pelvis rolling off the pad at the bottom.",
+        "Heels lifting off the platform.",
+        "Locking the knees hard at the top.",
+        "Knees caving in."
+      ],
+      "learn": [
+        {
+          "title": "Setup",
+          "cue": "Back supported, hips down, hands on the handles.",
+          "start": 1,
+          "end": 1,
+          "view": "side"
+        },
+        {
+          "title": "Feet",
+          "cue": "Whole foot flat, hip to shoulder width.",
+          "start": 1,
+          "end": 1,
+          "view": "rear",
+          "focus": "feet"
+        },
+        {
+          "title": "Lower",
+          "cue": "Bring the knees toward the chest; hips stay planted.",
+          "start": 1,
+          "end": 48,
+          "view": "side"
+        },
+        {
+          "title": "Drive",
+          "cue": "Push through the whole foot; soft knees at the top.",
+          "start": 48,
+          "end": 80,
+          "view": "diag"
+        },
+        {
+          "title": "Full rep",
+          "cue": "Watch the whole movement at normal speed.",
+          "start": 1,
+          "end": 80,
+          "view": "diag"
+        }
+      ],
+      "slug": "leg-press",
+      "status": "reviewed",
+      "category": "machine",
+      "frames": 80,
+      "focus": {
+        "frame": 48,
+        "label": "Lower"
+      },
+      "athletes": {
+        "male": {
+          "camera": {
+            "target": [
+              0.0,
+              -0.1,
+              0.78
+            ],
+            "position": [
+              4.35,
+              0.85,
+              1.72
+            ],
+            "ortho": 2.58
+          },
+          "sourceBlendSha256": "50c28cff09949145bc74057c1ffe3991a8dbc0481d442de2e7ddac23efb723e5",
+          "model": {
+            "file": "models/ev0170-male.glb",
+            "bytes": 722868,
+            "sha256": "9b86a5444716517ca15dca1d8fc88160bb3a1814603300ff8e1353b05d573eba"
+          },
+          "posters": {
+            "dark": "posters/ev0170-male-dark.webp",
+            "light": "posters/ev0170-male-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0170-male-dark.mp4",
+            "darkMuscles": "loops/ev0170-male-dark-muscles.mp4",
+            "light": "loops/ev0170-male-light.mp4",
+            "lightMuscles": "loops/ev0170-male-light-muscles.mp4"
+          }
+        },
+        "female": {
+          "camera": {
+            "target": [
+              0.0,
+              -0.1,
+              0.78
+            ],
+            "position": [
+              4.35,
+              0.85,
+              1.72
+            ],
+            "ortho": 2.58
+          },
+          "sourceBlendSha256": "3973104b96816a4eb600c600c469f623e4dae181e929d5ce725d39be548a1860",
+          "model": {
+            "file": "models/ev0170-female.glb",
+            "bytes": 1101296,
+            "sha256": "33354a048143c6fb35adab770dd9cd8822e37e968be3d10b309b62b43b33f476"
+          },
+          "posters": {
+            "dark": "posters/ev0170-female-dark.webp",
+            "light": "posters/ev0170-female-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0170-female-dark.mp4",
+            "darkMuscles": "loops/ev0170-female-dark-muscles.mp4",
+            "light": "loops/ev0170-female-light.mp4",
+            "lightMuscles": "loops/ev0170-female-light-muscles.mp4"
+          }
+        }
+      }
+    },
+    "ev0172": {
+      "name": "Lying Leg Curl",
+      "equipment": "Lying Leg Curl Machine",
+      "muscles": {
+        "primary": [
+          "Hamstrings"
+        ],
+        "supporting": [
+          "Calves"
+        ]
+      },
+      "tempo": {
+        "label": "Controlled eccentric · ~1.0 s curl, ~2.0 s lower (3.33 s)",
+        "fps": 24,
+        "frames": 80,
+        "turnFrame": 27,
+        "phases": [
+          {
+            "name": "Curl",
+            "start": 1,
+            "end": 27
+          },
+          {
+            "name": "Lower",
+            "start": 27,
+            "end": 80
+          }
+        ]
+      },
+      "grip": {
+        "type": "Stabilizing handles",
+        "width": "Shoulder width",
+        "text": "Lightly grip the front handles to keep torso and hips planted."
+      },
+      "stance": {
+        "width": "Hip width, prone",
+        "text": "Roller pad positioned cleanly behind the lower calves just above the heels."
+      },
+      "setup": [
+        "Lie face down on the bench with your knees just past the pad edge, aligned with the pivot.",
+        "Set the roller pad behind your lower calves just above the ankles.",
+        "Hold the front handles lightly and press your hips into the pad."
+      ],
+      "execution": [
+        "Curl your heels toward your glutes as far as you can comfortably while keeping your hips on the pad.",
+        "Keep your hips pressed flat against the pad throughout the entire curl.",
+        "Pause briefly at the top squeeze without jerking the lower back.",
+        "Lower the pad slowly until the knees are almost straight, keeping tension on the hamstrings."
+      ],
+      "breathing": [
+        "Breathe out as you curl the pad upward.",
+        "Breathe in as you lower the weight slowly."
+      ],
+      "cues": [
+        "Hips pressed into pad, knees aligned with pivot",
+        "Curl heels smoothly toward glutes, lower slowly"
+      ],
+      "commonMistakes": [
+        "Lifting the hips off the pad to force the last few inches of range.",
+        "Placing the roller too high on the calves or letting it slip over the heels.",
+        "Dropping the weight fast on the way down."
+      ],
+      "learn": [
+        {
+          "title": "Setup",
+          "cue": "Lie prone with knees aligned to the pivot and hips pressed into the pad.",
+          "start": 1,
+          "end": 1,
+          "view": "side"
+        },
+        {
+          "title": "Roller",
+          "cue": "Pad rests cleanly above the heels, feet neutral.",
+          "start": 1,
+          "end": 1,
+          "view": "side",
+          "focus": "feet"
+        },
+        {
+          "title": "Curl",
+          "cue": "Curl your heels toward your glutes as far as is comfortable. Keep your hips on the pad.",
+          "start": 1,
+          "end": 27,
+          "view": "side"
+        },
+        {
+          "title": "Lower",
+          "cue": "Extend slowly under control without letting the stack slam.",
+          "start": 27,
+          "end": 80,
+          "view": "diag"
+        },
+        {
+          "title": "Full rep",
+          "cue": "Watch the whole movement at normal speed.",
+          "start": 1,
+          "end": 80,
+          "view": "diag"
+        }
+      ],
+      "slug": "lying-leg-curl",
+      "status": "reviewed",
+      "category": "machine",
+      "frames": 80,
+      "focus": {
+        "frame": 27,
+        "label": "Curl"
+      },
+      "athletes": {
+        "male": {
+          "camera": {
+            "target": [
+              0.0,
+              0.02,
+              0.72
+            ],
+            "position": [
+              3.2,
+              -3.2,
+              1.8699999999999999
+            ],
+            "ortho": 2.46
+          },
+          "sourceBlendSha256": "e7eddbfbef5f105ec124457c3b057f457d08ea624d4ec9bef3b2658cc19931e6",
+          "model": {
+            "file": "models/ev0172-male.glb",
+            "bytes": 547292,
+            "sha256": "834189120cf5bbf42587cd5e9f2e4682c23ed4a0cd3641c9b4c87aee8f2c31cd"
+          },
+          "posters": {
+            "dark": "posters/ev0172-male-dark.webp",
+            "light": "posters/ev0172-male-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0172-male-dark.mp4",
+            "darkMuscles": "loops/ev0172-male-dark-muscles.mp4",
+            "light": "loops/ev0172-male-light.mp4",
+            "lightMuscles": "loops/ev0172-male-light-muscles.mp4"
+          }
+        },
+        "female": {
+          "camera": {
+            "target": [
+              0.0,
+              0.02,
+              0.68
+            ],
+            "position": [
+              3.2,
+              -3.2,
+              1.83
+            ],
+            "ortho": 2.3
+          },
+          "sourceBlendSha256": "2d518050d7c83ed17b6563fb81285cebbadf83146a72aa3d9f2bb7c12411268c",
+          "model": {
+            "file": "models/ev0172-female.glb",
+            "bytes": 912384,
+            "sha256": "9e1584ac6f0f056344cd681440cc2959c6830cb3e10774705eee8f7c4dc046d4"
+          },
+          "posters": {
+            "dark": "posters/ev0172-female-dark.webp",
+            "light": "posters/ev0172-female-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0172-female-dark.mp4",
+            "darkMuscles": "loops/ev0172-female-dark-muscles.mp4",
+            "light": "loops/ev0172-female-light.mp4",
+            "lightMuscles": "loops/ev0172-female-light-muscles.mp4"
+          }
+        }
+      }
+    },
+    "ev0173": {
+      "name": "Machine Chest Press",
+      "equipment": "Chest Press Machine",
+      "muscles": {
+        "primary": [
+          "Chest"
+        ],
+        "supporting": [
+          "Front deltoids",
+          "triceps"
+        ]
+      },
+      "tempo": {
+        "label": "Controlled eccentric · ~1.0 s press, ~2.0 s return (3.33 s)",
+        "fps": 24,
+        "frames": 80,
+        "turnFrame": 27,
+        "phases": [
+          {
+            "name": "Press",
+            "start": 1,
+            "end": 27
+          },
+          {
+            "name": "Return",
+            "start": 27,
+            "end": 80
+          }
+        ]
+      },
+      "grip": {
+        "type": "Overhand, thumbs wrapped",
+        "width": "Wider than shoulder width on horizontal handles",
+        "text": "Wrap your thumbs around the handles with straight wrists in line with your forearms."
+      },
+      "stance": {
+        "width": "Shoulder width, seated",
+        "text": "Feet flat on the floor with back, head, and glutes pressed against the pads."
+      },
+      "setup": [
+        "Adjust the seat height so the handles line up with your mid to lower chest.",
+        "Press your head, upper back, and glutes firmly against the pads with feet flat on the floor.",
+        "Pull your shoulder blades back and down, then grip the handles with thumbs wrapped."
+      ],
+      "execution": [
+        "Press the handles forward smoothly until your arms are almost straight without locking out.",
+        "Keep your shoulder blades pinned to the back pad so your shoulders do not roll forward.",
+        "Pause briefly at the front of the press under control.",
+        "Return slowly through a comfortable range, keeping your elbows about 45 to 60 degrees from your torso."
+      ],
+      "breathing": [
+        "Breathe out as you press the handles forward.",
+        "Breathe in as you return the handles slowly."
+      ],
+      "cues": [
+        "Handles at mid chest, shoulder blades back",
+        "Press to soft lockout, return slowly"
+      ],
+      "commonMistakes": [
+        "Flaring the elbows out to 90 degrees or setting the seat too low.",
+        "Letting the shoulders roll forward off the pad at full extension.",
+        "Dropping the weight stack fast on the return instead of controlling the stretch."
+      ],
+      "learn": [
+        {
+          "title": "Setup",
+          "cue": "Back, head, and glutes on the pads, feet flat, handles level with mid chest.",
+          "start": 1,
+          "end": 1,
+          "view": "side"
+        },
+        {
+          "title": "Grip",
+          "cue": "Thumbs wrapped around the horizontal handles with straight wrists.",
+          "start": 1,
+          "end": 1,
+          "view": "diag",
+          "focus": "grip"
+        },
+        {
+          "title": "Press",
+          "cue": "Press forward to almost straight arms while keeping shoulder blades pinned back.",
+          "start": 1,
+          "end": 27,
+          "view": "side"
+        },
+        {
+          "title": "Return",
+          "cue": "Return slowly until you feel a comfortable chest stretch, without forcing your elbows back.",
+          "start": 27,
+          "end": 80,
+          "view": "front"
+        },
+        {
+          "title": "Full rep",
+          "cue": "Watch the whole movement at normal speed.",
+          "start": 1,
+          "end": 80,
+          "view": "diag"
+        }
+      ],
+      "slug": "machine-chest-press",
+      "status": "reviewed",
+      "category": "machine",
+      "frames": 80,
+      "focus": {
+        "frame": 27,
+        "label": "Press"
+      },
+      "athletes": {
+        "male": {
+          "camera": {
+            "target": [
+              0.0,
+              0.08,
+              0.9
+            ],
+            "position": [
+              3.0,
+              -4.0,
+              1.48
+            ],
+            "ortho": 2.32
+          },
+          "sourceBlendSha256": "1d9b66ca734c8a0b254dd942fa3682d08e5b934d2114d71a97511006db9022f6",
+          "model": {
+            "file": "models/ev0173-male.glb",
+            "bytes": 563260,
+            "sha256": "44fef3648713608963303d93d54c7c73ab61f94e956c624342ce171c2482b714"
+          },
+          "posters": {
+            "dark": "posters/ev0173-male-dark.webp",
+            "light": "posters/ev0173-male-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0173-male-dark.mp4",
+            "darkMuscles": "loops/ev0173-male-dark-muscles.mp4",
+            "light": "loops/ev0173-male-light.mp4",
+            "lightMuscles": "loops/ev0173-male-light-muscles.mp4"
+          }
+        },
+        "female": {
+          "camera": {
+            "target": [
+              0.0,
+              0.08,
+              0.85
+            ],
+            "position": [
+              3.0,
+              -4.0,
+              1.43
+            ],
+            "ortho": 2.24
+          },
+          "sourceBlendSha256": "5ba2d1d3b146ccbca7e7703f34bd5749f5eb00c13f68aea10d7f4f4d64f4405f",
+          "model": {
+            "file": "models/ev0173-female.glb",
+            "bytes": 1008596,
+            "sha256": "a2c933b1743fe44de07ef8ed2d6f64455de31430c88d483a539d34ef496cce4f"
+          },
+          "posters": {
+            "dark": "posters/ev0173-female-dark.webp",
+            "light": "posters/ev0173-female-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0173-female-dark.mp4",
+            "darkMuscles": "loops/ev0173-female-dark-muscles.mp4",
+            "light": "loops/ev0173-female-light.mp4",
+            "lightMuscles": "loops/ev0173-female-light-muscles.mp4"
+          }
+        }
+      }
+    },
+    "ev0176": {
+      "name": "Machine Hip Thrust",
+      "equipment": "Hip Thrust Machine",
+      "muscles": {
+        "primary": [
+          "Glutes"
+        ],
+        "supporting": [
+          "Hamstrings"
+        ]
+      },
+      "tempo": {
+        "label": "Controlled eccentric · ~1.0 s thrust, ~2.0 s lower (3.33 s)",
+        "fps": 24,
+        "frames": 80,
+        "turnFrame": 27,
+        "phases": [
+          {
+            "name": "Thrust",
+            "start": 1,
+            "end": 27
+          },
+          {
+            "name": "Lower",
+            "start": 27,
+            "end": 80
+          }
+        ]
+      },
+      "grip": {
+        "type": "Side handles",
+        "width": "Beside your hips",
+        "text": "Hold the side handles lightly to stay steady."
+      },
+      "stance": {
+        "width": "Shoulder width",
+        "text": "Feet flat on the plate, shins vertical at the top."
+      },
+      "setup": [
+        "Rest your upper back on the pad, just below your shoulder blades.",
+        "Set the hip pad across the front of your hips.",
+        "Place your feet flat so your shins are vertical at the top.",
+        "Secure the hip pad before you release the load, and check the lever is supported before you step out."
+      ],
+      "execution": [
+        "Push through your heels and drive your hips up.",
+        "Stop when your shoulders, hips and knees form a straight line.",
+        "Squeeze your glutes for a moment at the top.",
+        "Lower your hips slowly without losing contact with the pads."
+      ],
+      "breathing": [
+        "Breathe out as you drive up.",
+        "Breathe in as you lower."
+      ],
+      "cues": [
+        "Upper back on the pad, chin tucked",
+        "Drive through the heels to a straight line, squeeze"
+      ],
+      "commonMistakes": [
+        "Arching your lower back to get higher.",
+        "Pushing through your toes.",
+        "Placing your feet too far in or too far out."
+      ],
+      "learn": [
+        {
+          "title": "Setup",
+          "cue": "Upper back on the pad, hip pad across your hips.",
+          "start": 1,
+          "end": 1,
+          "view": "side"
+        },
+        {
+          "title": "Feet",
+          "cue": "Feet flat, about shoulder width.",
+          "start": 1,
+          "end": 1,
+          "view": "diag",
+          "focus": "feet"
+        },
+        {
+          "title": "Thrust",
+          "cue": "Drive through your heels until your body forms a straight line.",
+          "start": 1,
+          "end": 27,
+          "view": "side"
+        },
+        {
+          "title": "Lower",
+          "cue": "Lower your hips slowly and stay on the pads.",
+          "start": 27,
+          "end": 80,
+          "view": "diag"
+        },
+        {
+          "title": "Full rep",
+          "cue": "Watch the whole movement at normal speed.",
+          "start": 1,
+          "end": 80,
+          "view": "diag"
+        }
+      ],
+      "slug": "machine-hip-thrust",
+      "status": "reviewed",
+      "category": "machine",
+      "frames": 80,
+      "focus": {
+        "frame": 27,
+        "label": "Thrust"
+      },
+      "athletes": {
+        "male": {
+          "camera": {
+            "target": [
+              -0.04,
+              -0.06,
+              0.5
+            ],
+            "position": [
+              4.1,
+              -2.35,
+              1.3
+            ],
+            "ortho": 2.32
+          },
+          "sourceBlendSha256": "5b189f95063a76216a2cf8a6d96787ff798f1776f609983304b668ea86da7e37",
+          "model": {
+            "file": "models/ev0176-male.glb",
+            "bytes": 569824,
+            "sha256": "1371c81ce752a3d0745f86fb05d78cbb25c4b031c68b23c155a4c92f669e3ff8"
+          },
+          "posters": {
+            "dark": "posters/ev0176-male-dark.webp",
+            "light": "posters/ev0176-male-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0176-male-dark.mp4",
+            "darkMuscles": "loops/ev0176-male-dark-muscles.mp4",
+            "light": "loops/ev0176-male-light.mp4",
+            "lightMuscles": "loops/ev0176-male-light-muscles.mp4"
+          }
+        },
+        "female": {
+          "camera": {
+            "target": [
+              -0.04,
+              -0.06,
+              0.46
+            ],
+            "position": [
+              4.1,
+              -2.35,
+              1.26
+            ],
+            "ortho": 2.15
+          },
+          "sourceBlendSha256": "1509c60d37393b7202908b4785a7ef4e69f63e22c5da24ef09b18a6e3cd1fa79",
+          "model": {
+            "file": "models/ev0176-female.glb",
+            "bytes": 931828,
+            "sha256": "6e767a006874e25e219fc92ad7518d5a81f072f12c3715c77e8ea921ff1a061f"
+          },
+          "posters": {
+            "dark": "posters/ev0176-female-dark.webp",
+            "light": "posters/ev0176-female-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0176-female-dark.mp4",
+            "darkMuscles": "loops/ev0176-female-dark-muscles.mp4",
+            "light": "loops/ev0176-female-light.mp4",
+            "lightMuscles": "loops/ev0176-female-light-muscles.mp4"
+          }
+        }
+      }
+    },
+    "ev0180": {
+      "name": "Machine Row",
+      "equipment": "Seated Row Machine",
+      "muscles": {
+        "primary": [
+          "Rhomboids",
+          "lats"
+        ],
+        "supporting": [
+          "Biceps",
+          "rear deltoids"
+        ]
+      },
+      "tempo": {
+        "label": "Controlled eccentric · ~1.0 s pull, ~2.0 s return (3.33 s)",
+        "fps": 24,
+        "frames": 80,
+        "turnFrame": 27,
+        "phases": [
+          {
+            "name": "Pull",
+            "start": 1,
+            "end": 27
+          },
+          {
+            "name": "Return",
+            "start": 27,
+            "end": 80
+          }
+        ]
+      },
+      "grip": {
+        "type": "Neutral",
+        "width": "Shoulder width on vertical handles",
+        "text": "Palms face each other on the neutral handles with straight wrists."
+      },
+      "stance": {
+        "width": "Hip width, seated",
+        "text": "Feet planted flat on the floor with your chest pressed squarely against the front pad."
+      },
+      "setup": [
+        "Adjust the seat so the chest pad supports your mid chest and leaves your shoulders free.",
+        "Plant both feet flat on the floor and keep your chest pressed against the pad.",
+        "Reach forward to grab the neutral handles with long arms and straight wrists."
+      ],
+      "execution": [
+        "Pull the handles back toward your lower ribs by driving your elbows behind your back.",
+        "Keep your elbows about 20 to 40 degrees from your sides and squeeze your shoulder blades together.",
+        "Pause briefly at your lower ribs while keeping your chest firmly against the pad.",
+        "Extend your arms forward slowly to a full stretch without letting the stack slam."
+      ],
+      "breathing": [
+        "Breathe out as you pull the handles back to your lower ribs.",
+        "Breathe in as you return forward under control."
+      ],
+      "cues": [
+        "Chest glued to the pad, neutral grip",
+        "Drive elbows past your back and squeeze"
+      ],
+      "commonMistakes": [
+        "Pulling the chest off the pad and leaning back to heave the weight.",
+        "Shrugging the shoulders up toward the ears during the pull.",
+        "Cutting the stretch short on the return instead of extending the arms long."
+      ],
+      "learn": [
+        {
+          "title": "Setup",
+          "cue": "Chest square on the pad, feet flat on the floor, arms extended long.",
+          "start": 1,
+          "end": 1,
+          "view": "side"
+        },
+        {
+          "title": "Grip",
+          "cue": "Neutral grip with palms facing each other and straight wrists.",
+          "start": 1,
+          "end": 1,
+          "view": "diag",
+          "focus": "grip"
+        },
+        {
+          "title": "Pull",
+          "cue": "Pull the handles toward your lower ribs, driving your elbows back and squeezing your shoulder blades together.",
+          "start": 1,
+          "end": 27,
+          "view": "side"
+        },
+        {
+          "title": "Return",
+          "cue": "Extend your arms forward slowly while keeping your chest on the pad.",
+          "start": 27,
+          "end": 80,
+          "view": "front"
+        },
+        {
+          "title": "Full rep",
+          "cue": "Watch the whole movement at normal speed.",
+          "start": 1,
+          "end": 80,
+          "view": "diag"
+        }
+      ],
+      "slug": "machine-row",
+      "status": "reviewed",
+      "category": "machine",
+      "frames": 80,
+      "focus": {
+        "frame": 27,
+        "label": "Pull"
+      },
+      "muscleView": "rear-diag",
+      "athletes": {
+        "male": {
+          "camera": {
+            "target": [
+              -0.1,
+              -0.24,
+              0.86
+            ],
+            "position": [
+              3.0,
+              -4.0,
+              1.44
+            ],
+            "ortho": 2.45
+          },
+          "sourceBlendSha256": "98778391483d9be5cb1797d087f8ff580a7b4bf3f1c4210774a4c9b1e7803a88",
+          "model": {
+            "file": "models/ev0180-male.glb",
+            "bytes": 569108,
+            "sha256": "d77ba89471a7219827ee88e7fd789f8e627a9629d0c8072a012db524b87f5f6c"
+          },
+          "posters": {
+            "dark": "posters/ev0180-male-dark.webp",
+            "light": "posters/ev0180-male-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0180-male-dark.mp4",
+            "darkMuscles": "loops/ev0180-male-dark-muscles.mp4",
+            "light": "loops/ev0180-male-light.mp4",
+            "lightMuscles": "loops/ev0180-male-light-muscles.mp4"
+          }
+        },
+        "female": {
+          "camera": {
+            "target": [
+              -0.1,
+              -0.24,
+              0.8
+            ],
+            "position": [
+              3.0,
+              -4.0,
+              1.38
+            ],
+            "ortho": 2.3
+          },
+          "sourceBlendSha256": "62e1c79f63cb97aec0c239f851ae5e6e47bde4dcec74bed9fd8a882c8a1a47bb",
+          "model": {
+            "file": "models/ev0180-female.glb",
+            "bytes": 1021364,
+            "sha256": "ecd0b7ee60a35775eb5482fc65676f322d7440cb03e40f8d25749eee7fd5f51a"
+          },
+          "posters": {
+            "dark": "posters/ev0180-female-dark.webp",
+            "light": "posters/ev0180-female-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0180-female-dark.mp4",
+            "darkMuscles": "loops/ev0180-female-dark-muscles.mp4",
+            "light": "loops/ev0180-female-light.mp4",
+            "lightMuscles": "loops/ev0180-female-light-muscles.mp4"
+          }
+        }
+      }
+    },
+    "ev0196": {
+      "name": "Standing Calf Raise",
+      "equipment": "Standing Calf Raise Machine",
+      "muscles": {
+        "primary": [
+          "Calves"
+        ],
+        "supporting": []
+      },
+      "tempo": {
+        "label": "Controlled eccentric · ~1.0 s rise, ~2.0 s lower (3.33 s)",
+        "fps": 24,
+        "frames": 80,
+        "turnFrame": 27,
+        "phases": [
+          {
+            "name": "Rise",
+            "start": 1,
+            "end": 27
+          },
+          {
+            "name": "Lower",
+            "start": 27,
+            "end": 80
+          }
+        ]
+      },
+      "grip": {
+        "type": "Pad handles",
+        "width": "Shoulder width",
+        "text": "Hold the handles lightly to steady the shoulder pads."
+      },
+      "stance": {
+        "width": "Hip width",
+        "text": "Balls of your feet on the step with your heels free to drop."
+      },
+      "setup": [
+        "Set the pads to shoulder height and step onto the block.",
+        "Place the balls of your feet on the edge with your heels hanging off.",
+        "Stand tall with your knees almost straight.",
+        "Release the safety catch if there is one, and set it again before you step off."
+      ],
+      "execution": [
+        "Rise as high as you can onto the balls of your feet.",
+        "Pause and squeeze your calves at the top.",
+        "Lower your heels slowly to a comfortable stretch, keeping the balls of your feet securely on the step.",
+        "Keep your knees and hips still so your calves do the work."
+      ],
+      "breathing": [
+        "Breathe out as you rise.",
+        "Breathe in as you lower."
+      ],
+      "cues": [
+        "Balls of the feet on the step, legs long",
+        "Rise high, pause, then drop the heels slowly"
+      ],
+      "commonMistakes": [
+        "Bouncing out of the bottom position.",
+        "Bending the knees to push the weight up.",
+        "Cutting the lowering phase short of a comfortable stretch."
+      ],
+      "learn": [
+        {
+          "title": "Setup",
+          "cue": "Stand tall under the pads, heels hanging off the step.",
+          "start": 1,
+          "end": 1,
+          "view": "side"
+        },
+        {
+          "title": "Feet",
+          "cue": "Balls of your feet planted, heels below the step.",
+          "start": 1,
+          "end": 1,
+          "view": "side",
+          "focus": "feet"
+        },
+        {
+          "title": "Rise",
+          "cue": "Push up as high as you can and squeeze.",
+          "start": 1,
+          "end": 27,
+          "view": "side"
+        },
+        {
+          "title": "Lower",
+          "cue": "Lower your heels slowly to a comfortable stretch, balls of your feet secure on the step.",
+          "start": 27,
+          "end": 80,
+          "view": "rear"
+        },
+        {
+          "title": "Full rep",
+          "cue": "Watch the whole movement at normal speed.",
+          "start": 1,
+          "end": 80,
+          "view": "diag"
+        }
+      ],
+      "slug": "standing-calf-raise",
+      "status": "reviewed",
+      "category": "machine",
+      "frames": 80,
+      "focus": {
+        "frame": 27,
+        "label": "Rise"
+      },
+      "athletes": {
+        "male": {
+          "camera": {
+            "target": [
+              -0.1,
+              -0.04,
+              1.05
+            ],
+            "position": [
+              4.05,
+              2.55,
+              1.47
+            ],
+            "ortho": 2.65
+          },
+          "sourceBlendSha256": "1e7eeb3eba6855ae271348ae50555d0128d0608cd59eb5dec77ef44c513f0af2",
+          "model": {
+            "file": "models/ev0196-male.glb",
+            "bytes": 540792,
+            "sha256": "dd3319264b821973a53b37e7fd2b5acb98d77c5f837da3d9dcd7d8e9d257fc54"
+          },
+          "posters": {
+            "dark": "posters/ev0196-male-dark.webp",
+            "light": "posters/ev0196-male-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0196-male-dark.mp4",
+            "darkMuscles": "loops/ev0196-male-dark-muscles.mp4",
+            "light": "loops/ev0196-male-light.mp4",
+            "lightMuscles": "loops/ev0196-male-light-muscles.mp4"
+          }
+        },
+        "female": {
+          "camera": {
+            "target": [
+              -0.1,
+              -0.04,
+              0.96
+            ],
+            "position": [
+              4.05,
+              2.55,
+              1.38
+            ],
+            "ortho": 2.45
+          },
+          "sourceBlendSha256": "fc31508debe0d8f65a6c9ed1507bb0dbc65ce3471ef08584a7db3e5d46d0d9b8",
+          "model": {
+            "file": "models/ev0196-female.glb",
+            "bytes": 894128,
+            "sha256": "5bb30308675485025759c8f92a1ace70038608152154115a2024fd54ef219061"
+          },
+          "posters": {
+            "dark": "posters/ev0196-female-dark.webp",
+            "light": "posters/ev0196-female-light.webp"
+          },
+          "loops": {
+            "dark": "loops/ev0196-female-dark.mp4",
+            "darkMuscles": "loops/ev0196-female-dark-muscles.mp4",
+            "light": "loops/ev0196-female-light.mp4",
+            "lightMuscles": "loops/ev0196-female-light-muscles.mp4"
+          }
+        }
+      }
+    }
+  }
+}

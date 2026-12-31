@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "name": "Example",
+  "wordmark": "NORTHLINE",
+  "mark": {
+    "viewBox": [
+      32,
+      20
+    ],
+    "shapes": [
+      {
+        "x": 1,
+        "y": 11,
+        "w": 8,
+        "h": 8,
+        "r": 1,
+        "color": "accentSoft"
+      },
+      {
+        "x": 12,
+        "y": 6,
+        "w": 8,
+        "h": 13,
+        "r": 1,
+        "color": "accent"
+      },
+      {
+        "x": 23,
+        "y": 1,
+        "w": 8,
+        "h": 18,
+        "r": 1,
+        "color": "ink"
+      }
+    ]
+  },
+  "font": null,
+  "colors": {
+    "dark": {
+      "accent": "#36D9BD",
+      "accentSoft": "#97F2D9",
+      "ink": "#F4FAFF"
+    },
+    "light": {
+      "accent": "#08776A",
+      "accentSoft": "#21AA95",
+      "ink": "#102D36"
+    },
+    "equipment": {
+      "accent": "#36D9BD",
+      "accentSoft": "#97F2D9",
+      "ink": "#F4FAFF"
+    }
+  },
+  "show": {
+    "equipment": true,
+    "walls": true,
+    "floor": true
+  },
+  "wallLogo": null,
+  "garments": {
+    "shorts": "#103B46",
+    "top": "#14796F",
+    "plates": "#154553"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "assetId": "ev0128",
+  "name": "Dumbbell Shoulder Press",
+  "equipment": "Dumbbells, Upright Bench",
+  "muscles": {
+    "primary": [
+      "Shoulders"
+    ],
+    "supporting": [
+      "Triceps",
+      "upper trapezius",
+      "serratus"
+    ]
+  },
+  "tempo": {
+    "label": "Controlled eccentric · ~1.0 s press, ~2.0 s lower (3.33 s)",
+    "fps": 24,
+    "frames": 80,
+    "turnFrame": 27,
+    "phases": [
+      {
+        "name": "Press",
+        "start": 1,
+        "end": 27
+      },
+      {
+        "name": "Lower",
+        "start": 27,
+        "end": 80
+      }
+    ]
+  },
+  "grip": {
+    "type": "Overhand, angled in",
+    "width": "Just outside the shoulders",
+    "text": "Palms face forward and slightly towards each other, wrists stacked over the elbows."
+  },
+  "stance": {
+    "width": "Hip width, seated",
+    "text": "Feet flat on the floor, glutes and back against the pads."
+  },
+  "setup": [
+    "Set the bench almost upright and sit with your back against the pad.",
+    "Bring the dumbbells to ear height with your elbows slightly in front of your body.",
+    "Turn your palms a little towards each other and brace your midsection.",
+    "Bring the dumbbells up from your thighs and return them there under control. Use a spotter if you can't do both on your own."
+  ],
+  "execution": [
+    "Press the dumbbells up in a smooth path over your shoulders.",
+    "Finish with your arms almost straight and the dumbbells close but not touching.",
+    "Lower slowly until the dumbbells are level with your ears.",
+    "Keep your forearms vertical and your back on the pad throughout."
+  ],
+  "breathing": [
+    "Breathe out as you press.",
+    "Breathe in as you lower."
+  ],
+  "cues": [
+    "Back on the pad, palms angled in",
+    "Press up over the shoulders, lower to ear height"
+  ],
+  "commonMistakes": [
+    "Arching hard off the pad to finish the press.",
+    "Flaring the elbows straight out to the sides.",
+    "Cutting the lowering phase short."
+  ],
+  "learn": [
+    {
+      "title": "Setup",
+      "cue": "Sit tall with your back on the pad and feet flat.",
+      "start": 1,
+      "end": 1,
+      "view": "side"
+    },
+    {
+      "title": "Grip",
+      "cue": "Palms angled slightly in, wrists over elbows.",
+      "start": 1,
+      "end": 1,
+      "view": "front",
+      "focus": "grip"
+    },
+    {
+      "title": "Press",
+      "cue": "Drive the dumbbells up and over your shoulders.",
+      "start": 1,
+      "end": 27,
+      "view": "front"
+    },
+    {
+      "title": "Lower",
+      "cue": "Lower with control to ear height.",
+      "start": 27,
+      "end": 80,
+      "view": "side"
+    },
+    {
+      "title": "Full rep",
+      "cue": "Watch the whole movement at normal speed.",
+      "start": 1,
+      "end": 80,
+      "view": "diag"
+    }
+  ],
+  "slug": "dumbbell-shoulder-press",
+  "status": "reviewed",
+  "category": "dumbbell",
+  "frames": 80,
+  "muscleKeys": {
+    "primary": [
+      "deltoids"
+    ],
+    "supporting": [
+      "triceps",
+      "upperTrapezius",
+      "serratus"
+    ]
+  },
+  "posterFrame": 27,
+  "stillFrame": 27,
+  "focus": {
+    "frame": 27,
+    "label": "Press"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "assetId": "ev0170",
+  "name": "Leg Press",
+  "equipment": "Leg Press Machine",
+  "muscles": {
+    "primary": [
+      "Quadriceps",
+      "glutes"
+    ],
+    "supporting": [
+      "Adductors",
+      "calves"
+    ]
+  },
+  "tempo": {
+    "label": "Slow eccentric · ~2.0 s down, ~1.0 s drive (3.33 s)",
+    "fps": 24,
+    "frames": 80,
+    "turnFrame": 48,
+    "phases": [
+      {
+        "name": "Lower",
+        "start": 1,
+        "end": 48
+      },
+      {
+        "name": "Drive",
+        "start": 48,
+        "end": 80
+      }
+    ]
+  },
+  "grip": {
+    "type": "Handles",
+    "width": "Side handles",
+    "text": "Hold the handles to keep the hips planted."
+  },
+  "stance": {
+    "width": "Hip to shoulder width",
+    "text": "Whole foot flat on the platform, mid-height."
+  },
+  "setup": [
+    "Sit with your back supported and hips down on the seat.",
+    "Place the feet hip to shoulder width on the platform.",
+    "Press the sled up and release the safety catches."
+  ],
+  "execution": [
+    "Lower the sled slowly by bending the knees toward the chest.",
+    "Go as deep as you can before your pelvis starts to roll off the pad.",
+    "Drive through the whole foot.",
+    "Stop just short of locking the knees.",
+    "After the last rep, engage both catches before moving your feet."
+  ],
+  "breathing": [
+    "Breathe in on the way down.",
+    "Breathe out as you press."
+  ],
+  "cues": [
+    "Control down deep, glutes planted",
+    "Grip handles, soft knee lockout"
+  ],
+  "commonMistakes": [
+    "Pelvis rolling off the pad at the bottom.",
+    "Heels lifting off the platform.",
+    "Locking the knees hard at the top.",
+    "Knees caving in."
+  ],
+  "learn": [
+    {
+      "title": "Setup",
+      "cue": "Back supported, hips down, hands on the handles.",
+      "start": 1,
+      "end": 1,
+      "view": "side"
+    },
+    {
+      "title": "Feet",
+      "cue": "Whole foot flat, hip to shoulder width.",
+      "start": 1,
+      "end": 1,
+      "view": "rear",
+      "focus": "feet"
+    },
+    {
+      "title": "Lower",
+      "cue": "Bring the knees toward the chest; hips stay planted.",
+      "start": 1,
+      "end": 48,
+      "view": "side"
+    },
+    {
+      "title": "Drive",
+      "cue": "Push through the whole foot; soft knees at the top.",
+      "start": 48,
+      "end": 80,
+      "view": "diag"
+    },
+    {
+      "title": "Full rep",
+      "cue": "Watch the whole movement at normal speed.",
+      "start": 1,
+      "end": 80,
+      "view": "diag"
+    }
+  ],
+  "slug": "leg-press",
+  "status": "reviewed",
+  "category": "machine",
+  "frames": 80,
+  "muscleKeys": {
+    "primary": [
+      "quadriceps",
+      "gluteal"
+    ],
+    "supporting": [
+      "adductors",
+      "calves"
+    ]
+  },
+  "posterFrame": 50,
+  "stillFrame": 50,
+  "focus": {
+    "frame": 48,
+    "label": "Lower"
+  }
+}

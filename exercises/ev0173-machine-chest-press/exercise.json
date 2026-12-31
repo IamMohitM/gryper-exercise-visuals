@@ -1,0 +1,122 @@
+{
+  "assetId": "ev0173",
+  "name": "Machine Chest Press",
+  "equipment": "Chest Press Machine",
+  "muscles": {
+    "primary": [
+      "Chest"
+    ],
+    "supporting": [
+      "Front deltoids",
+      "triceps"
+    ]
+  },
+  "tempo": {
+    "label": "Controlled eccentric · ~1.0 s press, ~2.0 s return (3.33 s)",
+    "fps": 24,
+    "frames": 80,
+    "turnFrame": 27,
+    "phases": [
+      {
+        "name": "Press",
+        "start": 1,
+        "end": 27
+      },
+      {
+        "name": "Return",
+        "start": 27,
+        "end": 80
+      }
+    ]
+  },
+  "grip": {
+    "type": "Overhand, thumbs wrapped",
+    "width": "Wider than shoulder width on horizontal handles",
+    "text": "Wrap your thumbs around the handles with straight wrists in line with your forearms."
+  },
+  "stance": {
+    "width": "Shoulder width, seated",
+    "text": "Feet flat on the floor with back, head, and glutes pressed against the pads."
+  },
+  "setup": [
+    "Adjust the seat height so the handles line up with your mid to lower chest.",
+    "Press your head, upper back, and glutes firmly against the pads with feet flat on the floor.",
+    "Pull your shoulder blades back and down, then grip the handles with thumbs wrapped."
+  ],
+  "execution": [
+    "Press the handles forward smoothly until your arms are almost straight without locking out.",
+    "Keep your shoulder blades pinned to the back pad so your shoulders do not roll forward.",
+    "Pause briefly at the front of the press under control.",
+    "Return slowly through a comfortable range, keeping your elbows about 45 to 60 degrees from your torso."
+  ],
+  "breathing": [
+    "Breathe out as you press the handles forward.",
+    "Breathe in as you return the handles slowly."
+  ],
+  "cues": [
+    "Handles at mid chest, shoulder blades back",
+    "Press to soft lockout, return slowly"
+  ],
+  "commonMistakes": [
+    "Flaring the elbows out to 90 degrees or setting the seat too low.",
+    "Letting the shoulders roll forward off the pad at full extension.",
+    "Dropping the weight stack fast on the return instead of controlling the stretch."
+  ],
+  "learn": [
+    {
+      "title": "Setup",
+      "cue": "Back, head, and glutes on the pads, feet flat, handles level with mid chest.",
+      "start": 1,
+      "end": 1,
+      "view": "side"
+    },
+    {
+      "title": "Grip",
+      "cue": "Thumbs wrapped around the horizontal handles with straight wrists.",
+      "start": 1,
+      "end": 1,
+      "view": "diag",
+      "focus": "grip"
+    },
+    {
+      "title": "Press",
+      "cue": "Press forward to almost straight arms while keeping shoulder blades pinned back.",
+      "start": 1,
+      "end": 27,
+      "view": "side"
+    },
+    {
+      "title": "Return",
+      "cue": "Return slowly until you feel a comfortable chest stretch, without forcing your elbows back.",
+      "start": 27,
+      "end": 80,
+      "view": "front"
+    },
+    {
+      "title": "Full rep",
+      "cue": "Watch the whole movement at normal speed.",
+      "start": 1,
+      "end": 80,
+      "view": "diag"
+    }
+  ],
+  "slug": "machine-chest-press",
+  "status": "reviewed",
+  "category": "machine",
+  "frames": 80,
+  "muscleKeys": {
+    "primary": [
+      "chest"
+    ],
+    "supporting": [
+      "frontDeltoid",
+      "triceps"
+    ]
+  },
+  "posterFrame": 27,
+  "stillFrame": 27,
+  "focus": {
+    "frame": 27,
+    "label": "Press"
+  }
+}

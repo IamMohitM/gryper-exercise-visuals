@@ -1,0 +1,120 @@
+{
+  "assetId": "ev0172",
+  "name": "Lying Leg Curl",
+  "equipment": "Lying Leg Curl Machine",
+  "muscles": {
+    "primary": [
+      "Hamstrings"
+    ],
+    "supporting": [
+      "Calves"
+    ]
+  },
+  "tempo": {
+    "label": "Controlled eccentric · ~1.0 s curl, ~2.0 s lower (3.33 s)",
+    "fps": 24,
+    "frames": 80,
+    "turnFrame": 27,
+    "phases": [
+      {
+        "name": "Curl",
+        "start": 1,
+        "end": 27
+      },
+      {
+        "name": "Lower",
+        "start": 27,
+        "end": 80
+      }
+    ]
+  },
+  "grip": {
+    "type": "Stabilizing handles",
+    "width": "Shoulder width",
+    "text": "Lightly grip the front handles to keep torso and hips planted."
+  },
+  "stance": {
+    "width": "Hip width, prone",
+    "text": "Roller pad positioned cleanly behind the lower calves just above the heels."
+  },
+  "setup": [
+    "Lie face down on the bench with your knees just past the pad edge, aligned with the pivot.",
+    "Set the roller pad behind your lower calves just above the ankles.",
+    "Hold the front handles lightly and press your hips into the pad."
+  ],
+  "execution": [
+    "Curl your heels toward your glutes as far as you can comfortably while keeping your hips on the pad.",
+    "Keep your hips pressed flat against the pad throughout the entire curl.",
+    "Pause briefly at the top squeeze without jerking the lower back.",
+    "Lower the pad slowly until the knees are almost straight, keeping tension on the hamstrings."
+  ],
+  "breathing": [
+    "Breathe out as you curl the pad upward.",
+    "Breathe in as you lower the weight slowly."
+  ],
+  "cues": [
+    "Hips pressed into pad, knees aligned with pivot",
+    "Curl heels smoothly toward glutes, lower slowly"
+  ],
+  "commonMistakes": [
+    "Lifting the hips off the pad to force the last few inches of range.",
+    "Placing the roller too high on the calves or letting it slip over the heels.",
+    "Dropping the weight fast on the way down."
+  ],
+  "learn": [
+    {
+      "title": "Setup",
+      "cue": "Lie prone with knees aligned to the pivot and hips pressed into the pad.",
+      "start": 1,
+      "end": 1,
+      "view": "side"
+    },
+    {
+      "title": "Roller",
+      "cue": "Pad rests cleanly above the heels, feet neutral.",
+      "start": 1,
+      "end": 1,
+      "view": "side",
+      "focus": "feet"
+    },
+    {
+      "title": "Curl",
+      "cue": "Curl your heels toward your glutes as far as is comfortable. Keep your hips on the pad.",
+      "start": 1,
+      "end": 27,
+      "view": "side"
+    },
+    {
+      "title": "Lower",
+      "cue": "Extend slowly under control without letting the stack slam.",
+      "start": 27,
+      "end": 80,
+      "view": "diag"
+    },
+    {
+      "title": "Full rep",
+      "cue": "Watch the whole movement at normal speed.",
+      "start": 1,
+      "end": 80,
+      "view": "diag"
+    }
+  ],
+  "slug": "lying-leg-curl",
+  "status": "reviewed",
+  "category": "machine",
+  "frames": 80,
+  "muscleKeys": {
+    "primary": [
+      "hamstring"
+    ],
+    "supporting": [
+      "calves"
+    ]
+  },
+  "posterFrame": 27,
+  "stillFrame": 27,
+  "focus": {
+    "frame": 27,
+    "label": "Curl"
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "id": "female-athletic",
+  "version": 45,
+  "gender": "female",
+  "rigContract": "ev-humanoid-v5",
+  "rigFeatures": {
+    "upperArmTwistSplit": true
+  },
+  "sculpt": {
+    "abdominalReliefMetres": 0.0,
+    "anatomyProfile": "athletic-female-v1",
+    "strength": 1.15,
+    "maxReliefMetres": 0.0072
+  },
+  "bodyMaterial": {
+    "baseColor": [
+      0.22,
+      0.23,
+      0.245,
+      1
+    ],
+    "metallic": 0.08,
+    "roughness": 0.4
+  },
+  "clothingMaterial": {
+    "baseColor": [
+      0.026,
+      0.032,
+      0.042,
+      1
+    ],
+    "metallic": 0.0,
+    "roughness": 0.86
+  },
+  "sportsBraMaterial": {
+    "baseColor": [
+      0.026,
+      0.032,
+      0.042,
+      1
+    ],
+    "metallic": 0.0,
+    "roughness": 0.86
+  },
+  "hairMaterial": {
+    "baseColor": [
+      0.028,
+      0.033,
+      0.04,
+      1
+    ],
+    "metallic": 0.04,
+    "roughness": 0.56
+  },
+  "attachments": [
+    "attachment.hair.sculpted"
+  ],
+  "scope": "Fit athletic female mannequin with strong toned arms, sculpted abs & quads, subtle serene facial features, sleek modern bob haircut, fitted racerback sports bra + high-waisted athletic shorts, and overhead-clean shoulder rig",
+  "bodySource": {
+    "manifest": "engine/data/makehuman-source-v2.json",
+    "heightMetres": 1.68,
+    "targets": [
+      {
+        "path": "macrodetails/african-female-young.target",
+        "factor": 0.3333333333333333
+      },
+      {
+        "path": "macrodetails/asian-female-young.target",
+        "factor": 0.3333333333333333
+      },
+      {
+        "path": "macrodetails/caucasian-female-young.target",
+        "factor": 0.3333333333333333
+      },
+      {
+        "path": "macrodetails/universal-female-young-maxmuscle-averageweight.target",
+        "factor": 0.58
+      },
+      {
+        "path": "macrodetails/universal-female-young-maxmuscle-minweight.target",
+        "factor": 0.42
+      },
+      {
+        "path": "breast/female-young-maxmuscle-averageweight-averagecup-maxfirmness.target",
+        "factor": 0.52
+      },
+      {
+        "path": "breast/nipple-size-decr.target",
+        "factor": 0.5
+      },
+      {
+        "path": "buttocks/buttocks-volume-incr.target",
+        "factor": 0.35
+      },
+      {
+        "path": "stomach/stomach-tone-incr.target",
+        "factor": 0.92
+      },
+      {
+        "path": "pelvis/pelvis-tone-incr.target",
+        "factor": 0.55
+      },
+      {
+        "path": "armslegs/l-upperarm-muscle-incr.target",
+        "factor": 0.44
+      },
+      {
+        "path": "armslegs/l-upperarm-shoulder-muscle-incr.target",
+        "factor": 0.58
+      },
+      {
+        "path": "armslegs/l-lowerarm-muscle-incr.target",
+        "factor": 0.4
+      },
+      {
+        "path": "armslegs/l-upperleg-muscle-incr.target",
+        "factor": 0.85
+      },
+      {
+        "path": "armslegs/l-lowerleg-muscle-incr.target",
+        "factor": 0.72
+      },
+      {
+        "path": "armslegs/r-upperarm-muscle-incr.target",
+        "factor": 0.44
+      },
+      {
+        "path": "armslegs/r-upperarm-shoulder-muscle-incr.target",
+        "factor": 0.58
+      },
+      {
+        "path": "armslegs/r-lowerarm-muscle-incr.target",
+        "factor": 0.4
+      },
+      {
+        "path": "armslegs/r-upperleg-muscle-incr.target",
+        "factor": 0.85
+      },
+      {
+        "path": "armslegs/r-lowerleg-muscle-incr.target",
+        "factor": 0.72
+      }
+    ]
+  },
+  "headShape": {
+    "mode": "sculpted-subtle",
+    "cavitySmoothIterations": 10,
+    "cavitySmoothFactor": 0.5,
+    "faceSoftness": 0.26,
+    "faceSmoothIterations": 2
+  },
+  "hair": {
+    "style": "female-athletic-bob",
+    "bobChinOffsetMetres": 0.006
+  },
+  "clothing": {
+    "shorts": {
+      "waistAboveHipFraction": 0.26,
+      "hemThighFraction": 0.42,
+      "offsetMetres": 0.0038,
+      "waistbandExtraMetres": 0.0014,
+      "thicknessMetres": 0.002
+    },
+    "sportsBra": {
+      "pattern": "continuous-racerback",
+      "underbandBelowBustMetres": 0.068,
+      "frontScoopAboveBustMetres": 0.072,
+      "offsetMetres": 0.0008,
+      "underbandExtraMetres": 0.0014,
+      "thicknessMetres": 0.001
+    }
+  },
+  "gripFit": {
+    "thumbMode": "diagonal-opposition"
+  },
+  "bodyRig": "engine/data/body-rig-female.json"
+}

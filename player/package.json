@@ -1,0 +1,38 @@
+{
+  "name": "exercise-visuals-player",
+  "version": "1.0.0",
+  "description": "Open-source Three.js player and web component for Exercise Visuals.",
+  "license": "MIT",
+  "homepage": "https://github.com/IamMohitM/gryper-exercise-visuals#readme",
+  "repository": {"type": "git", "url": "git+https://github.com/IamMohitM/gryper-exercise-visuals.git", "directory": "player"},
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "exports": {
+    ".": "./dist/index.js",
+    "./element": "./dist/exercise-player.js"
+  },
+  "files": [
+    "dist",
+    "fonts",
+    "src"
+  ],
+  "scripts": {
+    "start": "node dev.mjs",
+    "build": "tsc && node build.mjs",
+    "standalone": "node standalone.mjs",
+    "verify": "node verify.mjs",
+    "test": "npm run build && node verify.mjs"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/cli": "^4.1.1",
+    "@types/node": "^22.10.0",
+    "@types/three": "^0.180.0",
+    "esbuild": "^0.25.0",
+    "playwright-core": "^1.51.0",
+    "typescript": "^5.8.0"
+  }
+}

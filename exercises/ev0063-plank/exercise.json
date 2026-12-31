@@ -1,0 +1,104 @@
+{
+  "assetId": "ev0063",
+  "name": "Plank",
+  "equipment": "None",
+  "muscles": {
+    "primary": [
+      "Abs"
+    ],
+    "supporting": [
+      "Obliques",
+      "front deltoids",
+      "glutes",
+      "quadriceps"
+    ]
+  },
+  "tempo": {
+    "label": "Demonstration hold · 30-60 s target",
+    "fps": 24,
+    "frames": 48,
+    "turnFrame": null,
+    "phases": [
+      {
+        "name": "Hold",
+        "start": 1,
+        "end": 48
+      }
+    ]
+  },
+  "grip": {
+    "type": "Forearms",
+    "width": "Elbows under the shoulders",
+    "text": "Forearms parallel or hands lightly clasped."
+  },
+  "stance": {
+    "width": "Feet hip width",
+    "text": "Up on the toes, legs straight."
+  },
+  "setup": [
+    "Set the elbows directly under the shoulders.",
+    "Step the feet back so the body is straight from head to heels."
+  ],
+  "execution": [
+    "Squeeze glutes and quads.",
+    "Pull the ribs down and brace the abs.",
+    "Hold the straight line without sagging or piking."
+  ],
+  "breathing": [
+    "Breathe slowly and steadily; do not hold your breath."
+  ],
+  "cues": [
+    "Brace core in a straight line",
+    "Stack elbows under shoulders"
+  ],
+  "commonMistakes": [
+    "Hips sagging toward the floor.",
+    "Hips piked up high.",
+    "Elbows ahead of the shoulders.",
+    "Holding the breath."
+  ],
+  "learn": [
+    {
+      "title": "Setup",
+      "cue": "Elbows directly under the shoulders.",
+      "start": 1,
+      "end": 1,
+      "view": "side"
+    },
+    {
+      "title": "Line",
+      "cue": "Straight line from head to heels.",
+      "start": 1,
+      "end": 1,
+      "view": "side"
+    },
+    {
+      "title": "Hold",
+      "cue": "Brace and breathe steadily.",
+      "start": 1,
+      "end": 48,
+      "view": "diag"
+    }
+  ],
+  "slug": "plank",
+  "status": "reviewed",
+  "category": "bodyweight",
+  "frames": 48,
+  "muscleKeys": {
+    "primary": [
+      "abs"
+    ],
+    "supporting": [
+      "obliques",
+      "frontDeltoid",
+      "gluteal",
+      "quadriceps"
+    ]
+  },
+  "posterFrame": 12,
+  "stillFrame": 12,
+  "focus": {
+    "frame": 24,
+    "label": "Hold"
+  }
+}

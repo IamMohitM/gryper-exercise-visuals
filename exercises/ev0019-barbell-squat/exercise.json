@@ -1,0 +1,135 @@
+{
+  "assetId": "ev0019",
+  "name": "Barbell Squat",
+  "equipment": "Barbell, Squat Rack",
+  "muscles": {
+    "primary": [
+      "Quadriceps",
+      "glutes",
+      "adductors"
+    ],
+    "supporting": [
+      "Lower back",
+      "abs"
+    ]
+  },
+  "tempo": {
+    "label": "Slow eccentric · ~1.9 s down, ~1.0 s drive (3.33 s)",
+    "fps": 24,
+    "frames": 80,
+    "turnFrame": 47,
+    "phases": [
+      {
+        "name": "Descent",
+        "start": 1,
+        "end": 47
+      },
+      {
+        "name": "Drive",
+        "start": 47,
+        "end": 80
+      }
+    ]
+  },
+  "grip": {
+    "type": "Overhand",
+    "width": "Outside the shoulders, at a comfortable width",
+    "text": "Bar rests on the upper traps, below the bony bump of the neck. Squeeze it and pull the elbows down."
+  },
+  "stance": {
+    "width": "About shoulder width",
+    "text": "Toes turned out slightly. Whole foot planted, weight over mid-foot."
+  },
+  "setup": [
+    "Grip the bar evenly and set it on your upper traps.",
+    "Breathe in and brace before lifting it off the hooks.",
+    "Take two short steps back and set your feet."
+  ],
+  "execution": [
+    "Bend hips and knees together and sit down between your heels.",
+    "Let the knees travel forward over the toes.",
+    "Squat as deep as you can control with heels down; ideally the hip crease passes the knee.",
+    "Drive through the whole foot; hips and chest rise together."
+  ],
+  "breathing": [
+    "Breathe in and brace before each descent.",
+    "Hold the brace through the bottom. Breathe out near the top."
+  ],
+  "cues": [
+    "Bar on traps, over mid-foot",
+    "Sit deep with control, knees over toes"
+  ],
+  "commonMistakes": [
+    "Knees caving in as you stand.",
+    "Heels lifting or weight drifting onto the toes.",
+    "Hips rising faster than the chest.",
+    "Cutting depth short of what you can control."
+  ],
+  "learn": [
+    {
+      "title": "Grip",
+      "cue": "Bar on the upper traps, hands just outside the shoulders, elbows pulled down.",
+      "start": 1,
+      "end": 1,
+      "view": "rear",
+      "focus": "grip"
+    },
+    {
+      "title": "Stance",
+      "cue": "Feet about shoulder width, toes turned slightly out.",
+      "start": 1,
+      "end": 1,
+      "view": "front",
+      "focus": "feet"
+    },
+    {
+      "title": "Descent",
+      "cue": "Brace, then bend hips and knees together.",
+      "start": 1,
+      "end": 40,
+      "view": "diag"
+    },
+    {
+      "title": "Depth",
+      "cue": "The hip crease passes the knee. Heels stay down.",
+      "start": 40,
+      "end": 47,
+      "view": "side"
+    },
+    {
+      "title": "Drive",
+      "cue": "Push through the whole foot. Keep the bar over mid-foot.",
+      "start": 47,
+      "end": 80,
+      "view": "side"
+    },
+    {
+      "title": "Full rep",
+      "cue": "Watch the whole movement at normal speed.",
+      "start": 1,
+      "end": 80,
+      "view": "diag"
+    }
+  ],
+  "slug": "barbell-squat",
+  "status": "reviewed",
+  "category": "barbell",
+  "frames": 80,
+  "muscleKeys": {
+    "primary": [
+      "quadriceps",
+      "gluteal",
+      "adductors"
+    ],
+    "supporting": [
+      "lowerBack",
+      "abs"
+    ]
+  },
+  "posterFrame": 50,
+  "stillFrame": 42,
+  "focus": {
+    "frame": 47,
+    "label": "Depth"
+  }
+}

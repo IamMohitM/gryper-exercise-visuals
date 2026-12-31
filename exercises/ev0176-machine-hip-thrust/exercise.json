@@ -1,0 +1,121 @@
+{
+  "assetId": "ev0176",
+  "name": "Machine Hip Thrust",
+  "equipment": "Hip Thrust Machine",
+  "muscles": {
+    "primary": [
+      "Glutes"
+    ],
+    "supporting": [
+      "Hamstrings"
+    ]
+  },
+  "tempo": {
+    "label": "Controlled eccentric · ~1.0 s thrust, ~2.0 s lower (3.33 s)",
+    "fps": 24,
+    "frames": 80,
+    "turnFrame": 27,
+    "phases": [
+      {
+        "name": "Thrust",
+        "start": 1,
+        "end": 27
+      },
+      {
+        "name": "Lower",
+        "start": 27,
+        "end": 80
+      }
+    ]
+  },
+  "grip": {
+    "type": "Side handles",
+    "width": "Beside your hips",
+    "text": "Hold the side handles lightly to stay steady."
+  },
+  "stance": {
+    "width": "Shoulder width",
+    "text": "Feet flat on the plate, shins vertical at the top."
+  },
+  "setup": [
+    "Rest your upper back on the pad, just below your shoulder blades.",
+    "Set the hip pad across the front of your hips.",
+    "Place your feet flat so your shins are vertical at the top.",
+    "Secure the hip pad before you release the load, and check the lever is supported before you step out."
+  ],
+  "execution": [
+    "Push through your heels and drive your hips up.",
+    "Stop when your shoulders, hips and knees form a straight line.",
+    "Squeeze your glutes for a moment at the top.",
+    "Lower your hips slowly without losing contact with the pads."
+  ],
+  "breathing": [
+    "Breathe out as you drive up.",
+    "Breathe in as you lower."
+  ],
+  "cues": [
+    "Upper back on the pad, chin tucked",
+    "Drive through the heels to a straight line, squeeze"
+  ],
+  "commonMistakes": [
+    "Arching your lower back to get higher.",
+    "Pushing through your toes.",
+    "Placing your feet too far in or too far out."
+  ],
+  "learn": [
+    {
+      "title": "Setup",
+      "cue": "Upper back on the pad, hip pad across your hips.",
+      "start": 1,
+      "end": 1,
+      "view": "side"
+    },
+    {
+      "title": "Feet",
+      "cue": "Feet flat, about shoulder width.",
+      "start": 1,
+      "end": 1,
+      "view": "diag",
+      "focus": "feet"
+    },
+    {
+      "title": "Thrust",
+      "cue": "Drive through your heels until your body forms a straight line.",
+      "start": 1,
+      "end": 27,
+      "view": "side"
+    },
+    {
+      "title": "Lower",
+      "cue": "Lower your hips slowly and stay on the pads.",
+      "start": 27,
+      "end": 80,
+      "view": "diag"
+    },
+    {
+      "title": "Full rep",
+      "cue": "Watch the whole movement at normal speed.",
+      "start": 1,
+      "end": 80,
+      "view": "diag"
+    }
+  ],
+  "slug": "machine-hip-thrust",
+  "status": "reviewed",
+  "category": "machine",
+  "frames": 80,
+  "muscleKeys": {
+    "primary": [
+      "gluteal"
+    ],
+    "supporting": [
+      "hamstring"
+    ]
+  },
+  "posterFrame": 27,
+  "stillFrame": 27,
+  "focus": {
+    "frame": 27,
+    "label": "Thrust"
+  }
+}

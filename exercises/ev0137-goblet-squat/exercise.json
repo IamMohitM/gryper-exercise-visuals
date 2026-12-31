@@ -1,0 +1,127 @@
+{
+  "assetId": "ev0137",
+  "name": "Goblet Squat",
+  "equipment": "Dumbbell",
+  "muscles": {
+    "primary": [
+      "Quadriceps",
+      "glutes"
+    ],
+    "supporting": [
+      "Adductors",
+      "abs"
+    ],
+    "detail": "Upper back and arms hold the dumbbell close to the chest."
+  },
+  "tempo": {
+    "label": "Slow eccentric · ~1.9 s down, ~1.0 s stand (3.33 s)",
+    "fps": 24,
+    "frames": 80,
+    "turnFrame": 47,
+    "phases": [
+      {
+        "name": "Descent",
+        "start": 1,
+        "end": 47
+      },
+      {
+        "name": "Stand",
+        "start": 47,
+        "end": 80
+      }
+    ]
+  },
+  "grip": {
+    "type": "Cupped around the top end",
+    "width": "Hands together",
+    "text": "Cup the top end of the dumbbell in both hands, palms turned in and slightly up, and let it hang straight down."
+  },
+  "stance": {
+    "width": "Just wider than the shoulders",
+    "text": "Toes turned out a little; whole foot on the floor."
+  },
+  "setup": [
+    "Hold one end of the dumbbell in both hands, close to your chest and just under your chin.",
+    "Point your elbows down.",
+    "Stand with your feet just wider than your shoulders and your toes turned out a little.",
+    "Brace your midsection and look ahead."
+  ],
+  "execution": [
+    "Bend your hips and knees together and sit down between your heels.",
+    "Keep the dumbbell close and your chest tall.",
+    "Go as deep as you can with your heels down and your back flat. Your elbows pass inside your knees.",
+    "Push through your whole foot to stand up."
+  ],
+  "breathing": [
+    "Breathe in on the way down.",
+    "Breathe out as you stand."
+  ],
+  "cues": [
+    "Dumbbell close, elbows down",
+    "Sit between your heels, chest tall"
+  ],
+  "commonMistakes": [
+    "Letting the dumbbell drift away from your chest.",
+    "Rounding your back at the bottom.",
+    "Heels lifting.",
+    "Knees caving in."
+  ],
+  "learn": [
+    {
+      "title": "Hold",
+      "cue": "Both hands under the top end, dumbbell close to your chest.",
+      "start": 1,
+      "end": 1,
+      "view": "front",
+      "focus": "grip"
+    },
+    {
+      "title": "Descent",
+      "cue": "Sit down between your heels with your chest tall.",
+      "start": 1,
+      "end": 47,
+      "view": "diag"
+    },
+    {
+      "title": "Depth",
+      "cue": "Hips just below your knees if you can, elbows inside your knees.",
+      "start": 40,
+      "end": 47,
+      "view": "side"
+    },
+    {
+      "title": "Stand",
+      "cue": "Push through your whole foot to stand up.",
+      "start": 47,
+      "end": 80,
+      "view": "side"
+    },
+    {
+      "title": "Full rep",
+      "cue": "Watch the whole movement at normal speed.",
+      "start": 1,
+      "end": 80,
+      "view": "diag"
+    }
+  ],
+  "slug": "goblet-squat",
+  "status": "reviewed",
+  "category": "dumbbell",
+  "frames": 80,
+  "muscleKeys": {
+    "primary": [
+      "quadriceps",
+      "gluteal"
+    ],
+    "supporting": [
+      "adductors",
+      "abs"
+    ]
+  },
+  "posterFrame": 50,
+  "stillFrame": 50,
+  "focus": {
+    "frame": 47,
+    "label": "Depth"
+  }
+}

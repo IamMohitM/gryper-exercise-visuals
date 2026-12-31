@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "name": "Neutral",
+  "wordmark": null,
+  "mark": null,
+  "font": null,
+  "colors": {
+    "dark": {
+      "accent": "#36D9BD",
+      "accentSoft": "#97F2D9",
+      "ink": "#F4FAFF"
+    },
+    "light": {
+      "accent": "#08776A",
+      "accentSoft": "#21AA95",
+      "ink": "#102D36"
+    },
+    "equipment": {
+      "accent": "#36D9BD",
+      "accentSoft": "#97F2D9",
+      "ink": "#F4FAFF"
+    }
+  },
+  "show": {
+    "equipment": false,
+    "walls": false,
+    "floor": false
+  },
+  "wallLogo": null,
+  "garments": {
+    "shorts": null,
+    "top": null,
+    "plates": null
+  }
+}

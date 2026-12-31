@@ -1,0 +1,123 @@
+{
+  "assetId": "ev0113",
+  "name": "Dumbbell Bench Press",
+  "equipment": "Dumbbells, Flat Bench",
+  "muscles": {
+    "primary": [
+      "Chest"
+    ],
+    "supporting": [
+      "Front deltoids",
+      "triceps"
+    ]
+  },
+  "tempo": {
+    "label": "Slow eccentric · ~1.9 s down, ~1.0 s press (3.33 s)",
+    "fps": 24,
+    "frames": 80,
+    "turnFrame": 50,
+    "phases": [
+      {
+        "name": "Lower",
+        "start": 1,
+        "end": 50
+      },
+      {
+        "name": "Press",
+        "start": 50,
+        "end": 80
+      }
+    ]
+  },
+  "grip": {
+    "type": "Angled in",
+    "width": "Shoulder width",
+    "text": "Turn your palms towards each other on a diagonal, about halfway to neutral, with wrists over elbows."
+  },
+  "stance": {
+    "width": "Shoulder width, planted",
+    "text": "Both feet flat and planted firmly on the floor."
+  },
+  "setup": [
+    "Lie back on a flat bench with head, upper back, and glutes in contact.",
+    "Plant both feet flat on the floor and create a slight natural upper-back arch.",
+    "Press the dumbbells over your chest and turn your palms in on a diagonal.",
+    "Bring the dumbbells up from your thighs and return them there under control. Use a spotter if you can't do both on your own."
+  ],
+  "execution": [
+    "Lower the dumbbells slowly to the outer edges of your chest.",
+    "Keep your elbows angled about 45 degrees from your torso, not flared straight out.",
+    "Pause briefly at chest level with forearms vertical.",
+    "Press the dumbbells up and slightly inward to finish over your chest."
+  ],
+  "breathing": [
+    "Breathe in smoothly as you lower the dumbbells.",
+    "Breathe out as you press back to the top."
+  ],
+  "cues": [
+    "Slight arch, palms angled in, ~45° elbows",
+    "Lower to chest sides, press up and slightly in"
+  ],
+  "commonMistakes": [
+    "Flaring elbows out to 90 degrees away from the torso.",
+    "Bouncing the dumbbells at the bottom or clanging them at the top.",
+    "Letting the wrists bend backward under load."
+  ],
+  "learn": [
+    {
+      "title": "Setup",
+      "cue": "Upper back and glutes on the bench, feet planted, slight arch.",
+      "start": 1,
+      "end": 1,
+      "view": "side"
+    },
+    {
+      "title": "Grip",
+      "cue": "Palms turned in on a diagonal, wrists over elbows.",
+      "start": 1,
+      "end": 1,
+      "view": "front",
+      "focus": "grip"
+    },
+    {
+      "title": "Lower",
+      "cue": "Lower slowly to the outer chest with elbows around 45 degrees.",
+      "start": 1,
+      "end": 50,
+      "view": "diag"
+    },
+    {
+      "title": "Press",
+      "cue": "Drive the dumbbells up and slightly inward to a controlled lockout.",
+      "start": 50,
+      "end": 80,
+      "view": "side"
+    },
+    {
+      "title": "Full rep",
+      "cue": "Watch the whole movement at normal speed.",
+      "start": 1,
+      "end": 80,
+      "view": "diag"
+    }
+  ],
+  "slug": "dumbbell-bench-press",
+  "status": "reviewed",
+  "category": "dumbbell",
+  "frames": 80,
+  "muscleKeys": {
+    "primary": [
+      "chest"
+    ],
+    "supporting": [
+      "frontDeltoid",
+      "triceps"
+    ]
+  },
+  "posterFrame": 50,
+  "stillFrame": 50,
+  "focus": {
+    "frame": 50,
+    "label": "Lower"
+  }
+}

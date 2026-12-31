@@ -1,0 +1,113 @@
+{
+  "assetId": "ev0115",
+  "name": "Dumbbell Curl",
+  "equipment": "Dumbbells",
+  "muscles": {
+    "primary": [
+      "Biceps"
+    ],
+    "supporting": [
+      "Forearms"
+    ],
+    "detail": "Brachialis and brachioradialis assist the biceps."
+  },
+  "tempo": {
+    "label": "Slow eccentric · ~1.0 s curl, ~2.0 s negative (3.33 s)",
+    "fps": 24,
+    "frames": 80,
+    "turnFrame": 24,
+    "phases": [
+      {
+        "name": "Curl",
+        "start": 1,
+        "end": 24
+      },
+      {
+        "name": "Lower",
+        "start": 24,
+        "end": 80
+      }
+    ]
+  },
+  "grip": {
+    "type": "Underhand (supinated)",
+    "width": "Dumbbells at the sides",
+    "text": "Start palms forward and keep the underhand grip as you curl toward your shoulders."
+  },
+  "stance": {
+    "width": "Hip width",
+    "text": "Stand tall, knees soft."
+  },
+  "setup": [
+    "Hold the dumbbells at your sides, palms forward.",
+    "Keep the elbows close to the sides of your ribs."
+  ],
+  "execution": [
+    "Curl the weights up toward the shoulders.",
+    "Keep the elbows close to your sides.",
+    "Lower slowly until the arms are nearly straight."
+  ],
+  "breathing": [
+    "Breathe out as you curl.",
+    "Breathe in as you lower."
+  ],
+  "cues": [
+    "Elbows close, underhand grip",
+    "Curl crisp, lower slowly"
+  ],
+  "commonMistakes": [
+    "Elbows drifting forward or flaring out.",
+    "Swinging the torso.",
+    "Dropping the weights fast.",
+    "Half reps at the bottom."
+  ],
+  "learn": [
+    {
+      "title": "Grip",
+      "cue": "Palms forward, elbows close to the sides.",
+      "start": 1,
+      "end": 1,
+      "view": "front",
+      "focus": "grip"
+    },
+    {
+      "title": "Curl",
+      "cue": "Curl up with the elbows close to the sides.",
+      "start": 1,
+      "end": 24,
+      "view": "side"
+    },
+    {
+      "title": "Lower",
+      "cue": "Lower slowly until the arms are nearly straight.",
+      "start": 24,
+      "end": 80,
+      "view": "diag"
+    },
+    {
+      "title": "Full rep",
+      "cue": "Watch the whole movement at normal speed.",
+      "start": 1,
+      "end": 80,
+      "view": "diag"
+    }
+  ],
+  "slug": "dumbbell-curl",
+  "status": "reviewed",
+  "category": "dumbbell",
+  "frames": 80,
+  "muscleKeys": {
+    "primary": [
+      "biceps"
+    ],
+    "supporting": [
+      "forearm"
+    ]
+  },
+  "posterFrame": 27,
+  "stillFrame": 27,
+  "focus": {
+    "frame": 24,
+    "label": "Curl"
+  }
+}

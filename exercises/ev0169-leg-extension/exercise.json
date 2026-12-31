@@ -1,0 +1,116 @@
+{
+  "assetId": "ev0169",
+  "name": "Leg Extension",
+  "equipment": "Leg Extension Machine",
+  "muscles": {
+    "primary": [
+      "Quadriceps"
+    ],
+    "supporting": []
+  },
+  "tempo": {
+    "label": "Controlled eccentric · ~1.0 s extend, ~2.0 s lower (3.33 s)",
+    "fps": 24,
+    "frames": 80,
+    "turnFrame": 27,
+    "phases": [
+      {
+        "name": "Extend",
+        "start": 1,
+        "end": 27
+      },
+      {
+        "name": "Lower",
+        "start": 27,
+        "end": 80
+      }
+    ]
+  },
+  "grip": {
+    "type": "Side handles",
+    "width": "Beside the seat",
+    "text": "Hold the side handles to keep your hips on the seat."
+  },
+  "stance": {
+    "width": "Hip width, seated",
+    "text": "Knees in line with the machine's pivot, roller just above your ankles."
+  },
+  "setup": [
+    "Sit back against the pad with your knees in line with the machine's pivot.",
+    "Set the roller on your shins just above your ankles.",
+    "Hold the side handles and keep your hips on the seat."
+  ],
+  "execution": [
+    "Straighten your knees smoothly until your legs are almost straight.",
+    "Squeeze your quads for a moment at the top.",
+    "Lower slowly until your knees are bent to about 90 degrees.",
+    "Keep your thighs and back on the pads throughout."
+  ],
+  "breathing": [
+    "Breathe out as you extend.",
+    "Breathe in as you lower."
+  ],
+  "cues": [
+    "Knees in line with the pivot, hips down",
+    "Extend and squeeze, lower slowly"
+  ],
+  "commonMistakes": [
+    "Swinging the weight up with momentum.",
+    "Lifting your hips off the seat.",
+    "Letting the weight drop on the way down."
+  ],
+  "learn": [
+    {
+      "title": "Setup",
+      "cue": "Back on the pad, knees in line with the pivot.",
+      "start": 1,
+      "end": 1,
+      "view": "side"
+    },
+    {
+      "title": "Roller",
+      "cue": "Roller on your shins just above your ankles.",
+      "start": 1,
+      "end": 1,
+      "view": "side",
+      "focus": "feet"
+    },
+    {
+      "title": "Extend",
+      "cue": "Straighten your knees smoothly and squeeze your quads.",
+      "start": 1,
+      "end": 27,
+      "view": "side"
+    },
+    {
+      "title": "Lower",
+      "cue": "Lower slowly to about 90 degrees.",
+      "start": 27,
+      "end": 80,
+      "view": "diag"
+    },
+    {
+      "title": "Full rep",
+      "cue": "Watch the whole movement at normal speed.",
+      "start": 1,
+      "end": 80,
+      "view": "diag"
+    }
+  ],
+  "slug": "leg-extension",
+  "status": "reviewed",
+  "category": "machine",
+  "frames": 80,
+  "muscleKeys": {
+    "primary": [
+      "quadriceps"
+    ],
+    "supporting": []
+  },
+  "posterFrame": 27,
+  "stillFrame": 27,
+  "focus": {
+    "frame": 27,
+    "label": "Extend"
+  }
+}

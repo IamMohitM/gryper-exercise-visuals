@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 2,
+  "id": "ev-body-rig-male",
+  "version": 45,
+  "method": "athletic-shoulder-rig",
+  "rigContract": "ev-humanoid-v5",
+  "scope": "Reusable male body/rig configuration using LBS + Corrective Smooth (before Subsurf), decoupled swing-twist proximal upper-arm deltoid bridge (upper_arm.prox.L/R), anterior axilla girdle bridge, smooth shoulder/pec falloff, and elevation-driven overhead deltoid cap pose-space corrective shape keys.",
+  "skinningMode": "lbs-corrective-smooth",
+  "correctiveSmooth": {
+    "enabled": true,
+    "factor": 0.45,
+    "iterations": 9,
+    "smoothType": "LENGTH_WEIGHTED",
+    "restSource": "ORCO"
+  },
+  "armWeightRamp": [
+    0.45,
+    0.85
+  ],
+  "protectedWeightLimit": 0.1,
+  "twistSplit": {
+    "proximalTwistShare": 0.42,
+    "overheadGeodesicBlend": 0.0,
+    "proximalToDistalAxialRamp": [
+      0.04,
+      0.64
+    ],
+    "innerAxialRamp": [
+      0.06,
+      0.56
+    ],
+    "acromionAnchorStrength": 0.38,
+    "trapeziusLiftShare": 0.34
+  },
+  "armShaftSpineRelease": {
+    "enabled": true,
+    "strength": 0.9,
+    "axialRamp": [
+      0.0,
+      0.22
+    ]
+  },
+  "axillaBridge": {
+    "enabled": true,
+    "zLowMetres": 0.135,
+    "anteriorStrength": 0.72,
+    "centralStrength": 0.76,
+    "posteriorStrength": 0.65,
+    "anteriorArmTakeRatio": 0.28,
+    "centralArmTakeRatio": 0.34,
+    "posteriorArmTakeRatio": 0.24
+  },
+  "pecShoulderFalloff": {
+    "enabled": true,
+    "medialRampMetres": [
+      0.024,
+      0.095
+    ],
+    "anteriorStrength": 0.52,
+    "posteriorStrength": 0.36
+  },
+  "shoulderWeightSmooth": {
+    "passes": 6,
+    "factor": 0.46,
+    "radiusMetres": 0.16
+  },
+  "overheadCorrective": {
+    "enabled": true,
+    "deltoidRestoreMetres": 0.002,
+    "anteriorDeltoidRestoreMetres": 0.0015,
+    "midArmTaperMetres": 0.0,
+    "axillaFillMetres": 0.0,
+    "pectoralReleaseMetres": 0.015,
+    "latRestoreMetres": 0.0075,
+    "latElevationRampDegrees": [
+      105.0,
+      165.0
+    ],
+    "maxRestDisplacementMetres": 0.032,
+    "elevationRampDegrees": [
+      95.0,
+      170.0
+    ]
+  },
+  "weightRelease": {
+    "purpose": "Outward-facing upper-arm skin follows the proximal upper arm cleanly instead of rigid spine drag",
+    "spineStrength": 0.88,
+    "axialRamp": [
+      -0.04,
+      0.16
+    ],
+    "angularWindowDegrees": [
+      8,
+      40,
+      80,
+      145
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "assetId": "ev0196",
+  "name": "Standing Calf Raise",
+  "equipment": "Standing Calf Raise Machine",
+  "muscles": {
+    "primary": [
+      "Calves"
+    ],
+    "supporting": []
+  },
+  "tempo": {
+    "label": "Controlled eccentric · ~1.0 s rise, ~2.0 s lower (3.33 s)",
+    "fps": 24,
+    "frames": 80,
+    "turnFrame": 27,
+    "phases": [
+      {
+        "name": "Rise",
+        "start": 1,
+        "end": 27
+      },
+      {
+        "name": "Lower",
+        "start": 27,
+        "end": 80
+      }
+    ]
+  },
+  "grip": {
+    "type": "Pad handles",
+    "width": "Shoulder width",
+    "text": "Hold the handles lightly to steady the shoulder pads."
+  },
+  "stance": {
+    "width": "Hip width",
+    "text": "Balls of your feet on the step with your heels free to drop."
+  },
+  "setup": [
+    "Set the pads to shoulder height and step onto the block.",
+    "Place the balls of your feet on the edge with your heels hanging off.",
+    "Stand tall with your knees almost straight.",
+    "Release the safety catch if there is one, and set it again before you step off."
+  ],
+  "execution": [
+    "Rise as high as you can onto the balls of your feet.",
+    "Pause and squeeze your calves at the top.",
+    "Lower your heels slowly to a comfortable stretch, keeping the balls of your feet securely on the step.",
+    "Keep your knees and hips still so your calves do the work."
+  ],
+  "breathing": [
+    "Breathe out as you rise.",
+    "Breathe in as you lower."
+  ],
+  "cues": [
+    "Balls of the feet on the step, legs long",
+    "Rise high, pause, then drop the heels slowly"
+  ],
+  "commonMistakes": [
+    "Bouncing out of the bottom position.",
+    "Bending the knees to push the weight up.",
+    "Cutting the lowering phase short of a comfortable stretch."
+  ],
+  "learn": [
+    {
+      "title": "Setup",
+      "cue": "Stand tall under the pads, heels hanging off the step.",
+      "start": 1,
+      "end": 1,
+      "view": "side"
+    },
+    {
+      "title": "Feet",
+      "cue": "Balls of your feet planted, heels below the step.",
+      "start": 1,
+      "end": 1,
+      "view": "side",
+      "focus": "feet"
+    },
+    {
+      "title": "Rise",
+      "cue": "Push up as high as you can and squeeze.",
+      "start": 1,
+      "end": 27,
+      "view": "side"
+    },
+    {
+      "title": "Lower",
+      "cue": "Lower your heels slowly to a comfortable stretch, balls of your feet secure on the step.",
+      "start": 27,
+      "end": 80,
+      "view": "rear"
+    },
+    {
+      "title": "Full rep",
+      "cue": "Watch the whole movement at normal speed.",
+      "start": 1,
+      "end": 80,
+      "view": "diag"
+    }
+  ],
+  "slug": "standing-calf-raise",
+  "status": "reviewed",
+  "category": "machine",
+  "frames": 80,
+  "muscleKeys": {
+    "primary": [
+      "calves"
+    ],
+    "supporting": []
+  },
+  "posterFrame": 28,
+  "stillFrame": 27,
+  "focus": {
+    "frame": 27,
+    "label": "Rise"
+  }
+}

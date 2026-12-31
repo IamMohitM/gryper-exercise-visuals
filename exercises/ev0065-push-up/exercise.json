@@ -1,0 +1,127 @@
+{
+  "assetId": "ev0065",
+  "name": "Push-Up",
+  "equipment": "None",
+  "muscles": {
+    "primary": [
+      "Chest"
+    ],
+    "supporting": [
+      "Triceps",
+      "front deltoids",
+      "serratus",
+      "abs"
+    ]
+  },
+  "tempo": {
+    "label": "Slow eccentric · ~1.9 s down, ~1.0 s press (3.33 s)",
+    "fps": 24,
+    "frames": 80,
+    "turnFrame": 47,
+    "phases": [
+      {
+        "name": "Lower",
+        "start": 1,
+        "end": 47
+      },
+      {
+        "name": "Press",
+        "start": 47,
+        "end": 80
+      }
+    ]
+  },
+  "grip": {
+    "type": "Hands flat",
+    "width": "Slightly wider than the shoulders",
+    "text": "Fingers forward, hands under or just outside the shoulders."
+  },
+  "stance": {
+    "width": "Feet together or hip width",
+    "text": "Up on the toes, legs straight."
+  },
+  "setup": [
+    "Start in a high plank with arms straight.",
+    "Squeeze glutes and brace so the body is one straight line.",
+    "Look at the floor just ahead of the hands."
+  ],
+  "execution": [
+    "Lower the chest with the elbows about 45° from the body.",
+    "Keep hips in line with shoulders the whole way.",
+    "Lower until the chest nearly touches the floor.",
+    "Press the floor away back to straight arms."
+  ],
+  "breathing": [
+    "Breathe in on the way down.",
+    "Breathe out as you press up."
+  ],
+  "cues": [
+    "Rigid plank, elbows ~45° back",
+    "Lower slow, press to lockout"
+  ],
+  "commonMistakes": [
+    "Hips sagging or piking up.",
+    "Elbows flared straight out to the sides.",
+    "Shallow reps.",
+    "Head dropping toward the floor."
+  ],
+  "learn": [
+    {
+      "title": "Setup",
+      "cue": "High plank, hands under the shoulders, body straight.",
+      "start": 1,
+      "end": 1,
+      "view": "side"
+    },
+    {
+      "title": "Hands",
+      "cue": "Hands slightly wider than the shoulders, fingers forward.",
+      "start": 1,
+      "end": 1,
+      "view": "front",
+      "focus": "grip"
+    },
+    {
+      "title": "Lower",
+      "cue": "Elbows about 45°, chest toward the floor.",
+      "start": 1,
+      "end": 47,
+      "view": "diag"
+    },
+    {
+      "title": "Press",
+      "cue": "Press the floor away, body stays rigid.",
+      "start": 47,
+      "end": 80,
+      "view": "side"
+    },
+    {
+      "title": "Full rep",
+      "cue": "Watch the whole movement at normal speed.",
+      "start": 1,
+      "end": 80,
+      "view": "diag"
+    }
+  ],
+  "slug": "push-up",
+  "status": "reviewed",
+  "category": "bodyweight",
+  "frames": 80,
+  "muscleKeys": {
+    "primary": [
+      "chest"
+    ],
+    "supporting": [
+      "triceps",
+      "frontDeltoid",
+      "serratus",
+      "abs"
+    ]
+  },
+  "posterFrame": 50,
+  "stillFrame": 38,
+  "focus": {
+    "frame": 47,
+    "label": "Lower"
+  }
+}

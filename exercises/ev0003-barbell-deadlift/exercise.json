@@ -1,0 +1,140 @@
+{
+  "assetId": "ev0003",
+  "name": "Barbell Deadlift",
+  "equipment": "Barbell",
+  "muscles": {
+    "primary": [
+      "Glutes",
+      "hamstrings",
+      "lower back"
+    ],
+    "supporting": [
+      "Quadriceps",
+      "adductors",
+      "trapezius",
+      "forearms"
+    ],
+    "detail": "Quadriceps drive the floor away early; lats keep the bar close; the lower back mainly holds the trunk steady."
+  },
+  "tempo": {
+    "label": "Slow eccentric · ~1.1 s pull, ~1.8 s lower (3.33 s)",
+    "fps": 24,
+    "frames": 80,
+    "turnFrame": 27,
+    "phases": [
+      {
+        "name": "Pull",
+        "start": 1,
+        "end": 27
+      },
+      {
+        "name": "Lower",
+        "start": 27,
+        "end": 80
+      }
+    ]
+  },
+  "grip": {
+    "type": "Double overhand",
+    "width": "Just outside the shins",
+    "text": "Arms long and straight. Take the slack out of the bar before it leaves the floor."
+  },
+  "stance": {
+    "width": "Hip width",
+    "text": "Bar over mid-foot, shins close to the bar, toes slightly out."
+  },
+  "setup": [
+    "Stand with the bar over mid-foot.",
+    "Hinge down and grip just outside the shins.",
+    "Lift the chest, flatten the back and take the slack out of the bar."
+  ],
+  "execution": [
+    "Push the floor away, keeping the bar close to your legs.",
+    "Hips and shoulders rise together until the bar passes the knees.",
+    "Drive the hips forward to stand tall. Do not lean back.",
+    "To lower, hinge back first, then bend the knees more as the bar clears them."
+  ],
+  "breathing": [
+    "Big breath and brace before the bar leaves the floor.",
+    "Hold the brace until the bar is back down, or breathe out and re-brace at the top."
+  ],
+  "cues": [
+    "Flat back, bar over midfoot",
+    "Drive floor away, hinge back"
+  ],
+  "commonMistakes": [
+    "Rounding the lower back off the floor.",
+    "Bar drifting away from the legs.",
+    "Squatting the bar up with hips too low.",
+    "Leaning back or shrugging at lockout."
+  ],
+  "learn": [
+    {
+      "title": "Setup",
+      "cue": "Bar over mid-foot, flat back, arms straight.",
+      "start": 1,
+      "end": 1,
+      "view": "diag"
+    },
+    {
+      "title": "Grip",
+      "cue": "Hands just outside the shins, double overhand.",
+      "start": 1,
+      "end": 1,
+      "view": "front",
+      "focus": "grip"
+    },
+    {
+      "title": "Pull",
+      "cue": "Push the floor away, bar close to the legs.",
+      "start": 1,
+      "end": 20,
+      "view": "diag"
+    },
+    {
+      "title": "Lockout",
+      "cue": "Stand tall with hips through, no lean back.",
+      "start": 20,
+      "end": 27,
+      "view": "side"
+    },
+    {
+      "title": "Lower",
+      "cue": "Hips back first, knees bend after the bar passes them.",
+      "start": 27,
+      "end": 80,
+      "view": "diag"
+    },
+    {
+      "title": "Full rep",
+      "cue": "Watch the whole movement at normal speed.",
+      "start": 1,
+      "end": 80,
+      "view": "diag"
+    }
+  ],
+  "slug": "barbell-deadlift",
+  "status": "reviewed",
+  "category": "barbell",
+  "frames": 80,
+  "muscleKeys": {
+    "primary": [
+      "gluteal",
+      "hamstring",
+      "lowerBack"
+    ],
+    "supporting": [
+      "quadriceps",
+      "adductors",
+      "trapezius",
+      "forearm"
+    ]
+  },
+  "posterFrame": 1,
+  "stillFrame": 14,
+  "focus": {
+    "frame": 27,
+    "label": "Lockout"
+  },
+  "muscleView": "rear-diag"
+}

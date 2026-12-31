@@ -1,0 +1,168 @@
+{
+  "id": "male-athletic",
+  "version": 45,
+  "gender": "male",
+  "rigContract": "ev-humanoid-v5",
+  "rigFeatures": {
+    "upperArmTwistSplit": true
+  },
+  "sculpt": {
+    "abdominalReliefMetres": 0.0,
+    "anatomyProfile": "athletic-male-v1",
+    "strength": 1.05,
+    "reliefStrength": 1.05,
+    "maxReliefMetres": 0.0095
+  },
+  "bodyMaterial": {
+    "baseColor": [
+      0.21,
+      0.22,
+      0.235,
+      1
+    ],
+    "metallic": 0.08,
+    "roughness": 0.4
+  },
+  "clothingMaterial": {
+    "baseColor": [
+      0.026,
+      0.032,
+      0.042,
+      1
+    ],
+    "metallic": 0.0,
+    "roughness": 0.86
+  },
+  "hairMaterial": {
+    "baseColor": [
+      0.028,
+      0.033,
+      0.04,
+      1
+    ],
+    "metallic": 0.04,
+    "roughness": 0.56
+  },
+  "attachments": [
+    "attachment.hair.sculpted"
+  ],
+  "scope": "Refined athletic male mannequin with sculpted 6-pack abs & anatomical muscle definition, subtle smart facial planes, natural side-parted swept hair, contoured dark training shorts, and overhead-clean shoulder rig",
+  "bodySource": {
+    "manifest": "engine/data/makehuman-source-v2.json",
+    "heightMetres": 1.83,
+    "targets": [
+      {
+        "path": "macrodetails/african-male-young.target",
+        "factor": 0.3333333333333333
+      },
+      {
+        "path": "macrodetails/asian-male-young.target",
+        "factor": 0.3333333333333333
+      },
+      {
+        "path": "macrodetails/caucasian-male-young.target",
+        "factor": 0.3333333333333333
+      },
+      {
+        "path": "macrodetails/universal-male-young-maxmuscle-averageweight.target",
+        "factor": 0.85
+      },
+      {
+        "path": "macrodetails/universal-male-young-maxmuscle-minweight.target",
+        "factor": 0.15
+      },
+      {
+        "path": "torso/torso-muscle-pectoral-incr.target",
+        "factor": 0.86
+      },
+      {
+        "path": "torso/torso-muscle-dorsi-incr.target",
+        "factor": 0.66
+      },
+      {
+        "path": "torso/torso-vshape-incr.target",
+        "factor": 0.12
+      },
+      {
+        "path": "stomach/stomach-tone-incr.target",
+        "factor": 0.95
+      },
+      {
+        "path": "pelvis/pelvis-tone-incr.target",
+        "factor": 0.65
+      },
+      {
+        "path": "breast/nipple-size-decr.target",
+        "factor": 0.65
+      },
+      {
+        "path": "breast/nipple-point-decr.target",
+        "factor": 0.45
+      },
+      {
+        "path": "armslegs/l-upperarm-muscle-incr.target",
+        "factor": 0.62
+      },
+      {
+        "path": "armslegs/l-upperarm-shoulder-muscle-incr.target",
+        "factor": 0.8
+      },
+      {
+        "path": "armslegs/l-lowerarm-muscle-incr.target",
+        "factor": 0.62
+      },
+      {
+        "path": "armslegs/l-upperleg-muscle-incr.target",
+        "factor": 0.9
+      },
+      {
+        "path": "armslegs/l-lowerleg-muscle-incr.target",
+        "factor": 0.78
+      },
+      {
+        "path": "armslegs/r-upperarm-muscle-incr.target",
+        "factor": 0.62
+      },
+      {
+        "path": "armslegs/r-upperarm-shoulder-muscle-incr.target",
+        "factor": 0.8
+      },
+      {
+        "path": "armslegs/r-lowerarm-muscle-incr.target",
+        "factor": 0.62
+      },
+      {
+        "path": "armslegs/r-upperleg-muscle-incr.target",
+        "factor": 0.9
+      },
+      {
+        "path": "armslegs/r-lowerleg-muscle-incr.target",
+        "factor": 0.78
+      }
+    ]
+  },
+  "headShape": {
+    "mode": "sculpted-subtle",
+    "cavitySmoothIterations": 10,
+    "cavitySmoothFactor": 0.5,
+    "faceSoftness": 0.18,
+    "faceSmoothIterations": 2,
+    "crispMasculinePlanes": true
+  },
+  "hair": {
+    "style": "male-smart-swept"
+  },
+  "clothing": {
+    "shorts": {
+      "waistAboveHipFraction": 0.19,
+      "hemThighFraction": 0.48,
+      "offsetMetres": 0.0045,
+      "waistbandExtraMetres": 0.0014,
+      "thicknessMetres": 0.002
+    }
+  },
+  "gripFit": {
+    "thumbMode": "diagonal-opposition"
+  },
+  "bodyRig": "engine/data/body-rig-male.json"
+}

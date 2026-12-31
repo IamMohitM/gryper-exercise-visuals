@@ -1,0 +1,126 @@
+{
+  "assetId": "ev0010",
+  "name": "Barbell Overhead Press",
+  "equipment": "Barbell",
+  "muscles": {
+    "primary": [
+      "Front deltoids",
+      "triceps"
+    ],
+    "supporting": [
+      "Upper trapezius",
+      "serratus"
+    ],
+    "detail": "Side deltoids, lower traps and abs also assist."
+  },
+  "tempo": {
+    "label": "Slow eccentric · ~1.0 s press, ~2.0 s lower (3.33 s)",
+    "fps": 24,
+    "frames": 80,
+    "turnFrame": 24,
+    "phases": [
+      {
+        "name": "Press",
+        "start": 1,
+        "end": 24
+      },
+      {
+        "name": "Lower",
+        "start": 24,
+        "end": 80
+      }
+    ]
+  },
+  "grip": {
+    "type": "Overhand",
+    "width": "Just outside the shoulders",
+    "text": "Bar low in the palm, wrists straight, elbows slightly ahead of the bar."
+  },
+  "stance": {
+    "width": "Hip width",
+    "text": "Feet flat, knees straight but not locked hard, glutes squeezed."
+  },
+  "setup": [
+    "Start with the bar on the front of the shoulders.",
+    "Squeeze glutes and brace so your ribs stay down.",
+    "Tuck the chin slightly to clear the bar path."
+  ],
+  "execution": [
+    "Press up, moving the head back just enough for the bar to pass.",
+    "Once the bar clears the forehead, bring the head through.",
+    "Finish with the bar slightly back over the head, above mid-foot, arms by the ears.",
+    "Lower under control back to the shoulders."
+  ],
+  "breathing": [
+    "Breathe in and brace at the shoulders.",
+    "Breathe out as you pass the sticking point or at lockout."
+  ],
+  "cues": [
+    "Elbows ahead, press straight",
+    "Lock out over crown, lower slow"
+  ],
+  "commonMistakes": [
+    "Leaning back to press, arching the lower back.",
+    "Pressing the bar forward around the face.",
+    "Flared elbows at the start.",
+    "Stopping short of a full lockout."
+  ],
+  "learn": [
+    {
+      "title": "Grip",
+      "cue": "Hands just outside the shoulders, wrists over elbows.",
+      "start": 1,
+      "end": 1,
+      "view": "front",
+      "focus": "grip"
+    },
+    {
+      "title": "Bar path",
+      "cue": "Head back a little, press straight up.",
+      "start": 1,
+      "end": 14,
+      "view": "diag"
+    },
+    {
+      "title": "Lockout",
+      "cue": "Head through, bar over mid-foot, arms by the ears.",
+      "start": 14,
+      "end": 24,
+      "view": "side"
+    },
+    {
+      "title": "Lower",
+      "cue": "Bring the bar back to the shoulders under control.",
+      "start": 24,
+      "end": 80,
+      "view": "side"
+    },
+    {
+      "title": "Full rep",
+      "cue": "Watch the whole movement at normal speed.",
+      "start": 1,
+      "end": 80,
+      "view": "diag"
+    }
+  ],
+  "slug": "barbell-overhead-press",
+  "status": "reviewed",
+  "category": "barbell",
+  "frames": 80,
+  "muscleKeys": {
+    "primary": [
+      "frontDeltoid",
+      "triceps"
+    ],
+    "supporting": [
+      "upperTrapezius",
+      "serratus"
+    ]
+  },
+  "posterFrame": 27,
+  "stillFrame": 22,
+  "focus": {
+    "frame": 24,
+    "label": "Lockout"
+  }
+}

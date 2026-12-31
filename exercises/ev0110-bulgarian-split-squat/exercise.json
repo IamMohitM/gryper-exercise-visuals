@@ -1,0 +1,126 @@
+{
+  "assetId": "ev0110",
+  "name": "Bulgarian Split Squat",
+  "equipment": "Dumbbells, Bench",
+  "muscles": {
+    "primary": [
+      "Glutes",
+      "quadriceps"
+    ],
+    "supporting": [
+      "Hamstrings",
+      "adductors"
+    ],
+    "detail": "Abs, forearms and calves help with balance and grip."
+  },
+  "tempo": {
+    "label": "Slow eccentric · ~1.9 s down, ~1.0 s drive (3.33 s)",
+    "fps": 24,
+    "frames": 80,
+    "turnFrame": 47,
+    "phases": [
+      {
+        "name": "Lower",
+        "start": 1,
+        "end": 47
+      },
+      {
+        "name": "Drive",
+        "start": 47,
+        "end": 80
+      }
+    ]
+  },
+  "grip": {
+    "type": "Dumbbells",
+    "width": "At your sides",
+    "text": "Hold a dumbbell in each hand at your sides, palms facing in."
+  },
+  "stance": {
+    "width": "Long split stance",
+    "text": "Rear foot laces-down on the bench; front foot far enough forward that the heel stays down at the bottom."
+  },
+  "setup": [
+    "Hold a dumbbell in each hand.",
+    "Plant your front foot, then rest the top of your back foot on the bench.",
+    "Stand tall with hips square."
+  ],
+  "execution": [
+    "Bend the front hip and knee together as the back knee drops.",
+    "Let the back knee drop toward the floor.",
+    "Keep the front heel down and the knee tracking over the toes.",
+    "Drive through the front mid-foot to stand."
+  ],
+  "breathing": [
+    "Breathe in on the way down.",
+    "Breathe out as you drive up."
+  ],
+  "cues": [
+    "Lower back knee slowly down",
+    "Drive through front mid-foot"
+  ],
+  "commonMistakes": [
+    "Front foot too close to the bench.",
+    "Front heel lifting.",
+    "Front knee caving in.",
+    "Pushing off the back leg."
+  ],
+  "learn": [
+    {
+      "title": "Stance",
+      "cue": "Rear foot on the bench, long split stance.",
+      "start": 1,
+      "end": 1,
+      "view": "side",
+      "focus": "feet"
+    },
+    {
+      "title": "Lower",
+      "cue": "Back knee drops toward the floor.",
+      "start": 1,
+      "end": 47,
+      "view": "side"
+    },
+    {
+      "title": "Knee",
+      "cue": "Front knee tracks over the toes, heel down.",
+      "start": 40,
+      "end": 52,
+      "view": "front"
+    },
+    {
+      "title": "Drive",
+      "cue": "Drive through the front mid-foot.",
+      "start": 47,
+      "end": 80,
+      "view": "diag"
+    },
+    {
+      "title": "Full rep",
+      "cue": "Watch the whole movement at normal speed.",
+      "start": 1,
+      "end": 80,
+      "view": "diag"
+    }
+  ],
+  "slug": "bulgarian-split-squat",
+  "status": "reviewed",
+  "category": "dumbbell",
+  "frames": 80,
+  "muscleKeys": {
+    "primary": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "supporting": [
+      "hamstring",
+      "adductors"
+    ]
+  },
+  "posterFrame": 50,
+  "stillFrame": 50,
+  "focus": {
+    "frame": 47,
+    "label": "Lower"
+  }
+}

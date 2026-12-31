@@ -1,0 +1,120 @@
+{
+  "assetId": "ev0079",
+  "name": "Cable Crunch",
+  "equipment": "Cable Machine, Rope",
+  "muscles": {
+    "primary": [
+      "Abs"
+    ],
+    "supporting": [
+      "Obliques"
+    ]
+  },
+  "tempo": {
+    "label": "Controlled eccentric · ~1.0 s crunch, ~2.0 s return (3.33 s)",
+    "fps": 24,
+    "frames": 80,
+    "turnFrame": 27,
+    "phases": [
+      {
+        "name": "Crunch",
+        "start": 1,
+        "end": 27
+      },
+      {
+        "name": "Return",
+        "start": 27,
+        "end": 80
+      }
+    ]
+  },
+  "grip": {
+    "type": "Neutral, rope",
+    "width": "Beside your forehead",
+    "text": "Hold the rope ends beside your forehead with your palms facing in and your elbows bent."
+  },
+  "stance": {
+    "width": "Kneeling, hip width",
+    "text": "Knees on the mat facing the cable, hips set slightly behind your knees."
+  },
+  "setup": [
+    "Set the pulley high and attach a rope.",
+    "Kneel facing the cable and bring the rope ends down beside your forehead.",
+    "Set your hips back and lean forward with a flat back until you feel a light stretch through your abs."
+  ],
+  "execution": [
+    "Curl your ribs towards your hips, rounding your back one part at a time.",
+    "Bring your elbows down to your knees. Your hips and arms stay fixed.",
+    "Squeeze your abs at the bottom for a moment.",
+    "Uncurl slowly until your back is flat again, keeping tension on the cable."
+  ],
+  "breathing": [
+    "Breathe out as you crunch down.",
+    "Breathe in as you uncurl."
+  ],
+  "cues": [
+    "Hips set back and still, hands beside your forehead",
+    "Round your back, bring your elbows to your knees"
+  ],
+  "commonMistakes": [
+    "Sitting back onto your heels to move the weight.",
+    "Pulling the rope down with your arms.",
+    "Keeping a flat back and only folding at the hips."
+  ],
+  "learn": [
+    {
+      "title": "Setup",
+      "cue": "Hips back, torso leaning forward, back flat, rope beside your forehead.",
+      "start": 1,
+      "end": 1,
+      "view": "side"
+    },
+    {
+      "title": "Grip",
+      "cue": "Hands fixed beside your forehead, palms facing in.",
+      "start": 1,
+      "end": 1,
+      "view": "diag",
+      "focus": "grip"
+    },
+    {
+      "title": "Crunch",
+      "cue": "Round your back and bring your elbows to your knees. Your hips stay still.",
+      "start": 1,
+      "end": 27,
+      "view": "side"
+    },
+    {
+      "title": "Return",
+      "cue": "Uncurl slowly until your back is flat again.",
+      "start": 27,
+      "end": 80,
+      "view": "side"
+    },
+    {
+      "title": "Full rep",
+      "cue": "Watch the whole movement at normal speed.",
+      "start": 1,
+      "end": 80,
+      "view": "diag"
+    }
+  ],
+  "slug": "cable-crunch",
+  "status": "reviewed",
+  "category": "cable",
+  "frames": 80,
+  "muscleKeys": {
+    "primary": [
+      "abs"
+    ],
+    "supporting": [
+      "obliques"
+    ]
+  },
+  "posterFrame": 27,
+  "stillFrame": 27,
+  "focus": {
+    "frame": 27,
+    "label": "Crunch"
+  }
+}

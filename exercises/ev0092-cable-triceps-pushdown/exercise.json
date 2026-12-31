@@ -1,0 +1,116 @@
+{
+  "assetId": "ev0092",
+  "name": "Cable Triceps Pushdown",
+  "equipment": "Cable Machine, Bar",
+  "muscles": {
+    "primary": [
+      "Triceps"
+    ],
+    "supporting": []
+  },
+  "tempo": {
+    "label": "Controlled eccentric · ~1.0 s push, ~2.0 s return (3.33 s)",
+    "fps": 24,
+    "frames": 80,
+    "turnFrame": 27,
+    "phases": [
+      {
+        "name": "Push",
+        "start": 1,
+        "end": 27
+      },
+      {
+        "name": "Return",
+        "start": 27,
+        "end": 80
+      }
+    ]
+  },
+  "grip": {
+    "type": "Overhand",
+    "width": "Inside shoulder width",
+    "text": "Palms face down on the bar with straight wrists."
+  },
+  "stance": {
+    "width": "Hip width",
+    "text": "Stand close to the cable with soft knees and a slight lean forward."
+  },
+  "setup": [
+    "Set the pulley high and attach a short bar.",
+    "Take an overhand grip and bring your elbows down beside your ribs.",
+    "Stand tall with a slight forward lean and soft knees."
+  ],
+  "execution": [
+    "Push the bar down by straightening your elbows.",
+    "Keep your upper arms still beside your body.",
+    "Squeeze your triceps when your arms are straight.",
+    "Let the bar rise slowly until your forearms are just above level."
+  ],
+  "breathing": [
+    "Breathe out as you push down.",
+    "Breathe in as the bar returns."
+  ],
+  "cues": [
+    "Elbows pinned to your sides, chest tall",
+    "Push down to straight arms, return slowly"
+  ],
+  "commonMistakes": [
+    "Letting the elbows drift forward and back.",
+    "Leaning your body weight onto the bar.",
+    "Bending the wrists to finish the rep."
+  ],
+  "learn": [
+    {
+      "title": "Setup",
+      "cue": "Stand close, chest tall, elbows beside your ribs.",
+      "start": 1,
+      "end": 1,
+      "view": "side"
+    },
+    {
+      "title": "Grip",
+      "cue": "Overhand grip with straight wrists.",
+      "start": 1,
+      "end": 1,
+      "view": "front",
+      "focus": "grip"
+    },
+    {
+      "title": "Push",
+      "cue": "Straighten your elbows and keep your upper arms still.",
+      "start": 1,
+      "end": 27,
+      "view": "side"
+    },
+    {
+      "title": "Return",
+      "cue": "Let the bar rise slowly without moving your elbows.",
+      "start": 27,
+      "end": 80,
+      "view": "diag"
+    },
+    {
+      "title": "Full rep",
+      "cue": "Watch the whole movement at normal speed.",
+      "start": 1,
+      "end": 80,
+      "view": "diag"
+    }
+  ],
+  "slug": "cable-triceps-pushdown",
+  "status": "reviewed",
+  "category": "cable",
+  "frames": 80,
+  "muscleKeys": {
+    "primary": [
+      "triceps"
+    ],
+    "supporting": []
+  },
+  "posterFrame": 27,
+  "stillFrame": 27,
+  "focus": {
+    "frame": 27,
+    "label": "Push"
+  }
+}

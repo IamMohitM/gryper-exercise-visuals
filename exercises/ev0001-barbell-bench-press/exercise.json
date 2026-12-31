@@ -1,0 +1,122 @@
+{
+  "assetId": "ev0001",
+  "name": "Barbell Bench Press",
+  "equipment": "Barbell, Flat Bench",
+  "muscles": {
+    "primary": [
+      "Chest"
+    ],
+    "supporting": [
+      "Front deltoids",
+      "triceps"
+    ]
+  },
+  "tempo": {
+    "label": "Slow eccentric · ~1.9 s down, ~1.0 s press (3.33 s)",
+    "fps": 24,
+    "frames": 80,
+    "turnFrame": 47,
+    "phases": [
+      {
+        "name": "Lower",
+        "start": 1,
+        "end": 47
+      },
+      {
+        "name": "Press",
+        "start": 47,
+        "end": 80
+      }
+    ]
+  },
+  "grip": {
+    "type": "Overhand, thumbs wrapped",
+    "width": "About 1.5× shoulder width",
+    "text": "Forearms vertical at the bottom; bar in the heel of the palm."
+  },
+  "stance": {
+    "width": "Feet planted wide",
+    "text": "Feet flat under or slightly behind the knees; glutes and upper back on the bench."
+  },
+  "setup": [
+    "Use a spotter or set safety arms before unracking.",
+    "Lie with the eyes under the bar.",
+    "Pull the shoulder blades back and down; keep a slight arch.",
+    "Plant the feet and unrack with straight arms over the shoulders."
+  ],
+  "execution": [
+    "Lower the bar to the lower chest with elbows about 45°.",
+    "Touch lightly without bouncing.",
+    "Press up and slightly back to finish over the shoulders."
+  ],
+  "breathing": [
+    "Breathe in and brace at the top.",
+    "Hold it on the way down; breathe out after the hardest part of the press."
+  ],
+  "cues": [
+    "Slight arch, 1.5x grip, ~45° elbows",
+    "Touch lower chest, press up & back"
+  ],
+  "commonMistakes": [
+    "Elbows flared to 90°.",
+    "Bouncing the bar off the chest.",
+    "Hips lifting off the bench.",
+    "Shoulder blades losing their set."
+  ],
+  "learn": [
+    {
+      "title": "Setup",
+      "cue": "Shoulder blades back, slight arch, feet planted.",
+      "start": 1,
+      "end": 1,
+      "view": "side"
+    },
+    {
+      "title": "Grip",
+      "cue": "At the bottom, wrists sit over elbows with forearms vertical.",
+      "start": 47,
+      "end": 53,
+      "view": "front"
+    },
+    {
+      "title": "Lower",
+      "cue": "Elbows about 45°, bar to the lower chest.",
+      "start": 1,
+      "end": 47,
+      "view": "diag"
+    },
+    {
+      "title": "Press",
+      "cue": "Press up and slightly back over the shoulders.",
+      "start": 47,
+      "end": 80,
+      "view": "side"
+    },
+    {
+      "title": "Full rep",
+      "cue": "Watch the whole movement at normal speed.",
+      "start": 1,
+      "end": 80,
+      "view": "diag"
+    }
+  ],
+  "slug": "barbell-bench-press",
+  "status": "reviewed",
+  "category": "barbell",
+  "frames": 80,
+  "muscleKeys": {
+    "primary": [
+      "chest"
+    ],
+    "supporting": [
+      "frontDeltoid",
+      "triceps"
+    ]
+  },
+  "posterFrame": 50,
+  "stillFrame": 50,
+  "focus": {
+    "frame": 47,
+    "label": "Lower"
+  }
+}

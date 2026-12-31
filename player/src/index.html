@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Exercise Visuals</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<div id="gallery-view">
+  <header class="bar">
+    <strong>Exercise Visuals</strong>
+    <input id="search" type="search" placeholder="Search exercises, muscles" aria-label="Search exercises">
+    <span id="gallery-count" class="count"></span>
+  </header>
+  <main class="gallery-main">
+    <div id="gallery-grid" class="grid"></div>
+    <p id="gallery-empty" class="empty" hidden>No matching exercises.</p>
+  </main>
+</div>
+
+<div id="player-view" hidden>
+  <header class="bar">
+    <button id="back" type="button" class="back" aria-label="Back to gallery">‹ Gallery</button>
+    <strong class="brand-title">Exercise Visuals</strong>
+    <div id="mode" class="group" role="group" aria-label="Playback mode">
+      <button id="watch" type="button" aria-pressed="true">Watch</button>
+      <button id="learn" type="button" aria-pressed="false">Learn</button>
+    </div>
+    <button id="save" type="button" title="Export the current 3D view">↓ Save PNG</button>
+  </header>
+  <main class="player-main">
+    <section class="head-row">
+      <div class="title">
+        <select id="exercise" aria-label="Exercise"></select>
+        <span aria-hidden="true">⌄</span>
+      </div>
+      <div id="profile" class="group" role="group" aria-label="Athlete"></div>
+    </section>
+    <div id="stage">
+      <div id="live">
+        <canvas aria-label="Interactive exercise. Drag to orbit and pinch or scroll to zoom."></canvas>
+        <small id="badge">Live 3D</small>
+      </div>
+      <div id="status" role="status">Preparing athlete...</div>
+    </div>
+    <aside id="lesson" hidden>
+      <div class="steps">
+        <button id="prev" type="button" aria-label="Previous step">‹</button>
+        <select id="step" aria-label="Lesson step"></select>
+        <button id="next" type="button" aria-label="Next step">›</button>
+      </div>
+      <p id="cue" aria-live="polite"></p>
+      <button id="replay" type="button">Replay</button>
+    </aside>
+    <section class="tools">
+      <div id="views" class="group" role="group" aria-label="Camera view"></div>
+      <button id="focus" type="button"></button>
+    </section>
+    <section class="transport">
+      <button id="play" type="button" aria-label="Pause"></button>
+      <input id="seek" type="range" min="1" max="80" value="1" aria-label="Frame">
+      <output id="frame-out"></output>
+      <select id="speed" aria-label="Speed">
+        <option value=".25">0.25×</option>
+        <option value=".5">0.5×</option>
+        <option selected value="1">1×</option>
+        <option value="1.5">1.5×</option>
+        <option value="2">2×</option>
+      </select>
+    </section>
+    <section class="settings">
+      <label>Studio<select id="studio"></select></label>
+      <label>Brand<select id="brand"></select></label>
+      <label class="check"><input id="muscles" type="checkbox" checked> Muscles</label>
+    </section>
+    <section class="legend">
+      <span><i class="dot pri"></i>Primary <b id="primary"></b></span>
+      <span><i class="dot sup"></i>Supporting <b id="supporting"></b></span>
+    </section>
+    <footer>Drag to orbit · Pinch or scroll to zoom · Select a view to reset</footer>
+  </main>
+</div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

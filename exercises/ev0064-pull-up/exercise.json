@@ -1,0 +1,128 @@
+{
+  "assetId": "ev0064",
+  "name": "Pull-Up",
+  "equipment": "Pull-Up Bar",
+  "muscles": {
+    "primary": [
+      "Lats"
+    ],
+    "supporting": [
+      "Biceps",
+      "forearms",
+      "trapezius",
+      "rear deltoids"
+    ],
+    "detail": "Brachialis, lower traps, rhomboids and abs also help."
+  },
+  "tempo": {
+    "label": "Slow eccentric · ~1.0 s pull, ~2.0 s lower (3.33 s)",
+    "fps": 24,
+    "frames": 80,
+    "turnFrame": 24,
+    "phases": [
+      {
+        "name": "Pull",
+        "start": 1,
+        "end": 24
+      },
+      {
+        "name": "Lower",
+        "start": 24,
+        "end": 80
+      }
+    ]
+  },
+  "grip": {
+    "type": "Overhand (pronated)",
+    "width": "Shoulder width",
+    "text": "Full grip around the bar, thumbs wrapped."
+  },
+  "stance": {
+    "width": "Legs together",
+    "text": "Legs straight with toes pointing down; body still, no swing."
+  },
+  "setup": [
+    "Hang with arms fully straight.",
+    "Let the shoulder blades move naturally as you start to pull.",
+    "Squeeze glutes and keep the legs still."
+  ],
+  "execution": [
+    "Pull the elbows down toward the ribs.",
+    "Lead with the chest and bring the chin over the bar.",
+    "Lower slowly all the way to a straight-arm hang."
+  ],
+  "breathing": [
+    "Breathe in at the bottom.",
+    "Breathe out as you pull, or at the top."
+  ],
+  "cues": [
+    "Full hang, elbows to ribs",
+    "Pull chin over bar, lower slow"
+  ],
+  "commonMistakes": [
+    "Swinging or kicking to get up.",
+    "Half reps that stop short of a straight-arm hang.",
+    "Reaching the chin up instead of pulling the chest up.",
+    "Dropping fast from the top."
+  ],
+  "learn": [
+    {
+      "title": "Grip",
+      "cue": "Overhand, shoulder width, thumbs wrapped.",
+      "start": 1,
+      "end": 1,
+      "view": "front",
+      "focus": "grip"
+    },
+    {
+      "title": "Hang",
+      "cue": "Arms straight, shoulders set, legs still.",
+      "start": 1,
+      "end": 1,
+      "view": "front"
+    },
+    {
+      "title": "Pull",
+      "cue": "Elbows to the ribs until the chin clears the bar.",
+      "start": 1,
+      "end": 24,
+      "view": "diag"
+    },
+    {
+      "title": "Lower",
+      "cue": "Lower slowly to a full hang.",
+      "start": 24,
+      "end": 80,
+      "view": "diag"
+    },
+    {
+      "title": "Full rep",
+      "cue": "Watch the whole movement at normal speed.",
+      "start": 1,
+      "end": 80,
+      "view": "diag"
+    }
+  ],
+  "slug": "pull-up",
+  "status": "reviewed",
+  "category": "bodyweight",
+  "frames": 80,
+  "muscleKeys": {
+    "primary": [
+      "upperBack"
+    ],
+    "supporting": [
+      "biceps",
+      "forearm",
+      "trapezius",
+      "rearDeltoid"
+    ]
+  },
+  "posterFrame": 27,
+  "stillFrame": 24,
+  "focus": {
+    "frame": 24,
+    "label": "Pull"
+  },
+  "muscleView": "rear-diag"
+}

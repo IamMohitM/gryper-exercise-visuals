@@ -1,0 +1,14 @@
+name: Something looks wrong in a lift
+description: Bad form, a wrong muscle, clipping or wrong text
+body:
+  - type: input
+    id: lift
+    attributes: {label: "Which lift?", placeholder: "Goblet Squat, female"}
+    validations: {required: true}
+  - type: input
+    id: frame
+    attributes: {label: "Which frame? (the player shows it)", placeholder: "47"}
+  - type: textarea
+    id: change
+    attributes: {label: "What should change?", description: "A link to a good coaching video helps a lot."}
+    validations: {required: true}

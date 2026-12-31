@@ -1,0 +1,113 @@
+{
+  "assetId": "ev0138",
+  "name": "Hammer Curl",
+  "equipment": "Dumbbells",
+  "muscles": {
+    "primary": [
+      "Biceps"
+    ],
+    "supporting": [
+      "Forearms"
+    ],
+    "detail": "Brachialis and brachioradialis work with the biceps in this neutral grip."
+  },
+  "tempo": {
+    "label": "Slow eccentric · ~1.0 s curl, ~2.0 s negative (3.33 s)",
+    "fps": 24,
+    "frames": 80,
+    "turnFrame": 24,
+    "phases": [
+      {
+        "name": "Curl",
+        "start": 1,
+        "end": 24
+      },
+      {
+        "name": "Lower",
+        "start": 24,
+        "end": 80
+      }
+    ]
+  },
+  "grip": {
+    "type": "Neutral (palms facing in)",
+    "width": "Dumbbells at the sides",
+    "text": "Palms facing each other, wrists straight."
+  },
+  "stance": {
+    "width": "Hip width",
+    "text": "Stand tall, knees soft."
+  },
+  "setup": [
+    "Hold the dumbbells at your sides, palms facing in.",
+    "Keep the elbows close to the sides of your ribs."
+  ],
+  "execution": [
+    "Curl the weights up, keeping the palms facing each other.",
+    "Keep the elbows near your sides.",
+    "Lower slowly until the arms are nearly straight."
+  ],
+  "breathing": [
+    "Breathe out as you curl.",
+    "Breathe in as you lower."
+  ],
+  "cues": [
+    "Neutral palms-in grip, elbows pinned",
+    "Curl crisp, lower slowly"
+  ],
+  "commonMistakes": [
+    "Elbows drifting forward.",
+    "Swinging the torso.",
+    "Rotating the palms up.",
+    "Cutting the lowering short."
+  ],
+  "learn": [
+    {
+      "title": "Grip",
+      "cue": "Neutral grip, palms facing your thighs.",
+      "start": 1,
+      "end": 1,
+      "view": "front",
+      "focus": "grip"
+    },
+    {
+      "title": "Curl",
+      "cue": "Elbows stay close; palms keep facing each other.",
+      "start": 1,
+      "end": 24,
+      "view": "side"
+    },
+    {
+      "title": "Lower",
+      "cue": "Lower slowly until the arms are nearly straight.",
+      "start": 24,
+      "end": 80,
+      "view": "diag"
+    },
+    {
+      "title": "Full rep",
+      "cue": "Watch the whole movement at normal speed.",
+      "start": 1,
+      "end": 80,
+      "view": "diag"
+    }
+  ],
+  "slug": "hammer-curl",
+  "status": "reviewed",
+  "category": "dumbbell",
+  "frames": 80,
+  "muscleKeys": {
+    "primary": [
+      "biceps"
+    ],
+    "supporting": [
+      "forearm"
+    ]
+  },
+  "posterFrame": 27,
+  "stillFrame": 24,
+  "focus": {
+    "frame": 24,
+    "label": "Curl"
+  }
+}

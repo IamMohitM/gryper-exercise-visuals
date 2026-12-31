@@ -1,0 +1,125 @@
+{
+  "assetId": "ev0042",
+  "name": "Bodyweight Squat",
+  "equipment": "None",
+  "muscles": {
+    "primary": [
+      "Quadriceps",
+      "glutes"
+    ],
+    "supporting": [
+      "Adductors",
+      "calves"
+    ],
+    "detail": "Abs and lower back steady the trunk."
+  },
+  "tempo": {
+    "label": "Slow eccentric · ~1.9 s down, ~1.0 s stand (3.33 s)",
+    "fps": 24,
+    "frames": 80,
+    "turnFrame": 47,
+    "phases": [
+      {
+        "name": "Descent",
+        "start": 1,
+        "end": 47
+      },
+      {
+        "name": "Stand",
+        "start": 47,
+        "end": 80
+      }
+    ]
+  },
+  "grip": {
+    "type": "None",
+    "width": "Arms forward for balance",
+    "text": "Reach the arms forward as you sit down."
+  },
+  "stance": {
+    "width": "About shoulder width",
+    "text": "Toes turned out slightly; whole foot on the floor."
+  },
+  "setup": [
+    "Stand tall with feet about shoulder width.",
+    "Brace lightly and look forward."
+  ],
+  "execution": [
+    "Bend hips and knees together and sit down between the heels.",
+    "Knees follow the line of the toes.",
+    "Go below parallel if mobility allows, heels down.",
+    "Drive through the whole foot to stand."
+  ],
+  "breathing": [
+    "Breathe in on the way down.",
+    "Breathe out as you stand."
+  ],
+  "cues": [
+    "Lower slowly as deep as you control",
+    "Drive up, knees over toes"
+  ],
+  "commonMistakes": [
+    "Heels lifting.",
+    "Knees caving in.",
+    "Rounding the back at the bottom.",
+    "Rushing the descent."
+  ],
+  "learn": [
+    {
+      "title": "Stance",
+      "cue": "Feet about shoulder width, toes slightly out.",
+      "start": 1,
+      "end": 1,
+      "view": "front",
+      "focus": "feet"
+    },
+    {
+      "title": "Descent",
+      "cue": "Sit down between the heels, arms forward.",
+      "start": 1,
+      "end": 47,
+      "view": "diag"
+    },
+    {
+      "title": "Depth",
+      "cue": "If comfortable, hip crease below the knees, heels down.",
+      "start": 40,
+      "end": 47,
+      "view": "side"
+    },
+    {
+      "title": "Stand",
+      "cue": "Drive up through the whole foot.",
+      "start": 47,
+      "end": 80,
+      "view": "side"
+    },
+    {
+      "title": "Full rep",
+      "cue": "Watch the whole movement at normal speed.",
+      "start": 1,
+      "end": 80,
+      "view": "diag"
+    }
+  ],
+  "slug": "bodyweight-squat",
+  "status": "reviewed",
+  "category": "bodyweight",
+  "frames": 80,
+  "muscleKeys": {
+    "primary": [
+      "quadriceps",
+      "gluteal"
+    ],
+    "supporting": [
+      "adductors",
+      "calves"
+    ]
+  },
+  "posterFrame": 50,
+  "stillFrame": 50,
+  "focus": {
+    "frame": 47,
+    "label": "Depth"
+  }
+}

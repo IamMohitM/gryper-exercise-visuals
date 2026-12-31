@@ -1,0 +1,131 @@
+{
+  "assetId": "ev0015",
+  "name": "Barbell Row",
+  "equipment": "Barbell",
+  "muscles": {
+    "primary": [
+      "Lats",
+      "trapezius"
+    ],
+    "supporting": [
+      "Rear deltoids",
+      "biceps",
+      "lower back",
+      "forearms"
+    ],
+    "detail": "Middle traps and rhomboids squeeze the shoulder blades together."
+  },
+  "tempo": {
+    "label": "Slow eccentric · ~1.0 s pull, ~2.0 s lower (3.33 s)",
+    "fps": 24,
+    "frames": 80,
+    "turnFrame": 24,
+    "phases": [
+      {
+        "name": "Pull",
+        "start": 1,
+        "end": 24
+      },
+      {
+        "name": "Lower",
+        "start": 24,
+        "end": 80
+      }
+    ]
+  },
+  "grip": {
+    "type": "Overhand",
+    "width": "Slightly wider than shoulder width",
+    "text": "Wrists straight, hands as hooks."
+  },
+  "stance": {
+    "width": "Hip width",
+    "text": "Soft knees, torso hinged forward and held still."
+  },
+  "setup": [
+    "Deadlift the bar up, then hinge forward with soft knees.",
+    "Flat back, bar hanging under the shoulders.",
+    "Brace the trunk so the hinge angle stays fixed."
+  ],
+  "execution": [
+    "Drive the elbows back and pull the bar to the lower ribs.",
+    "Squeeze the shoulder blades together at the top.",
+    "Lower slowly to a long, relaxed reach.",
+    "Keep the torso angle the same throughout."
+  ],
+  "breathing": [
+    "Breathe in and brace before the pull.",
+    "Stay braced; breathe out near the top or as you lower."
+  ],
+  "cues": [
+    "Steady hinge, pull to ribs",
+    "Drive elbows back, lower slow"
+  ],
+  "commonMistakes": [
+    "Torso rising to swing the bar up.",
+    "Rounding the lower or upper back.",
+    "Pulling with the hands instead of the elbows.",
+    "Dropping the bar fast on the way down."
+  ],
+  "learn": [
+    {
+      "title": "Setup",
+      "cue": "Hinged torso, flat back, bar under the shoulders.",
+      "start": 1,
+      "end": 1,
+      "view": "side"
+    },
+    {
+      "title": "Grip",
+      "cue": "Overhand, slightly wider than the shoulders.",
+      "start": 1,
+      "end": 1,
+      "view": "front",
+      "focus": "grip"
+    },
+    {
+      "title": "Pull",
+      "cue": "Elbows drive back, bar to the lower ribs.",
+      "start": 1,
+      "end": 24,
+      "view": "diag"
+    },
+    {
+      "title": "Lower",
+      "cue": "Lower under control; torso stays still.",
+      "start": 24,
+      "end": 80,
+      "view": "diag"
+    },
+    {
+      "title": "Full rep",
+      "cue": "Watch the whole movement at normal speed.",
+      "start": 1,
+      "end": 80,
+      "view": "diag"
+    }
+  ],
+  "slug": "barbell-row",
+  "status": "reviewed",
+  "category": "barbell",
+  "frames": 80,
+  "muscleKeys": {
+    "primary": [
+      "upperBack",
+      "trapezius"
+    ],
+    "supporting": [
+      "rearDeltoid",
+      "biceps",
+      "lowerBack",
+      "forearm"
+    ]
+  },
+  "posterFrame": 27,
+  "stillFrame": 24,
+  "focus": {
+    "frame": 24,
+    "label": "Pull"
+  },
+  "muscleView": "rear-diag"
+}

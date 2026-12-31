@@ -1,0 +1,125 @@
+{
+  "assetId": "ev0180",
+  "name": "Machine Row",
+  "equipment": "Seated Row Machine",
+  "muscles": {
+    "primary": [
+      "Rhomboids",
+      "lats"
+    ],
+    "supporting": [
+      "Biceps",
+      "rear deltoids"
+    ]
+  },
+  "tempo": {
+    "label": "Controlled eccentric · ~1.0 s pull, ~2.0 s return (3.33 s)",
+    "fps": 24,
+    "frames": 80,
+    "turnFrame": 27,
+    "phases": [
+      {
+        "name": "Pull",
+        "start": 1,
+        "end": 27
+      },
+      {
+        "name": "Return",
+        "start": 27,
+        "end": 80
+      }
+    ]
+  },
+  "grip": {
+    "type": "Neutral",
+    "width": "Shoulder width on vertical handles",
+    "text": "Palms face each other on the neutral handles with straight wrists."
+  },
+  "stance": {
+    "width": "Hip width, seated",
+    "text": "Feet planted flat on the floor with your chest pressed squarely against the front pad."
+  },
+  "setup": [
+    "Adjust the seat so the chest pad supports your mid chest and leaves your shoulders free.",
+    "Plant both feet flat on the floor and keep your chest pressed against the pad.",
+    "Reach forward to grab the neutral handles with long arms and straight wrists."
+  ],
+  "execution": [
+    "Pull the handles back toward your lower ribs by driving your elbows behind your back.",
+    "Keep your elbows about 20 to 40 degrees from your sides and squeeze your shoulder blades together.",
+    "Pause briefly at your lower ribs while keeping your chest firmly against the pad.",
+    "Extend your arms forward slowly to a full stretch without letting the stack slam."
+  ],
+  "breathing": [
+    "Breathe out as you pull the handles back to your lower ribs.",
+    "Breathe in as you return forward under control."
+  ],
+  "cues": [
+    "Chest glued to the pad, neutral grip",
+    "Drive elbows past your back and squeeze"
+  ],
+  "commonMistakes": [
+    "Pulling the chest off the pad and leaning back to heave the weight.",
+    "Shrugging the shoulders up toward the ears during the pull.",
+    "Cutting the stretch short on the return instead of extending the arms long."
+  ],
+  "learn": [
+    {
+      "title": "Setup",
+      "cue": "Chest square on the pad, feet flat on the floor, arms extended long.",
+      "start": 1,
+      "end": 1,
+      "view": "side"
+    },
+    {
+      "title": "Grip",
+      "cue": "Neutral grip with palms facing each other and straight wrists.",
+      "start": 1,
+      "end": 1,
+      "view": "diag",
+      "focus": "grip"
+    },
+    {
+      "title": "Pull",
+      "cue": "Pull the handles toward your lower ribs, driving your elbows back and squeezing your shoulder blades together.",
+      "start": 1,
+      "end": 27,
+      "view": "side"
+    },
+    {
+      "title": "Return",
+      "cue": "Extend your arms forward slowly while keeping your chest on the pad.",
+      "start": 27,
+      "end": 80,
+      "view": "front"
+    },
+    {
+      "title": "Full rep",
+      "cue": "Watch the whole movement at normal speed.",
+      "start": 1,
+      "end": 80,
+      "view": "diag"
+    }
+  ],
+  "slug": "machine-row",
+  "status": "reviewed",
+  "category": "machine",
+  "frames": 80,
+  "muscleKeys": {
+    "primary": [
+      "rhomboids",
+      "upperBack"
+    ],
+    "supporting": [
+      "biceps",
+      "rearDeltoid"
+    ]
+  },
+  "posterFrame": 27,
+  "stillFrame": 27,
+  "focus": {
+    "frame": 27,
+    "label": "Pull"
+  },
+  "muscleView": "rear-diag"
+}

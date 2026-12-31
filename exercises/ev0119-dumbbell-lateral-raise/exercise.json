@@ -1,0 +1,122 @@
+{
+  "assetId": "ev0119",
+  "name": "Dumbbell Lateral Raise",
+  "equipment": "Dumbbells",
+  "muscles": {
+    "primary": [
+      "Deltoids"
+    ],
+    "supporting": [
+      "Upper trapezius",
+      "serratus"
+    ],
+    "detail": "Mainly the side deltoids; front deltoids and supraspinatus assist."
+  },
+  "tempo": {
+    "label": "Slow eccentric · ~1.0 s raise, ~2.0 s lower (3.33 s)",
+    "fps": 24,
+    "frames": 80,
+    "turnFrame": 24,
+    "phases": [
+      {
+        "name": "Raise",
+        "start": 1,
+        "end": 24
+      },
+      {
+        "name": "Lower",
+        "start": 24,
+        "end": 80
+      }
+    ]
+  },
+  "grip": {
+    "type": "Neutral to slightly overhand",
+    "width": "Dumbbells at the sides",
+    "text": "Light grip; lead with the elbows, not the hands."
+  },
+  "stance": {
+    "width": "Hip width",
+    "text": "Stand tall with a braced torso and soft knees."
+  },
+  "setup": [
+    "Hold the dumbbells at your sides with soft elbows.",
+    "Keep your neck relaxed; the shoulder blades can turn upward as you raise.",
+    "Angle the arms slightly forward of the body (scapular plane)."
+  ],
+  "execution": [
+    "Raise the arms out to the sides, leading with the elbows.",
+    "Stop at about shoulder height.",
+    "Lower slowly to the start."
+  ],
+  "breathing": [
+    "Breathe out as you raise.",
+    "Breathe in as you lower."
+  ],
+  "cues": [
+    "Soft elbows, scapular plane",
+    "Raise to shoulder, lower slow"
+  ],
+  "commonMistakes": [
+    "Shrugging the shoulders up to the ears.",
+    "Swinging the weights with the body.",
+    "Raising well above shoulder height.",
+    "Locking the elbows straight."
+  ],
+  "learn": [
+    {
+      "title": "Setup",
+      "cue": "Soft elbows, neck relaxed.",
+      "start": 1,
+      "end": 1,
+      "view": "front"
+    },
+    {
+      "title": "Raise",
+      "cue": "Lead with the elbows to shoulder height.",
+      "start": 1,
+      "end": 24,
+      "view": "front"
+    },
+    {
+      "title": "Plane",
+      "cue": "Arms slightly in front of the body, not straight out to the side.",
+      "start": 20,
+      "end": 28,
+      "view": "side"
+    },
+    {
+      "title": "Lower",
+      "cue": "Lower slowly without shrugging.",
+      "start": 24,
+      "end": 80,
+      "view": "diag"
+    },
+    {
+      "title": "Full rep",
+      "cue": "Watch the whole movement at normal speed.",
+      "start": 1,
+      "end": 80,
+      "view": "diag"
+    }
+  ],
+  "slug": "dumbbell-lateral-raise",
+  "status": "reviewed",
+  "category": "dumbbell",
+  "frames": 80,
+  "muscleKeys": {
+    "primary": [
+      "deltoids"
+    ],
+    "supporting": [
+      "upperTrapezius",
+      "serratus"
+    ]
+  },
+  "posterFrame": 27,
+  "stillFrame": 24,
+  "focus": {
+    "frame": 24,
+    "label": "Raise"
+  }
+}
