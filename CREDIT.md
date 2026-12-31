@@ -12,7 +12,7 @@ If you changed them, for example with your own logo or colours, add "modified".
 | What | Licence | In short |
 | --- | --- | --- |
 | The visuals: `library/`, `exercises/`, `docs/media/`, the release downloads of models, loops and Blender files, and anything you render or export from them | [CC BY 4.0](LICENSE-VISUALS) | Use, change and sell. Credit is required |
-| The code: everything else | [MIT](LICENSE) | Use, change and sell. Keep the licence text with the code |
+| The code: everything else | [MIT](LICENSE-CODE) | Use, change and sell. Keep the licence text with the code |
 | Third-party parts | [Their own licences](THIRD_PARTY.md) | |
 
 The licences don't cover the Gryper name and logo. Use the name only to give credit. The Gryper app itself isn't open source.

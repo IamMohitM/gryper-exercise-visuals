@@ -100,7 +100,7 @@ Use the visuals anywhere, including paid apps, and put this line on your About o
 
 > Exercise visuals by [Gryper](https://gryper.fit), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-The code is under the [MIT licence](LICENSE). [CREDIT.md](CREDIT.md) says which is which.
+The code is under the [MIT licence](LICENSE-CODE). [CREDIT.md](CREDIT.md) says which is which.
 
 These visuals were made for [Gryper](https://gryper.fit), a workout tracker for iPhone and Android. The app itself isn't
 open source.

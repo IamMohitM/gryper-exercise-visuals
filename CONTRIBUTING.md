@@ -22,5 +22,5 @@ you compared it with. New lifts stay marked `draft` until someone has reviewed t
 
 Only add material you made yourself or that is CC0. Don't trace or import motion, models or video from other libraries.
 
-By contributing you agree that your code is released under the [MIT licence](LICENSE) and your visuals and text under
+By contributing you agree that your code is released under the [MIT licence](LICENSE-CODE) and your visuals and text under
 [CC BY 4.0](LICENSE-VISUALS), credited as described in [CREDIT.md](CREDIT.md).

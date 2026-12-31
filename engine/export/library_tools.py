@@ -160,7 +160,7 @@ def package():
     for name, files in groups.items():
         target = dist / f"{name}.zip"
         with zipfile.ZipFile(target, "w", zipfile.ZIP_DEFLATED) as archive:
-            for file in [*files, ROOT / "CREDIT.md", ROOT / ("LICENSE" if name == "player" else "LICENSE-VISUALS")]:
+            for file in [*files, ROOT / "CREDIT.md", ROOT / ("LICENSE-CODE" if name == "player" else "LICENSE-VISUALS")]:
                 archive.write(file, file.relative_to(ROOT))
         sums.append(f"{digest(target)}  {target.name}\n")
     (dist / "SHA256SUMS").write_text("".join(sums))
